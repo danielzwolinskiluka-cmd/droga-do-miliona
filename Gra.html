@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Droga do Miliona</title>
+<!-- ikona gry: zakładka przeglądarki i ekran główny telefonu (Chrome → ⋮ → „Dodaj do ekranu głównego”) -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="ikony/ikona-192.png">
+<link rel="apple-touch-icon" href="ikony/ikona-180.png">
+<meta name="theme-color" content="#0a1038">
+<meta name="mobile-web-app-capable" content="yes">
 <style>
   :root {
     --tlo-1: #1a2a72;
@@ -82,6 +88,29 @@
     width: 100%; font: inherit; font-size: 1.05rem; color: var(--tekst); background: var(--pole);
     border: 1px solid var(--ramka); border-radius: 10px; padding: .55em .8em;
   }
+  /* wybór tematu – kafelki */
+  .kafelki { display: flex; flex-direction: column; gap: .5rem; }
+  .kafelek {
+    display: flex; align-items: center; gap: .8rem; width: 100%; text-align: left;
+    background: linear-gradient(180deg, rgba(29,52,168,.35), rgba(11,21,80,.55));
+    border: 1px solid rgba(111,127,214,.55); border-radius: 12px; padding: .6rem .8rem;
+    transition: border-color .15s, box-shadow .15s, transform .12s, background .15s;
+  }
+  .kafelek:active { transform: scale(.98); }
+  .kafelek .ikona { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 50%; display: grid; place-items: center;
+                    font-size: 1.35rem; background: rgba(5,10,44,.75); border: 1px solid rgba(111,127,214,.5); }
+  .kafelek .opis { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .1rem; }
+  .kafelek .nazwa { font-weight: 700; font-size: 1.02rem; line-height: 1.25; }
+  .kafelek .ile { font-size: .8rem; color: var(--tekst-2); }
+  .kafelek .znacznik { flex: none; width: 1.3rem; height: 1.3rem; border-radius: 50%; border: 2px solid rgba(111,127,214,.7);
+                       display: grid; place-items: center; font-size: .8rem; font-weight: 900; color: #2a1a00; }
+  .kafelek[aria-checked="true"] { border-color: var(--zloto); background: linear-gradient(180deg, rgba(246,196,69,.22), rgba(11,21,80,.6));
+                                  box-shadow: 0 0 0 1px var(--zloto) inset, 0 0 18px rgba(246,196,69,.25); }
+  .kafelek[aria-checked="true"] .nazwa { color: var(--zloto); }
+  .kafelek[aria-checked="true"] .ikona { border-color: var(--zloto); }
+  .kafelek[aria-checked="true"] .znacznik { background: var(--zloto); border-color: var(--zloto); }
+  .kafelek[aria-checked="true"] .znacznik::before { content: "✓"; }
+  @media (hover: hover) { .kafelek:hover { border-color: var(--ramka-jasna); } }
   .temat-jeden { font-size: 1.25rem; font-weight: 600; color: var(--zloto); }
   #info-tematu { margin-top: .7rem; font-size: .9rem; color: var(--tekst-2); line-height: 1.5; }
   #info-tematu .ostrz { color: var(--pomarancz); }
@@ -258,6 +287,9 @@
   /* ---------- Ekran końcowy ---------- */
   .wynik-naglowek { font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 800; margin: 0; }
   .wynik-kwota { font-size: clamp(2.6rem, 8vw, 4.8rem); font-weight: 900; color: var(--zloto); text-shadow: 0 0 40px rgba(246,196,69,.5); margin: 0; }
+  .wynik-gif { display: block; max-width: min(520px, 92vw); max-height: 42vh; width: auto; height: auto; border-radius: 16px;
+               border: 2px solid var(--ramka); box-shadow: 0 10px 40px rgba(0,0,0,.45), 0 0 30px rgba(246,196,69,.25); animation: wjazd .5s ease-out; }
+  .wynik-gif[hidden] { display: none; }
   .wynik-opis { color: var(--tekst-2); max-width: 600px; line-height: 1.5; margin: 0; }
   .wynik-opis b { color: var(--tekst); }
   .rzad { display: flex; gap: .8rem; flex-wrap: wrap; justify-content: center; }
@@ -304,6 +336,17 @@
     .odpowiedzi { gap: .45rem; }
     .odp > div { min-height: 48px; padding: .4rem 1.5rem; font-size: 1rem; }
     #btn-zatwierdz { font-size: 1rem; padding: .7em 1.6em; }
+    /* ekran startowy i końcowy */
+    #ekran-start, #ekran-koniec { padding: 1.1rem .7rem 1.5rem; gap: .8rem; }
+    .logo { width: 96px; height: 96px; }
+    .logo span { font-size: 1.1rem; }
+    .logo small { font-size: .6rem; }
+    h1 { font-size: 1.8rem; margin-top: 0; }
+    .podtytul { font-size: .95rem; }
+    .karta { padding: .9rem .9rem; }
+    #info-tematu { font-size: .82rem; margin-top: .55rem; }
+    .kafelek { padding: .5rem .7rem; }
+    .kafelek .nazwa { font-size: .96rem; }
   }
   /* ekrany dotykowe (telefon, tablet): bez podpowiedzi o klawiaturze */
   @media (hover: none) and (pointer: coarse) {
@@ -323,8 +366,9 @@
     <label for="imie">Twoje imię</label>
     <input id="imie" type="text" maxlength="20" placeholder="Wpisz imię…" autocomplete="off">
     <div id="imie-podpowiedz" class="podpowiedz" hidden>Wpisz swoje imię, aby rozpocząć grę.</div>
-    <label for="wybor-tematu" style="margin-top:.9rem">Temat pytań</label>
-    <select id="wybor-tematu"></select>
+    <label id="etykieta-tematu" style="margin-top:.9rem">Temat pytań</label>
+    <select id="wybor-tematu" hidden></select>
+    <div id="kafelki-tematow" class="kafelki" role="radiogroup" aria-labelledby="etykieta-tematu"></div>
     <div id="temat-jeden" class="temat-jeden" hidden></div>
     <div id="info-tematu"></div>
   </div>
@@ -393,6 +437,7 @@
 <!-- ======================= EKRAN KOŃCOWY ======================= -->
 <section id="ekran-koniec" class="ekran">
   <p id="wynik-naglowek" class="wynik-naglowek"></p>
+  <img id="wynik-gif" class="wynik-gif" alt="" hidden>
   <p class="wynik-opis">Twoja wygrana:</p>
   <p id="wynik-kwota" class="wynik-kwota"></p>
   <p id="wynik-opis" class="wynik-opis"></p>
@@ -438,7 +483,7 @@
   const ust = Object.assign({ tytul: 'Droga do Miliona', mieszajOdpowiedzi: true, dzwieki: true, czasNaOdpowiedz: 60, wyjasnienia: true }, window.USTAWIENIA || {});
   const LIMIT = Math.max(0, parseInt(ust.czasNaOdpowiedz, 10) || 0);   // 0 = bez limitu czasu
   const OBWOD = 175.93;                                                 // obwód okręgu zegara (2·π·28)
-  const KLUCZ_WYNIKI = 'drogaDoMiliona.wyniki', KLUCZ_IMIE = 'drogaDoMiliona.imie', KLUCZ_MUZYKA = 'drogaDoMiliona.muzyka';
+  const KLUCZ_WYNIKI = 'drogaDoMiliona.wyniki', KLUCZ_IMIE = 'drogaDoMiliona.imie', KLUCZ_MUZYKA = 'drogaDoMiliona.muzyka', KLUCZ_TEMAT = 'drogaDoMiliona.temat';
   const MUZYKA_NAZWY = { teleturniej: 'teleturniejowa', magia: 'magiczna', polska: 'mazurek', kosmos: 'kosmiczna', swieta: 'świąteczna', szkola: 'szkolna', brak: 'bez muzyki' };
 
   /* ------------------------------------------- pamięć przeglądarki (TOP 10) */
@@ -945,10 +990,13 @@
       o.value = i; o.textContent = t.nazwa + ' (' + t.pytania.length + ' pyt.)';
       sel.appendChild(o);
     });
+    const zapamietany = parseInt(pamiec.czytaj(KLUCZ_TEMAT), 10);
+    if (zapamietany >= 0 && zapamietany < dane.tematy.length) sel.value = String(zapamietany);
     if (dane.tematy.length === 1) {
-      sel.hidden = true;
       $('temat-jeden').hidden = false;
       $('temat-jeden').textContent = dane.tematy[0].nazwa;
+    } else {
+      rysujKafelki();
     }
     sel.addEventListener('change', aktualizujInfo);
     aktualizujInfo();
@@ -961,8 +1009,35 @@
 
   function aktualnyTemat() { return dane.tematy[parseInt($('wybor-tematu').value, 10) || 0]; }
 
+  const IKONY_TEMATOW = { teleturniej: '❓', magia: '⚡', polska: '🏰', kosmos: '🚀', swieta: '🎄', szkola: '✏️', brak: '❓' };
+  function rysujKafelki() {
+    const box = $('kafelki-tematow'), sel = $('wybor-tematu');
+    box.innerHTML = '';
+    dane.tematy.forEach((t, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'kafelek';
+      b.setAttribute('role', 'radio');
+      b.dataset.i = i;
+      b.innerHTML = '<span class="ikona">' + (IKONY_TEMATOW[stylTematu(t)] || '❓') + '</span>' +
+        '<span class="opis"><span class="nazwa">' + esc(t.nazwa) + '</span><span class="ile">' + t.pytania.length + ' pytań</span></span>' +
+        '<span class="znacznik"></span>';
+      b.addEventListener('click', () => {
+        sel.value = String(i);
+        pamiec.zapisz(KLUCZ_TEMAT, String(i));
+        aktualizujInfo();
+      });
+      box.appendChild(b);
+    });
+  }
+  function zaznaczKafelek() {
+    const v = $('wybor-tematu').value;
+    document.querySelectorAll('.kafelek').forEach(b => b.setAttribute('aria-checked', String(b.dataset.i === v)));
+  }
+
   function aktualizujInfo() {
     const t = aktualnyTemat();
+    zaznaczKafelek();
     const ile = [0, 0, 0, 0];
     t.pytania.forEach(p => ile[p.poziom]++);
     let html = 'Pytań w temacie: <b>' + t.pytania.length + '</b><br>' +
@@ -1013,6 +1088,7 @@
       return;
     }
     pamiec.zapisz(KLUCZ_IMIE, imie);
+    wczytajGify();
     gra = {
       imie, temat, pytania: przygotujPytania(temat), nr: 0, wybrana: -1, blokada: false,
       kola: { p5050: false, telefon: false, publ: false }, usuniete: new Set(),
@@ -1326,6 +1402,7 @@
       rezygnacja: 'Koniec gry – decyzja o rezygnacji'
     }[typ];
     $('wynik-naglowek').textContent = nag;
+    pokazGif(typ === 'wygrana' ? 'wygrana' : kwota > 0 ? 'nagroda' : 'ponownie');
     $('wynik-kwota').textContent = zl(kwota);
     let opis = '';
     if (typ === 'wygrana') opis = 'Odpowiedziałeś(-aś) poprawnie na wszystkie 15 pytań z tematu <b>' + esc(gra.temat.nazwa) + '</b>!';
@@ -1349,6 +1426,30 @@
     renderTop('top-start');
     pokazEkran('ekran-koniec');
     if (typ === 'wygrana') { dzwiek('wygrana'); konfetti(); }
+  }
+
+  /* animacje na ekranie końcowym – pliki GIF w folderze gry (jeśli pliku brak, po prostu go nie widać) */
+  const GIFY = {
+    wygrana:  { plik: 'wygrana.gif',          opis: 'Wygrana – milion złotych!' },
+    nagroda:  { plik: 'nagroda.gif',          opis: 'Nagroda – gracz zabiera wygraną' },
+    ponownie: { plik: 'sprobuj-ponownie.gif', opis: 'Spróbuj ponownie' }
+  };
+  let gifyWczytane = false;
+  function wczytajGify() {            // wczytuje GIF-y w tle podczas gry, żeby na końcu pojawiły się od razu
+    if (gifyWczytane) return;
+    gifyWczytane = true;
+    Object.values(GIFY).forEach(g => { const im = new Image(); im.src = g.plik; });
+  }
+  function pokazGif(rodzaj) {
+    const img = $('wynik-gif'), g = GIFY[rodzaj];
+    img.hidden = true;
+    if (!g) return;
+    img.onload = () => { img.hidden = false; };
+    img.onerror = () => { img.hidden = true; };
+    img.alt = g.opis;
+    img.removeAttribute('src');
+    img.src = g.plik;
+    if (img.complete && img.naturalWidth) img.hidden = false;
   }
 
   function konfetti() {

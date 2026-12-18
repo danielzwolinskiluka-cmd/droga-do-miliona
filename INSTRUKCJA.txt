@@ -9,6 +9,14 @@ DROGA DO MILIONA – INSTRUKCJA
 2. PRZENOSZENIE NA INNY KOMPUTER
    Skopiuj CAŁY folder (pendrive, e-mail, dysk w chmurze). Pliki
    Gra.html i pytania.js muszą zawsze leżeć razem w tym samym folderze.
+   Obok nich leżą też animacje (pliki .gif) i folder  ikony.
+
+   NA TELEFONIE (Android)
+   Gra jest też w internecie:
+     https://danielzwolinskiluka-cmd.github.io/droga-do-miliona/
+   Otwórz ten adres w Chrome, a potem menu ⋮ → „Dodaj do ekranu
+   głównego” (albo „Zainstaluj aplikację”). Na ekranie telefonu pojawi
+   się ikona gry „Do Miliona”, a gra otworzy się na cały ekran.
 
 3. ZASADY GRY
    - Przed grą wpisz swoje imię – pojawi się na liście TOP 10.
@@ -34,6 +42,15 @@ DROGA DO MILIONA – INSTRUKCJA
    - Gra czeka, aż przeczytasz wyjaśnienie: kliknij „Dalej” (albo Enter).
      Czas czytania nie liczy się do czasu odpowiedzi.
    - Wyjaśnienia można wyłączyć w ustawieniach (wyjasnienia: false).
+
+   ANIMACJE NA KONIEC GRY
+   Na ekranie z wynikiem pojawia się animacja (zostaje do końca):
+     wygrana.gif           – wygrana miliona,
+     nagroda.gif           – gracz kończy z nagrodą (kwota gwarantowana
+                             po błędzie albo pieniądze zabrane przy rezygnacji),
+     sprobuj-ponownie.gif  – gracz kończy z 0 zł.
+   Animację można podmienić: wstaw do folderu własny plik .gif
+   o takiej samej nazwie (małe litery, bez spacji i polskich znaków).
 
    MUZYKA
    - Podczas gry w tle gra muzyka dopasowana do tematu, np. baśniowa przy
