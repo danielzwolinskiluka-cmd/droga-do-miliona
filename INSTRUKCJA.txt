@@ -1,0 +1,119 @@
+DROGA DO MILIONA – INSTRUKCJA
+=============================
+
+1. URUCHOMIENIE
+   Kliknij dwukrotnie plik  Gra.html  – gra otworzy się w przeglądarce
+   (Edge, Chrome, Firefox – dowolna). Nie trzeba niczego instalować
+   ani mieć internetu.
+
+2. PRZENOSZENIE NA INNY KOMPUTER
+   Skopiuj CAŁY folder (pendrive, e-mail, dysk w chmurze). Pliki
+   Gra.html i pytania.js muszą zawsze leżeć razem w tym samym folderze.
+
+3. ZASADY GRY
+   - Przed grą wpisz swoje imię – pojawi się na liście TOP 10.
+   - 15 pytań, każde z 4 odpowiedziami (A, B, C, D).
+   - Na każdą odpowiedź masz 60 sekund (zegar u góry ekranu). Jeśli nie
+     zatwierdzisz odpowiedzi na czas, liczy się to jak błędna odpowiedź.
+   - Kwoty: 100 zł ... 1 000 000 zł.
+   - Kwoty gwarantowane: 1 000 zł (pytanie 5) i 32 000 zł (pytanie 10).
+     Po błędnej odpowiedzi wygrywasz ostatnią osiągniętą kwotę gwarantowaną.
+   - W każdej chwili możesz zrezygnować i zabrać dotychczasową wygraną.
+   - Koła ratunkowe (każde raz na grę):
+       50:50                  – usuwa dwie błędne odpowiedzi,
+       Telefon do przyjaciela – przyjaciel podpowiada (nie zawsze ma rację!),
+       Pytanie do publiczności – wykres głosów widowni.
+     Im trudniejsze pytanie, tym częściej podpowiedzi są mylne.
+   - Sterowanie: kliknij odpowiedź (albo klawisz A–D), potem
+     „Ostateczna odpowiedź” (albo Enter).
+
+   WYJAŚNIENIA (nauka przez zabawę)
+   - Po każdej odpowiedzi – poprawnej, błędnej, po upływie czasu i przy
+     rezygnacji – pojawia się karta z poprawną odpowiedzią i krótkim
+     wyjaśnieniem, skąd ona się bierze.
+   - Gra czeka, aż przeczytasz wyjaśnienie: kliknij „Dalej” (albo Enter).
+     Czas czytania nie liczy się do czasu odpowiedzi.
+   - Wyjaśnienia można wyłączyć w ustawieniach (wyjasnienia: false).
+
+   MUZYKA
+   - Podczas gry w tle gra muzyka dopasowana do tematu, np. baśniowa przy
+     Harrym Potterze, mazurek przy temacie o Polsce. Melodia jest
+     układana od nowa w każdej grze, a na trudniejszych pytaniach
+     przyspiesza i robi się gęstsza.
+   - Przycisk 🎵 włącza i wyłącza muzykę, przycisk 🔊 – efekty dźwiękowe.
+
+   LISTA TOP 10
+   - Po każdej grze wynik trafia do listy TOP 10 (o kolejności decyduje
+     wygrana, a przy równej wygranej – krótszy łączny czas odpowiedzi).
+   - Lista jest zapisywana w przeglądarce na danym komputerze. Po
+     przeniesieniu gry na inny komputer lista zaczyna się od nowa.
+   - Listę można wyczyścić przyciskiem „Wyczyść listę wyników”
+     na ekranie startowym.
+
+4. WŁASNE PYTANIA
+   Otwórz plik  pytania.js  w Notatniku
+   (prawy przycisk myszy > Otwórz za pomocą > Notatnik).
+
+   Pytania wpisuje się w takim formacie:
+
+       TEMAT: Kosmos
+       MUZYKA: kosmos
+
+       POZIOM: 1
+       P: Która planeta jest najbliżej Słońca?
+       A: Wenus
+       B: Merkury
+       C: Mars
+       D: Ziemia
+       POPRAWNA: B
+       W: Merkury to najmniejsza planeta i najbliższa Słońcu.
+
+   - TEMAT:     nazwa tematu. Możesz dopisać kilka tematów – gracz wybierze
+                jeden przed grą. Wszystkie pytania w grze pochodzą z tego tematu.
+   - MUZYKA:    (nieobowiązkowe, zaraz pod linią TEMAT) rodzaj muzyki w tle:
+                    teleturniej – napięcie jak w studiu telewizyjnym,
+                    magia       – baśniowa, tajemnicza,
+                    polska      – mazurek, ludowa,
+                    kosmos      – przestrzenna, spokojna,
+                    swieta      – świąteczna, z dzwoneczkami sań,
+                    szkola      – wesoła, szkolna, z ksylofonem,
+                    brak        – bez muzyki.
+                Bez tej linii gra sama dobierze muzykę po nazwie tematu.
+   - POZIOM:    skala trudności od 1 do 3. Dotyczy wszystkich kolejnych pytań
+                aż do następnej linii POZIOM.
+                    1 = łatwe    (pytania 1–5,   do 1 000 zł)
+                    2 = średnie  (pytania 6–10,  do 32 000 zł)
+                    3 = trudne   (pytania 11–15, do 1 000 000 zł)
+   - P:         treść pytania (w jednej linii).
+   - A: B: C: D: cztery odpowiedzi.
+   - POPRAWNA:  litera poprawnej odpowiedzi.
+   - W:         (nieobowiązkowe) wyjaśnienie pokazywane po odpowiedzi.
+                Dłuższe wyjaśnienie można rozpisać na kilka linii W:.
+                Pytanie bez wyjaśnienia pokaże tylko poprawną odpowiedź.
+   - Linie zaczynające się od # to komentarze.
+
+   Każdy temat potrzebuje co najmniej 15 pytań, najlepiej po 5 lub więcej
+   na każdy poziom. Jeśli pytań jest więcej, gra losuje je za każdym razem,
+   więc kolejne rozgrywki się różnią. Brakujące pytania na danym poziomie
+   gra uzupełnia z poziomów sąsiednich.
+
+   WAŻNE:
+   - Nie usuwaj znaków  `  (grawis) na początku i na końcu listy pytań
+     i nie używaj tego znaku w treści pytań.
+   - Zapisz plik w kodowaniu UTF-8 (w Notatniku: Plik > Zapisz jako >
+     Kodowanie: UTF-8), inaczej polskie litery mogą się źle wyświetlać.
+   - Po zapisaniu pliku odśwież grę w przeglądarce (klawisz F5).
+   - Jeśli w pliku jest błąd (np. brak linii POPRAWNA), na ekranie startowym
+     pojawi się lista uwag z numerami linii do poprawienia.
+
+5. USTAWIENIA
+   Na początku pliku pytania.js możesz zmienić:
+       tytul:             tytuł gry wyświetlany na ekranie startowym,
+       mieszajOdpowiedzi: true  – odpowiedzi są losowo przestawiane,
+                          false – kolejność jak w pliku,
+       dzwieki:           true / false – dźwięki włączone na starcie,
+       czasNaOdpowiedz:   liczba sekund na odpowiedź (domyślnie 60),
+                          0 – gra bez limitu czasu,
+       muzyka:            true / false – muzyka w tle włączona na starcie,
+       glosnoscMuzyki:    głośność muzyki od 0 (cisza) do 1 (najgłośniej),
+       wyjasnienia:       true / false – wyjaśnienie po każdej odpowiedzi.

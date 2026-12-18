@@ -1,0 +1,4551 @@
+/* ===========================================================================
+   PLIK Z PYTANIAMI – edytuj go w Notatniku (prawy przycisk > Otwórz za pomocą > Notatnik)
+
+   USTAWIENIA (poniżej) – możesz zmienić tytuł gry, to, czy odpowiedzi
+   mają być losowo przestawiane (true = tak, false = nie), dźwięki,
+   czas na odpowiedź w sekundach, muzykę i jej głośność oraz to, czy po
+   każdej odpowiedzi pokazywać wyjaśnienie.
+
+   PYTANIA wpisuj pomiędzy dwoma znakami ` (tzw. grawis) – na samym początku
+   i na samym końcu listy. NIE usuwaj tych znaków i nie używaj ich w pytaniach.
+
+   FORMAT:
+     TEMAT: Nazwa tematu     – rozpoczyna nowy temat (można mieć kilka tematów,
+                               gracz wybierze jeden na początku gry)
+     MUZYKA: magia           – (opcjonalnie, zaraz pod TEMAT) muzyka w tle:
+                                 teleturniej = napięcie jak w studiu
+                                 magia       = baśniowa, tajemnicza
+                                 polska      = mazurek, ludowa
+                                 kosmos      = przestrzenna, spokojna
+                                 swieta      = świąteczna, z dzwoneczkami sań
+                                 szkola      = wesoła, szkolna, z ksylofonem
+                                 brak        = bez muzyki
+                               Bez tej linii gra dobierze muzykę po nazwie tematu.
+     POZIOM: 1               – poziom trudności kolejnych pytań (1–3):
+                                 1 = łatwe   -> pytania 1–5   (do 1 000 zł)
+                                 2 = średnie -> pytania 6–10  (do 32 000 zł)
+                                 3 = trudne  -> pytania 11–15 (do 1 000 000 zł)
+     P: treść pytania
+     A: odpowiedź A
+     B: odpowiedź B
+     C: odpowiedź C
+     D: odpowiedź D
+     POPRAWNA: B             – litera poprawnej odpowiedzi
+     W: wyjaśnienie          – (opcjonalnie) krótkie wyjaśnienie, pokazywane po
+                               odpowiedzi, żeby gracz dowiedział się, dlaczego
+                               tak jest (może być w kilku liniach W:)
+
+   Każdy temat musi mieć co najmniej 15 pytań. Najlepiej po min. 5 na każdy
+   poziom – im więcej pytań, tym bardziej różnorodne gry (pytania są losowane).
+   Linie zaczynające się od # są komentarzami i są pomijane.
+   Zapisuj plik z kodowaniem UTF-8 (domyślne w Notatniku).
+   =========================================================================== */
+
+var USTAWIENIA = {
+  tytul: "Droga do Miliona",
+  mieszajOdpowiedzi: true,
+  dzwieki: true,
+  czasNaOdpowiedz: 60,     // sekundy na odpowiedź; 0 = bez limitu czasu
+  muzyka: true,            // muzyka w tle podczas gry (można ją też wyłączyć przyciskiem 🎵)
+  glosnoscMuzyki: 0.6,     // głośność muzyki od 0 do 1
+  wyjasnienia: true        // po każdej odpowiedzi pokazuj wyjaśnienie (true = tak, false = nie)
+};
+
+var PYTANIA = `
+
+TEMAT: Polska – historia i geografia
+MUZYKA: polska
+
+# ================================== POZIOM 1 – pytania 1–5 (do 1 000 zł)
+POZIOM: 1
+
+P: Jakie miasto jest stolicą Polski?
+A: Kraków
+B: Warszawa
+C: Gdańsk
+D: Poznań
+POPRAWNA: B
+W: Warszawa jest stolicą Polski od przełomu XVI i XVII wieku, kiedy przeniósł się do niej dwór króla Zygmunta III Wazy. Wcześniej stolicą był Kraków.
+
+P: Która rzeka jest najdłuższą rzeką w Polsce?
+A: Odra
+B: Warta
+C: Wisła
+D: Bug
+POPRAWNA: C
+W: Wisła ma ok. 1047 km długości. Płynie od Beskidu Śląskiego (źródła na Baraniej Górze) aż do Morza Bałtyckiego.
+
+P: Jaki ptak znajduje się w godle Polski?
+A: Orzeł biały
+B: Bocian
+C: Sokół
+D: Łabędź
+POPRAWNA: A
+W: W godle Polski jest biały orzeł w złotej koronie na czerwonym tle. Według legendy Lech zobaczył go w gnieździe i tam założył Gniezno.
+
+P: Jakie kolory ma flaga Polski?
+A: Biały i niebieski
+B: Czerwony i zielony
+C: Żółty i czerwony
+D: Biały i czerwony
+POPRAWNA: D
+W: Flaga Polski ma dwa poziome pasy: biały u góry i czerwony na dole. Kolory pochodzą z godła: białego orła na czerwonym polu.
+
+P: Nad jakim morzem leży Polska?
+A: Północnym
+B: Bałtyckim
+C: Czarnym
+D: Śródziemnym
+POPRAWNA: B
+W: Polska leży nad Morzem Bałtyckim. Wybrzeże ma ok. 500 km i ciągnie się od Świnoujścia do Mierzei Wiślanej.
+
+P: Według legendy pod którym wzgórzem mieszkał smok pokonany przez szewczyka Skubę?
+A: Wawel
+B: Giewont
+C: Jasna Góra
+D: Łysa Góra
+POPRAWNA: A
+W: Smok mieszkał w jamie pod Wzgórzem Wawelskim w Krakowie. Szewczyk Skuba podrzucił mu barana wypchanego siarką i smok pękł od wypitej wody.
+
+P: Kto jest autorem „Pana Tadeusza”?
+A: Juliusz Słowacki
+B: Henryk Sienkiewicz
+C: Adam Mickiewicz
+D: Bolesław Prus
+POPRAWNA: C
+W: „Pana Tadeusza” napisał Adam Mickiewicz i wydał w 1834 roku w Paryżu. To nasza epopeja narodowa, zaczynająca się słowami „Litwo! Ojczyzno moja!”.
+
+P: Jak nazywa się najwyższy szczyt w Polsce?
+A: Śnieżka
+B: Rysy
+C: Giewont
+D: Kasprowy Wierch
+POPRAWNA: B
+W: Rysy w Tatrach mają 2499 m n.p.m. (najwyższy wierzchołek leży po stronie słowackiej). To najwyższy szczyt Polski.
+
+P: W którym roku wybuchła II wojna światowa?
+A: 1914
+B: 1920
+C: 1939
+D: 1945
+POPRAWNA: C
+W: II wojna światowa wybuchła 1 września 1939 roku atakiem Niemiec na Polskę. 17 września od wschodu zaatakował też Związek Radziecki.
+
+P: Kto był pierwszym historycznie potwierdzonym władcą Polski?
+A: Mieszko I
+B: Bolesław Chrobry
+C: Kazimierz Wielki
+D: Władysław Łokietek
+POPRAWNA: A
+W: Mieszko I z dynastii Piastów to pierwszy władca Polski potwierdzony w źródłach historycznych. Panował od ok. 960 do 992 roku.
+
+P: Który kompozytor urodził się w Żelazowej Woli?
+A: Stanisław Moniuszko
+B: Karol Szymanowski
+C: Krzysztof Penderecki
+D: Fryderyk Chopin
+POPRAWNA: D
+W: Fryderyk Chopin urodził się w Żelazowej Woli koło Sochaczewa w 1810 roku. Był genialnym pianistą i kompozytorem.
+
+P: Które miasto razem z Gdańskiem i Gdynią tworzy Trójmiasto?
+A: Sopot
+B: Elbląg
+C: Hel
+D: Władysławowo
+POPRAWNA: A
+W: Trójmiasto tworzą Gdańsk, Gdynia i Sopot. Sopot słynie z najdłuższego drewnianego mola w Europie.
+
+# ================================== POZIOM 2 – pytania 6–10 (do 32 000 zł)
+POZIOM: 2
+
+P: W którym roku przyjęto chrzest Polski?
+A: 1000
+B: 966
+C: 1025
+D: 1410
+POPRAWNA: B
+W: Chrzest Polski odbył się w 966 roku, gdy chrześcijaństwo przyjął Mieszko I. Uważa się go za początek państwa polskiego.
+
+P: W którym roku odbyła się bitwa pod Grunwaldem?
+A: 1385
+B: 1466
+C: 1525
+D: 1410
+POPRAWNA: D
+W: Bitwa pod Grunwaldem odbyła się 15 lipca 1410 roku. Wojska Władysława Jagiełły pokonały Zakon Krzyżacki.
+
+P: Która uczona jako jedyna Polka otrzymała dwukrotnie Nagrodę Nobla?
+A: Maria Skłodowska-Curie
+B: Wisława Szymborska
+C: Olga Tokarczuk
+D: Irena Sendlerowa
+POPRAWNA: A
+W: Maria Skłodowska-Curie dostała Nagrodę Nobla z fizyki w 1903 roku i z chemii w 1911 roku. Odkryła polon i rad.
+
+P: Kto był pierwszym prezydentem III RP wybranym w wyborach powszechnych?
+A: Wojciech Jaruzelski
+B: Tadeusz Mazowiecki
+C: Lech Wałęsa
+D: Aleksander Kwaśniewski
+POPRAWNA: C
+W: Lech Wałęsa, przywódca „Solidarności”, wygrał pierwsze powszechne wybory prezydenckie w 1990 roku.
+
+P: Jak nazywa się największe pod względem powierzchni jezioro w Polsce?
+A: Mamry
+B: Hańcza
+C: Gopło
+D: Śniardwy
+POPRAWNA: D
+W: Śniardwy na Mazurach mają ok. 113 km² i są największym jeziorem w Polsce. Najgłębsza jest Hańcza.
+
+P: W którym roku uchwalono Konstytucję 3 Maja?
+A: 1772
+B: 1791
+C: 1795
+D: 1815
+POPRAWNA: B
+W: Konstytucję 3 Maja uchwalono w 1791 roku. Była pierwszą taką ustawą w Europie i drugą na świecie, po amerykańskiej.
+
+P: Który król założył w 1364 roku Akademię Krakowską?
+A: Kazimierz Wielki
+B: Władysław Jagiełło
+C: Bolesław Chrobry
+D: Zygmunt Stary
+POPRAWNA: A
+W: Akademię Krakowską założył w 1364 roku Kazimierz Wielki. Dziś to Uniwersytet Jagielloński, najstarsza uczelnia w Polsce.
+
+P: Jak nazywa się najgłębsze jezioro w Polsce?
+A: Śniardwy
+B: Morskie Oko
+C: Hańcza
+D: Drawsko
+POPRAWNA: C
+W: Hańcza na Suwalszczyźnie ma ok. 108 m głębokości. Jest najgłębszym jeziorem w Polsce.
+
+P: W którym roku Polska wstąpiła do Unii Europejskiej?
+A: 1999
+B: 2001
+C: 2007
+D: 2004
+POPRAWNA: D
+W: Polska wstąpiła do Unii Europejskiej 1 maja 2004 roku, razem z dziewięcioma innymi krajami.
+
+P: W którym mieście urodził się Mikołaj Kopernik?
+A: Kraków
+B: Toruń
+C: Frombork
+D: Olsztyn
+POPRAWNA: B
+W: Mikołaj Kopernik urodził się w Toruniu w 1473 roku. W jego domu rodzinnym jest dziś muzeum.
+
+P: Kto był pierwszym koronowanym królem Polski?
+A: Mieszko I
+B: Mieszko II
+C: Bolesław Chrobry
+D: Kazimierz Odnowiciel
+POPRAWNA: C
+W: Bolesław Chrobry, syn Mieszka I, koronował się na króla w 1025 roku, krótko przed śmiercią.
+
+P: Ile województw liczy Polska od reformy z 1999 roku?
+A: 14
+B: 16
+C: 18
+D: 49
+POPRAWNA: B
+W: Od reformy administracyjnej z 1999 roku Polska jest podzielona na 16 województw. Wcześniej było ich 49.
+
+# ================================== POZIOM 3 – pytania 11–15 (do 1 000 000 zł)
+POZIOM: 3
+
+P: W którym roku złożono hołd pruski na krakowskim Rynku?
+A: 1466
+B: 1525
+C: 1569
+D: 1410
+POPRAWNA: B
+W: Hołd pruski złożył w 1525 roku Albrecht Hohenzollern królowi Zygmuntowi Staremu. Scenę namalował Jan Matejko.
+
+P: W którym roku zawarto unię lubelską?
+A: 1385
+B: 1413
+C: 1569
+D: 1596
+POPRAWNA: C
+W: Unię lubelską zawarto w 1569 roku za Zygmunta Augusta. Polska i Litwa połączyły się w Rzeczpospolitą Obojga Narodów.
+
+P: Który władca przeniósł stolicę z Krakowa do Warszawy?
+A: Stefan Batory
+B: Jan III Sobieski
+C: Władysław IV Waza
+D: Zygmunt III Waza
+POPRAWNA: D
+W: Zygmunt III Waza przeniósł dwór do Warszawy na przełomie XVI i XVII wieku. Upamiętnia go Kolumna Zygmunta.
+
+P: Jak nazywa się pierwszy Polak, który poleciał w kosmos?
+A: Mirosław Hermaszewski
+B: Sławosz Uznański
+C: Jerzy Kukuczka
+D: Marek Kamiński
+POPRAWNA: A
+W: Mirosław Hermaszewski poleciał w kosmos w 1978 roku na statku Sojuz 30. Jest jedynym Polakiem w kosmosie aż do lotu Sławosza Uznańskiego w 2025 roku.
+
+P: Który polski pisarz otrzymał Nagrodę Nobla w 1905 roku?
+A: Władysław Reymont
+B: Stefan Żeromski
+C: Czesław Miłosz
+D: Henryk Sienkiewicz
+POPRAWNA: D
+W: Henryk Sienkiewicz dostał Nagrodę Nobla w 1905 roku, m.in. za „Quo vadis”. Napisał też „Trylogię” i „W pustyni i w puszczy”.
+
+P: W którym roku odbyła się bitwa pod Wiedniem, w której wojskami dowodził Jan III Sobieski?
+A: 1660
+B: 1673
+C: 1683
+D: 1699
+POPRAWNA: C
+W: Bitwa pod Wiedniem odbyła się 12 września 1683 roku. Szarża husarii Jana III Sobieskiego rozbiła armię turecką.
+
+TEMAT: Harry Potter – książki
+MUZYKA: magia
+
+# ================================== POZIOM 1 – pytania 1–5 (do 1 000 zł)
+POZIOM: 1
+
+P: Jak nazywa się szkoła magii, do której uczęszcza Harry Potter?
+A: Durmstrang
+B: Hogwart
+C: Beauxbatons
+D: Akademia Merlina
+POPRAWNA: B
+W: Harry uczy się w Hogwarcie, Szkole Magii i Czarodziejstwa, ukrytej w szkockich górach. Mugole widzą w jej miejscu tylko ruiny.
+
+P: Ile domów jest w Hogwarcie?
+A: Trzy
+B: Pięć
+C: Cztery
+D: Sześć
+POPRAWNA: C
+W: W Hogwarcie są cztery domy: Gryffindor, Hufflepuff, Ravenclaw i Slytherin. Nazwy pochodzą od czworga założycieli szkoły.
+
+P: Do którego domu Tiara Przydziału przydziela Harry'ego?
+A: Gryffindor
+B: Slytherin
+C: Ravenclaw
+D: Hufflepuff
+POPRAWNA: A
+W: Tiara Przydziału wahała się, czy nie wysłać Harry'ego do Slytherinu. Harry poprosił w myślach, żeby tak się nie stało, i trafił do Gryffindoru.
+
+P: Jak ma na imię najlepszy przyjaciel Harry'ego z rodziny Weasleyów?
+A: Percy
+B: Fred
+C: Charlie
+D: Ron
+POPRAWNA: D
+W: Ron Weasley poznaje Harry'ego w ekspresie do Hogwartu, gdy dosiada się do jego przedziału. Od tej chwili są najlepszymi przyjaciółmi.
+
+P: Jak nazywa się sowa Harry'ego?
+A: Errol
+B: Hedwiga
+C: Świstoświnka
+D: Hermes
+POPRAWNA: B
+W: Śnieżnobiałą sowę Hedwigę Harry dostał od Hagrida na jedenaste urodziny. Imię znalazł w podręczniku do historii magii.
+
+P: Kto jest dyrektorem Hogwartu przez większą część serii?
+A: Severus Snape
+B: Minerwa McGonagall
+C: Albus Dumbledore
+D: Korneliusz Knot
+POPRAWNA: C
+W: Albus Dumbledore jest dyrektorem Hogwartu przez prawie całą serię. Uchodzi za największego czarodzieja swoich czasów.
+
+P: Jaki kształt ma blizna na czole Harry'ego?
+A: Błyskawicy
+B: Gwiazdy
+C: Półksiężyca
+D: Krzyżyka
+POPRAWNA: A
+W: Blizna w kształcie błyskawicy powstała, gdy Voldemort rzucił na małego Harry'ego zaklęcie uśmiercające. Zaklęcie odbiło się dzięki ofierze matki.
+
+P: Jak nazywa się główny czarny charakter serii?
+A: Gellert Grindelwald
+B: Lucjusz Malfoy
+C: Peter Pettigrew
+D: Lord Voldemort
+POPRAWNA: D
+W: Lord Voldemort to najgroźniejszy czarnoksiężnik. Czarodzieje boją się wymawiać jego imię i mówią „Sam-Wiesz-Kto”.
+
+P: U jakiej rodziny wychowywał się Harry po śmierci rodziców?
+A: U Weasleyów
+B: U Dursleyów
+C: U Grangerów
+D: U Longbottomów
+POPRAWNA: B
+W: Po śmierci rodziców Harry trafił do Dursleyów: ciotki Petunii, siostry Lily, jej męża Vernona i syna Dudleya.
+
+P: Jak ma na imię kuzyn Harry'ego?
+A: Dean
+B: Draco
+C: Dudley
+D: Dennis
+POPRAWNA: C
+W: Dudley Dursley to rozpieszczony kuzyn Harry'ego, syn Petunii i Vernona. Przez lata dokuczał Harry'emu.
+
+P: Gdzie spał Harry w domu Dursleyów, zanim dostał list z Hogwartu?
+A: W komórce pod schodami
+B: Na strychu
+C: W garażu
+D: W piwnicy
+POPRAWNA: A
+W: Harry spał w komórce pod schodami, wśród pająków. Dopiero gdy przyszły listy z Hogwartu, dostał drugi pokój Dudleya.
+
+P: Jak czarodzieje nazywają ludzi, którzy nie potrafią czarować?
+A: Charłakami
+B: Goblinami
+C: Skrzatami
+D: Mugolami
+POPRAWNA: D
+W: Mugolami nazywa się ludzi bez magicznych zdolności. Czarodziej urodzony w rodzinie mugoli, jak Hermiona, to czarodziej mugolskiego pochodzenia.
+
+P: Jak nazywa się sport czarodziejów rozgrywany na miotłach?
+A: Gargulki
+B: Quidditch
+C: Eksplodujący dureń
+D: Szachy czarodziejów
+POPRAWNA: B
+W: W quidditcha gra się na miotłach trzema rodzajami piłek: kaflem, dwoma tłuczkami i zniczem.
+
+P: Na jakiej pozycji gra Harry w drużynie quidditcha?
+A: Obrońcy
+B: Pałkarza
+C: Szukającego
+D: Ścigającego
+POPRAWNA: C
+W: Harry gra na pozycji szukającego, a do drużyny trafił już na pierwszym roku. To wyjątek, bo pierwszoroczni zwykle nie grają.
+
+P: Jak nazywa się mała, złota, skrzydlata piłeczka w quidditchu?
+A: Znicz
+B: Kafel
+C: Tłuczek
+D: Gargulek
+POPRAWNA: A
+W: Znicz to mała, złota, skrzydlata piłeczka. Jej złapanie daje drużynie 150 punktów i kończy mecz.
+
+P: Kto jest gajowym i strażnikiem kluczy w Hogwarcie?
+A: Argus Filch
+B: Horacy Slughorn
+C: Aberforth Dumbledore
+D: Rubeus Hagrid
+POPRAWNA: D
+W: Rubeus Hagrid to półolbrzym, gajowy i strażnik kluczy w Hogwarcie. To on przyniósł Harry'emu wiadomość, że jest czarodziejem.
+
+P: Z którego peronu odjeżdża ekspres do Hogwartu?
+A: Z peronu siódmego i pół
+B: Z peronu dziewiątego i trzy czwarte
+C: Z peronu dziesiątego i ćwierć
+D: Z peronu trzynastego
+POPRAWNA: B
+W: Na peron dziewiąty i trzy czwarte wchodzi się, przechodząc przez barierkę między peronami 9 i 10. Wyjaśnia to Harry'emu pani Weasley.
+
+P: Z którego londyńskiego dworca odjeżdża ekspres do Hogwartu?
+A: Paddington
+B: Victoria
+C: King's Cross
+D: Waterloo
+POPRAWNA: C
+W: Ekspres Hogwart odjeżdża z dworca King's Cross w Londynie, zawsze 1 września o godzinie jedenastej.
+
+P: Jak ma na imię przyjaciółka Harry'ego, najzdolniejsza uczennica na roku?
+A: Hermiona
+B: Ginny
+C: Luna
+D: Parvati
+POPRAWNA: A
+W: Hermiona Granger to najzdolniejsza uczennica na roku. Nauczyła się na pamięć podręczników jeszcze przed przyjazdem do szkoły.
+
+P: Kto uczy eliksirów w pierwszych pięciu tomach?
+A: Remus Lupin
+B: Filius Flitwick
+C: Gilderoy Lockhart
+D: Severus Snape
+POPRAWNA: D
+W: Severus Snape uczy eliksirów przez pięć pierwszych tomów, w lochach Hogwartu. W szóstym tomie zostaje nauczycielem obrony przed czarną magią.
+
+P: Jaki tytuł nosi pierwszy tom serii?
+A: Harry Potter i Komnata Tajemnic
+B: Harry Potter i Kamień Filozoficzny
+C: Harry Potter i Czara Ognia
+D: Harry Potter i Zakon Feniksa
+POPRAWNA: B
+W: Pierwszy tom to „Harry Potter i Kamień Filozoficzny”, wydany w 1997 roku. W Polsce ukazał się w 2000 roku w przekładzie Andrzeja Polkowskiego.
+
+P: Ile tomów liczy główna seria o Harrym Potterze?
+A: Pięć
+B: Sześć
+C: Siedem
+D: Osiem
+POPRAWNA: C
+W: Główna seria liczy siedem tomów, po jednym na każdy rok nauki Harry'ego w Hogwarcie.
+
+P: Kto jest autorką książek o Harrym Potterze?
+A: J.K. Rowling
+B: Agatha Christie
+C: Astrid Lindgren
+D: Ursula K. Le Guin
+POPRAWNA: A
+W: Autorką serii jest brytyjska pisarka J.K. Rowling. Pomysł na Harry'ego wpadł jej do głowy podczas podróży pociągiem.
+
+P: Jak nazywa się czapka, która przydziela uczniów do domów?
+A: Czapka Wyboru
+B: Kapelusz Założycieli
+C: Korona Hogwartu
+D: Tiara Przydziału
+POPRAWNA: D
+W: Tiara Przydziału należała kiedyś do Godryka Gryffindora. Na powitalnej uczcie śpiewa piosenkę i przydziela pierwszorocznych do domów.
+
+P: Jakie zwierzę jest symbolem Gryffindoru?
+A: Orzeł
+B: Lew
+C: Borsuk
+D: Wąż
+POPRAWNA: B
+W: Symbolem Gryffindoru jest lew, a barwami czerwień i złoto. Gryfoni słyną z odwagi.
+
+P: Jakie zwierzę jest symbolem Slytherinu?
+A: Lew
+B: Borsuk
+C: Wąż
+D: Kruk
+POPRAWNA: C
+W: Symbolem Slytherinu jest wąż, a barwami zieleń i srebro. Ślizgoni słyną z ambicji i sprytu.
+
+P: Do którego domu trafia Draco Malfoy?
+A: Slytherin
+B: Ravenclaw
+C: Gryffindor
+D: Hufflepuff
+POPRAWNA: A
+W: Draco Malfoy trafił do Slytherinu, tak jak cała jego czystokrwista rodzina.
+
+P: Jak mają na imię bliźniacy Weasleyowie?
+A: Bill i Charlie
+B: Percy i Ron
+C: Fred i Percy
+D: Fred i George
+POPRAWNA: D
+W: Fred i George Weasleyowie to dowcipnisie i pałkarze Gryffindoru. Później zakładają sklep z magicznymi psikusami.
+
+P: Jaki kolor włosów mają wszyscy Weasleyowie?
+A: Czarny
+B: Rudy
+C: Blond
+D: Brązowy
+POPRAWNA: B
+W: Wszyscy Weasleyowie mają rude włosy i piegi, więc łatwo ich rozpoznać.
+
+P: Jak nazywa się szczur Rona?
+A: Krzywołap
+B: Kieł
+C: Parszywek
+D: Puszek
+POPRAWNA: C
+W: Parszywek wcześniej należał do Percy'ego. W trzecim tomie wychodzi na jaw, że to animag Peter Pettigrew.
+
+P: Jak nazywa się kot Hermiony?
+A: Krzywołap
+B: Pani Norris
+C: Parszywek
+D: Zgredek
+POPRAWNA: A
+W: Krzywołap, rudy kot Hermiony, jest w połowie kuguchronem. Dlatego od razu wyczuł, że Parszywek nie jest zwykłym szczurem.
+
+P: Jak nazywa się trójgłowy pies pilnujący Kamienia Filozoficznego?
+A: Kieł
+B: Norbert
+C: Hardodziob
+D: Puszek
+POPRAWNA: D
+W: Puszek należy do Hagrida. Zasypia, gdy usłyszy muzykę.
+
+P: Jak nazywa się skrzat domowy, który w drugim tomie ostrzega Harry'ego przed powrotem do szkoły?
+A: Stworek
+B: Zgredek
+C: Mrużka
+D: Gryfek
+POPRAWNA: B
+W: Zgredek, skrzat Malfoyów, ostrzegał Harry'ego przed niebezpieczeństwem w Hogwarcie. Dlatego zablokował mu przejście na peron i zaczarował tłuczka.
+
+P: Co musi dostać od swojego pana skrzat domowy, aby stać się wolnym?
+A: Złotą monetę
+B: Różdżkę
+C: Część garderoby
+D: List od ministra
+POPRAWNA: C
+W: Skrzat staje się wolny, gdy pan da mu część garderoby. Harry podstępem sprawił, że Lucjusz Malfoy dał Zgredkowi skarpetkę.
+
+P: Jak nazywa się dziewczyna-duch, która nawiedza łazienkę w Hogwarcie?
+A: Jęcząca Marta
+B: Szara Dama
+C: Gruba Dama
+D: Pani Pince
+POPRAWNA: A
+W: Jęcząca Marta to duch uczennicy zabitej przez bazyliszka. W jej łazience jest wejście do Komnaty Tajemnic.
+
+P: Które zaklęcie służy do rozbrojenia przeciwnika?
+A: Lumos
+B: Accio
+C: Alohomora
+D: Expelliarmus
+POPRAWNA: D
+W: Expelliarmus wytrąca różdżkę z ręki przeciwnika. To ulubione zaklęcie Harry'ego i stało się jego znakiem rozpoznawczym.
+
+P: Które zaklęcie zapala światło na końcu różdżki?
+A: Nox
+B: Lumos
+C: Incendio
+D: Aguamenti
+POPRAWNA: B
+W: Lumos zapala światło na końcu różdżki, a Nox je gasi. Nazwa pochodzi od łacińskiego „lumen”, czyli światło.
+
+P: Które zaklęcie otwiera zamknięte drzwi i zamki?
+A: Accio
+B: Reparo
+C: Alohomora
+D: Riddikulus
+POPRAWNA: C
+W: Alohomora otwiera zamki i drzwi. Hermiona użyła go w pierwszym tomie, gdy uciekali przed woźnym.
+
+P: Jakim zaklęciem uczniowie na pierwszych zajęciach z zaklęć unoszą piórko w powietrze?
+A: Wingardium Leviosa
+B: Expecto Patronum
+C: Petrificus Totalus
+D: Lumos
+POPRAWNA: A
+W: Wingardium Leviosa unosi przedmioty. Hermiona poprawiała Rona, że trzeba mówić „Le-wi-o-sa”, a później Ron uratował ją przed trollem tym właśnie zaklęciem.
+
+P: Czym Harry i Ron dostają się do Hogwartu na początku drugiego tomu?
+A: Błędnym Rycerzem
+B: Na miotłach
+C: Przez sieć Fiuu
+D: Latającym samochodem
+POPRAWNA: D
+W: Harry i Ron nie mogli przejść przez barierkę na peron, więc polecieli do szkoły zaczarowanym Fordem Anglia pana Weasleya.
+
+P: W jakie drzewo uderzają Harry i Ron latającym samochodem?
+A: W Dąb Założycieli
+B: W Wierzbę Bijącą
+C: W Zakazany Buk
+D: W Jesion Strażnika
+POPRAWNA: B
+W: Samochód uderzył w Wierzbę Bijącą, która okłada gałęziami wszystko, co się do niej zbliży. Pod jej korzeniami jest tajne przejście.
+
+P: Jak nazywa się wioska zamieszkana wyłącznie przez czarodziejów, leżąca obok Hogwartu?
+A: Little Whinging
+B: Dolina Godryka
+C: Hogsmeade
+D: Ottery St Catchpole
+POPRAWNA: C
+W: Hogsmeade to jedyna wioska w Wielkiej Brytanii zamieszkana tylko przez czarodziejów. Uczniowie od trzeciego roku mogą ją odwiedzać w weekendy.
+
+P: Jak nazywa się bank czarodziejów?
+A: Bank Gringotta
+B: Skarbiec Merlina
+C: Bank Pokątny
+D: Złoty Kocioł
+POPRAWNA: A
+W: Bank Gringotta na ulicy Pokątnej przechowuje pieniądze czarodziejów w podziemnych skrytkach.
+
+P: Kto prowadzi bank czarodziejów?
+A: Skrzaty domowe
+B: Centaury
+C: Olbrzymy
+D: Gobliny
+POPRAWNA: D
+W: Bank prowadzą gobliny, zręczne w liczeniu pieniędzy. Uważa się, że okradzenie Gringotta jest niemal niemożliwe.
+
+P: Na jakiej ulicy w Londynie czarodzieje robią zakupy szkolne?
+A: Na Privet Drive
+B: Na ulicy Pokątnej
+C: Na Grimmauld Place
+D: Na ulicy Czarodziejskiej
+POPRAWNA: B
+W: Ulica Pokątna to ukryta czarodziejska ulica handlowa w Londynie. Kupuje się tam różdżki, szaty, księgi i składniki eliksirów.
+
+P: W którym sklepie Harry kupuje swoją pierwszą różdżkę?
+A: U Borgina i Burkesa
+B: U Floriana Fortescue
+C: U Ollivandera
+D: W Esach i Floresach
+POPRAWNA: C
+W: Różdżki u Ollivandera „same wybierają czarodzieja”. Harry dostał różdżkę bliźniaczą do różdżki Voldemorta.
+
+P: Jak nazywa się londyński pub, przez który wchodzi się na ulicę Pokątną?
+A: Dziurawy Kocioł
+B: Trzy Miotły
+C: Pod Świńskim Łbem
+D: Złoty Gryf
+POPRAWNA: A
+W: Dziurawy Kocioł to stary pub, którego mugole nie zauważają. Przez mur na jego podwórzu wchodzi się na ulicę Pokątną.
+
+P: Jakie zwierzę Hagrid podarował Harry'emu na jedenaste urodziny?
+A: Kota
+B: Ropuchę
+C: Szczura
+D: Sowę
+POPRAWNA: D
+W: Na jedenaste urodziny Hagrid kupił Harry'emu sowę, Hedwigę. Był to pierwszy prawdziwy prezent w życiu Harry'ego.
+
+P: Jak nazywa się więzienie dla czarodziejów?
+A: Nurmengard
+B: Azkaban
+C: Tower
+D: Gringott
+POPRAWNA: B
+W: Azkaban to twierdza-więzienie na wyspie na Morzu Północnym. Syriusz Black jako pierwszy z niego uciekł.
+
+P: Kto pilnuje więźniów w Azkabanie w pierwszych tomach?
+A: Gobliny
+B: Śmierciożercy
+C: Dementorzy
+D: Trolle
+POPRAWNA: C
+W: Azkabanu pilnują dementorzy, którzy wysysają z ludzi szczęście. Ich pocałunek odbiera duszę.
+
+P: Którym zaklęciem przywołuje się patronusa, by odpędzić dementorów?
+A: Expecto Patronum
+B: Expelliarmus
+C: Avada Kedavra
+D: Wingardium Leviosa
+POPRAWNA: A
+W: Expecto Patronum przywołuje patronusa, srebrzystą postać zrodzoną ze szczęśliwych wspomnień. Odpędza dementorów.
+
+P: Jak nazywają się zwolennicy Lorda Voldemorta?
+A: Aurorzy
+B: Huncwoci
+C: Zakon Feniksa
+D: Śmierciożercy
+POPRAWNA: D
+W: Zwolennicy Voldemorta to śmierciożercy. Na przedramieniu noszą Mroczny Znak, czaszkę z wężem.
+
+P: Kto jest ojcem chrzestnym Harry'ego?
+A: Remus Lupin
+B: Syriusz Black
+C: Artur Weasley
+D: Rubeus Hagrid
+POPRAWNA: B
+W: Ojcem chrzestnym Harry'ego jest Syriusz Black, najlepszy przyjaciel Jamesa Pottera, niesłusznie skazany na Azkaban.
+
+P: Jak mieli na imię rodzice Harry'ego?
+A: Artur i Molly
+B: Vernon i Petunia
+C: James i Lily
+D: Frank i Alicja
+POPRAWNA: C
+W: Rodzice Harry'ego, James i Lily Potterowie, zginęli z ręki Voldemorta w Dolinie Godryka, gdy Harry miał rok.
+
+P: Ile lat kończy Harry, gdy dowiaduje się, że jest czarodziejem?
+A: Jedenaście
+B: Dziesięć
+C: Dwanaście
+D: Trzynaście
+POPRAWNA: A
+W: Harry dowiaduje się, że jest czarodziejem, w swoje jedenaste urodziny. W tym wieku zaczyna się naukę w Hogwarcie.
+
+P: Jakie stworzenie wykluwa się z jaja, które Hagrid wygrał w karty w pierwszym tomie?
+A: Hipogryf
+B: Feniks
+C: Bazyliszek
+D: Smok
+POPRAWNA: D
+W: Hagrid wygrał smocze jajo w karty od zakapturzonego nieznajomego. Był to przebrany profesor Quirrell, który chciał wyciągnąć od niego, jak ominąć Puszka.
+
+P: Jak Hagrid nazywa swojego małego smoka w pierwszym tomie?
+A: Puszek
+B: Norbert
+C: Aragog
+D: Kieł
+POPRAWNA: B
+W: Smok Norbert był norweskim kolczastym. Odesłano go do Rumunii, do Charliego Weasleya.
+
+P: Jak nazywa się zrzędliwy woźny Hogwartu?
+A: Horacy
+B: Irytek
+C: Argus Filch
+D: Gilderoy
+POPRAWNA: C
+W: Argus Filch to woźny i charłak, czyli osoba z czarodziejskiej rodziny bez magicznych zdolności. Nie znosi uczniów.
+
+P: Jak nazywa się kotka woźnego Hogwartu?
+A: Pani Norris
+B: Pani Hooch
+C: Pani Pince
+D: Pani Pomfrey
+POPRAWNA: A
+W: Pani Norris to kotka Filcha, która pilnuje korytarzy. W drugim tomie została spetryfikowana przez bazyliszka.
+
+P: Jak nazywa się złośliwy poltergeist z Hogwartu?
+A: Krwawy Baron
+B: Gruby Mnich
+C: Prawie Bezgłowy Nick
+D: Irytek
+POPRAWNA: D
+W: Irytek to poltergeist, który robi psikusy uczniom i nauczycielom. Słucha się tylko Krwawego Barona.
+
+P: Która nauczycielka uczy transmutacji i jest opiekunką Gryffindoru?
+A: Pomona Sprout
+B: Minerwa McGonagall
+C: Sybilla Trelawney
+D: Dolores Umbridge
+POPRAWNA: B
+W: Minerwa McGonagall uczy transmutacji, czyli zamieniania jednych rzeczy w inne. Jest też opiekunką Gryffindoru i zastępczynią dyrektora.
+
+P: W jakie zwierzę potrafi się zmieniać profesor McGonagall?
+A: W sowę
+B: W psa
+C: W kota
+D: W szczura
+POPRAWNA: C
+W: McGonagall jest animagiem i zmienia się w pręgowaną kotkę z obwódkami wokół oczu, które przypominają jej okulary.
+
+P: Kto jest opiekunem Slytherinu w pierwszych pięciu tomach?
+A: Severus Snape
+B: Horacy Slughorn
+C: Filius Flitwick
+D: Kwiryniusz Quirrell
+POPRAWNA: A
+W: Severus Snape jest opiekunem Slytherinu. Faworyzuje Ślizgonów, a Gryfonom odejmuje punkty.
+
+P: Jak nazywają się słodycze, wśród których trafiają się smaki np. wymiocin czy woskowiny?
+A: Czekoladowe żaby
+B: Musy-świstusy
+C: Lukrecjowe różdżki
+D: Fasolki Wszystkich Smaków Bertiego Botta
+POPRAWNA: D
+W: Fasolki Wszystkich Smaków Bertiego Botta mają naprawdę wszystkie smaki, także szpinaku, wątróbki, a nawet woskowiny. Dumbledore trafił kiedyś na wymiocinowy.
+
+P: Do jakich słodyczy dołączane są karty ze sławnymi czarodziejami?
+A: Do lizaków
+B: Do czekoladowych żab
+C: Do gum balonowych
+D: Do cukrowych piórek
+POPRAWNA: B
+W: Do czekoladowych żab dołącza się karty ze sławnymi czarodziejami. Z karty z Dumbledore'em Harry dowiedział się o Nicolasie Flamelu.
+
+P: Jak nazywa się dom rodziny Weasleyów?
+A: Muszelka
+B: Dwór
+C: Nora
+D: Grota
+POPRAWNA: C
+W: Nora to krzywy, kilkupiętrowy dom Weasleyów, trzymający się dzięki magii. Wisi w nim zegar, który pokazuje, gdzie jest każdy z domowników.
+
+P: Jaką miotłę dostaje Harry w pierwszym roku nauki?
+A: Nimbus 2000
+B: Błyskawicę
+C: Zmiatacz 7
+D: Kometę 260
+POPRAWNA: A
+W: Nimbus 2000 dała Harry'emu profesor McGonagall, gdy przyjęto go do drużyny. W trzecim tomie miotła rozbiła się o Wierzbę Bijącą.
+
+P: Jaki magiczny przedmiot Harry dostaje anonimowo na Boże Narodzenie w pierwszym tomie?
+A: Miotłę
+B: Zmieniacz czasu
+C: Mapę Huncwotów
+D: Pelerynę-niewidkę
+POPRAWNA: D
+W: Pelerynę-niewidkę przysłał Harry'emu Dumbledore z liścikiem „Używaj jej dobrze”. Okazało się, że to jedno z Insygniów Śmierci.
+
+P: Do kogo wcześniej należała peleryna-niewidka Harry'ego?
+A: Do Dumbledore'a
+B: Do jego ojca
+C: Do Syriusza Blacka
+D: Do Hagrida
+POPRAWNA: B
+W: Peleryna należała do Jamesa Pottera, ojca Harry'ego. Przechodziła z pokolenia na pokolenie od Ignotusa Peverella.
+
+P: Czyja twarz ukrywała się pod turbanem profesora Quirrella?
+A: Syriusza Blacka
+B: Petera Pettigrew
+C: Lorda Voldemorta
+D: Lucjusza Malfoya
+POPRAWNA: C
+W: Z tyłu głowy Quirrella, pod turbanem, ukrywała się twarz Voldemorta. Czarnoksiężnik dzielił z nim ciało.
+
+P: Jak ma na imię ojciec Draco Malfoya?
+A: Lucjusz
+B: Severus
+C: Bartemiusz
+D: Korneliusz
+POPRAWNA: A
+W: Lucjusz Malfoy to bogaty śmierciożerca. Podrzucił Ginny pamiętnik Toma Riddle'a.
+
+P: Jak nazywa się najpopularniejsza gazeta czarodziejów?
+A: Żongler
+B: Czarownica
+C: Wieczorny Czarodziej
+D: Prorok Codzienny
+POPRAWNA: D
+W: „Prorok Codzienny” to gazeta czarodziejów z ruchomymi zdjęciami. Pisze w nim m.in. plotkarska dziennikarka Rita Skeeter.
+
+P: Przy pomocy jakich zwierząt czarodzieje najczęściej wysyłają listy?
+A: Gołębi
+B: Sów
+C: Kruków
+D: Kotów
+POPRAWNA: B
+W: Czarodzieje wysyłają listy sowami, które znajdą adresata wszędzie. W Hogwarcie jest specjalna sowiarnia.
+
+P: Jak ma na imię jedyna siostra Rona?
+A: Luna
+B: Lavender
+C: Ginny
+D: Fleur
+POPRAWNA: C
+W: Ginny to najmłodsza z Weasleyów i jedyna dziewczyna wśród siedmiorga rodzeństwa. W przyszłości zostaje żoną Harry'ego.
+
+P: Jak ma na imię mama Rona?
+A: Molly
+B: Petunia
+C: Narcyza
+D: Lily
+POPRAWNA: A
+W: Molly Weasley to ciepła i stanowcza mama siedmiorga dzieci. Co roku robi Harry'emu sweter na święta.
+
+P: Z jakiej rodziny pochodzi Hermiona Granger?
+A: Z rodziny czystej krwi
+B: Z rodziny charłaków
+C: Z rodziny półolbrzymów
+D: Z rodziny mugoli
+POPRAWNA: D
+W: Hermiona pochodzi z rodziny mugoli, a jej rodzice są dentystami. Malfoy obrażał ją z tego powodu.
+
+P: Jak nazywa się pisarz i celebryta, który w drugim tomie uczy obrony przed czarną magią?
+A: Remus Lupin
+B: Gilderoy Lockhart
+C: Kwiryniusz Quirrell
+D: Horacy Slughorn
+POPRAWNA: B
+W: Gilderoy Lockhart przypisywał sobie cudze bohaterskie czyny i wymazywał świadkom pamięć. W końcu zaklęcie mu się odbiło i sam stracił pamięć.
+
+P: Kim okazuje się profesor Remus Lupin?
+A: Wampirem
+B: Animagiem
+C: Wilkołakiem
+D: Centaurem
+POPRAWNA: C
+W: Remus Lupin od dziecka jest wilkołakiem i podczas pełni zmienia się w wilka. Eliksir tojadowy od Snape'a pomaga mu zachować rozum.
+
+P: Jakim stworzeniem jest Hardodziob?
+A: Hipogryfem
+B: Gryfem
+C: Pegazem
+D: Testralem
+POPRAWNA: A
+W: Hardodziob to hipogryf: przód ma orła, a tył konia. Kłania się tylko temu, kto ukłoni się pierwszy.
+
+P: Jak nazywa się pies Hagrida?
+A: Puszek
+B: Łapa
+C: Ripper
+D: Kieł
+POPRAWNA: D
+W: Kieł to wielki brytan Hagrida, który mimo wyglądu jest strasznym tchórzem.
+
+P: Jaki ptak należy do Albusa Dumbledore'a?
+A: Sowa śnieżna
+B: Feniks
+C: Kruk
+D: Orzeł
+POPRAWNA: B
+W: Fawkes to feniks Dumbledore'a. Odradza się z popiołów, a jego łzy leczą rany.
+
+P: Kto zabija Albusa Dumbledore'a na Wieży Astronomicznej?
+A: Draco Malfoy
+B: Bellatriks Lestrange
+C: Severus Snape
+D: Lord Voldemort
+POPRAWNA: C
+W: Snape zabił Dumbledore'a na Wieży Astronomicznej. W siódmym tomie okazuje się, że Dumbledore sam o to poprosił, bo i tak umierał.
+
+P: Jak brzmi zaklęcie uśmiercające, jedno z Zaklęć Niewybaczalnych?
+A: Avada Kedavra
+B: Crucio
+C: Imperio
+D: Sectumsempra
+POPRAWNA: A
+W: Avada Kedavra zabija na miejscu i nie ma przed nią obrony. Pozostałe Zaklęcia Niewybaczalne to Cruciatus i Imperius.
+
+P: Jak czarodzieje nazywają Harry'ego Pottera, bo jako niemowlę przetrwał atak Voldemorta?
+A: Chłopiec, który zwyciężył
+B: Chłopiec z blizną
+C: Wybraniec losu
+D: Chłopiec, który przeżył
+POPRAWNA: D
+W: Harry jako jedyny przeżył zaklęcie uśmiercające, dlatego nazywają go „Chłopcem, który przeżył”.
+
+P: Jak nazywa się turniej szkół magii rozgrywany w czwartym tomie?
+A: Puchar Domów
+B: Turniej Trójmagiczny
+C: Mistrzostwa Świata
+D: Turniej Czterech Żywiołów
+POPRAWNA: B
+W: W Turnieju Trójmagicznym rywalizują Hogwart, Beauxbatons i Durmstrang. W czwartym tomie wyjątkowo startuje czterech zawodników.
+
+P: Co wybiera reprezentantów szkół do Turnieju Trójmagicznego?
+A: Tiara Przydziału
+B: Minister Magii
+C: Czara Ognia
+D: Losowanie dyrektorów
+POPRAWNA: C
+W: Czara Ognia to magiczny puchar, który wybiera reprezentanta każdej szkoły. Ktoś podstępem wrzucił do niej nazwisko Harry'ego.
+
+P: Jak nazywa się tajna organizacja walcząca z Voldemortem, założona przez Dumbledore'a?
+A: Zakon Feniksa
+B: Gwardia Dumbledore'a
+C: Klub Ślimaka
+D: Biuro Aurorów
+POPRAWNA: A
+W: Zakon Feniksa założył Dumbledore do walki z Voldemortem. Jego siedziba mieści się przy Grimmauld Place 12.
+
+P: Jak nazywa się tajna grupa uczniów, w której Harry uczy obrony przed czarną magią?
+A: Zakon Feniksa
+B: Huncwoci
+C: Klub Pojedynków
+D: Gwardia Dumbledore'a
+POPRAWNA: D
+W: Gwardię Dumbledore'a założyli uczniowie, gdy Umbridge zakazała praktycznej nauki obrony. Spotykali się w Pokoju Życzeń.
+
+P: Jak nazywa się nauczycielka w różowych strojach, która w piątym tomie przejmuje władzę w Hogwarcie?
+A: Sybilla Trelawney
+B: Dolores Umbridge
+C: Rita Skeeter
+D: Bellatriks Lestrange
+POPRAWNA: B
+W: Dolores Umbridge, urzędniczka ministerstwa, uwielbia róż i kotki. Została Wielkim Inkwizytorem, a potem dyrektorką Hogwartu.
+
+P: Jak ma na imię Lovegood, ekscentryczna przyjaciółka Harry'ego z Ravenclawu?
+A: Lavender
+B: Ginny
+C: Luna
+D: Cho
+POPRAWNA: C
+W: Luna Lovegood z Ravenclawu wierzy w niezwykłe stworzenia, a jej tata wydaje gazetę „Żongler”.
+
+P: Który uczeń Gryffindoru jest zapominalski i ma ropuchę?
+A: Neville Longbottom
+B: Seamus Finnigan
+C: Dean Thomas
+D: Colin Creevey
+POPRAWNA: A
+W: Neville Longbottom jest zapominalski i ma ropuchę Teodorę. Z czasem staje się jednym z największych bohaterów.
+
+P: Przy jakiej ulicy mieszkają Dursleyowie?
+A: Pokątnej
+B: Grimmauld Place
+C: Spinner's End
+D: Privet Drive
+POPRAWNA: D
+W: Dursleyowie mieszkają przy Privet Drive 4 w miejscowości Little Whinging. Dumbledore zostawił tam Harry'ego jako niemowlę.
+
+P: Jak brzmi prawdziwe imię i nazwisko Lorda Voldemorta?
+A: Gellert Grindelwald
+B: Tom Riddle
+C: Bartemiusz Crouch
+D: Lucjusz Malfoy
+POPRAWNA: B
+W: Voldemort to Tom Marvolo Riddle. Z liter tego imienia ułożył anagram „Jestem Lord Voldemort”.
+
+P: Kim jest Aragog?
+A: Olbrzymim wężem
+B: Smokiem
+C: Olbrzymim pająkiem
+D: Centaurem
+POPRAWNA: C
+W: Aragog to ogromny pająk, akromantula, którego Hagrid wychował od małego. Mieszka z rodziną w Zakazanym Lesie.
+
+P: Jak nazywa się wąż Lorda Voldemorta?
+A: Nagini
+B: Bazyliszek
+C: Kaa
+D: Serpensortia
+POPRAWNA: A
+W: Nagini to wielka wężyca Voldemorta. Jest też jednym z jego horkruksów.
+
+P: Co widzi Harry, kiedy patrzy w Zwierciadło Ain Eingarp?
+A: Kamień Filozoficzny
+B: Siebie jako kapitana drużyny
+C: Parę wełnianych skarpet
+D: Swoją rodzinę
+POPRAWNA: D
+W: Zwierciadło Ain Eingarp pokazuje najskrytsze pragnienie patrzącego. Harry, który był sierotą, zobaczył w nim swoją rodzinę.
+
+P: W jaką grę musi zagrać Ron, aby przejść jedno z zabezpieczeń Kamienia Filozoficznego?
+A: W gargulki
+B: W szachy
+C: W eksplodującego durnia
+D: W karty
+POPRAWNA: B
+W: Ron rozegrał partię zaczarowanych szachów, sam stając jako figura. Poświęcił się, żeby Harry mógł iść dalej.
+
+P: Który z synów Weasleyów jest najmłodszy?
+A: Percy
+B: Fred
+C: Ron
+D: Charlie
+POPRAWNA: C
+W: Ron jest najmłodszym synem Weasleyów. Najmłodszym dzieckiem jest jego siostra Ginny.
+
+P: Gdzie pracuje Artur Weasley, tata Rona?
+A: W Ministerstwie Magii
+B: W banku Gringotta
+C: W Hogwarcie
+D: W Proroku Codziennym
+POPRAWNA: A
+W: Artur Weasley pracuje w Ministerstwie Magii, w Urzędzie Niewłaściwego Użycia Produktów Mugoli. Uwielbia mugolskie wynalazki.
+
+P: Jak nazywa się złota moneta czarodziejów?
+A: Knut
+B: Sykl
+C: Dukat
+D: Galeon
+POPRAWNA: D
+W: Galeon to złota moneta czarodziejów. Mniejsze są srebrne sykle i brązowe knuty.
+
+
+# ================================== POZIOM 2 – pytania 6–10 (do 32 000 zł)
+POZIOM: 2
+
+P: Ilu zawodników liczy jedna drużyna quidditcha na boisku?
+A: Siedmiu
+B: Pięciu
+C: Jedenastu
+D: Dziewięciu
+POPRAWNA: A
+W: Drużyna quidditcha liczy siedmiu graczy: trzech ścigających, dwóch pałkarzy, obrońcę i szukającego.
+
+P: Ile punktów otrzymuje drużyna, której szukający złapie znicz?
+A: 50
+B: 100
+C: 200
+D: 150
+POPRAWNA: D
+W: Złapanie znicza daje 150 punktów i kończy mecz. To aż tyle co 15 goli.
+
+P: Którą piłką ścigający zdobywają gole, wrzucając ją do jednej z trzech obręczy?
+A: Zniczem
+B: Kaflem
+C: Tłuczkiem
+D: Gargulkiem
+POPRAWNA: B
+W: Ścigający podają sobie kafel i wrzucają go do jednej z trzech obręczy rywali. Każdy gol to 10 punktów.
+
+P: Kim widzi siebie Ron w Zwierciadle Ain Eingarp?
+A: Ministrem Magii
+B: Najbogatszym czarodziejem świata
+C: Prefektem naczelnym i kapitanem drużyny quidditcha
+D: Aurorem, który pokonał Voldemorta
+POPRAWNA: C
+W: Ron, młodszy brat wielu zdolnych braci, zobaczył w lustrze siebie jako prefekta naczelnego i kapitana drużyny quidditcha. Pragnął się wyróżnić.
+
+P: Jak kończy się formuła ujawniająca Mapę Huncwotów: „Przysięgam uroczyście, że…”?
+A: …knuję coś niedobrego
+B: …będę przestrzegać regulaminu
+C: …nikomu nie zdradzę tajemnicy
+D: …jestem prawdziwym Huncwotem
+POPRAWNA: A
+W: Formuła brzmi: „Przysięgam uroczyście, że knuję coś niedobrego”. Mapę Huncwotów stworzyli Lunatyk, Glizdogon, Łapa i Rogacz.
+
+P: Który z Huncwotów nosił przydomek Glizdogon?
+A: Syriusz Black
+B: James Potter
+C: Remus Lupin
+D: Peter Pettigrew
+POPRAWNA: D
+W: Glizdogonem był Peter Pettigrew, który zmieniał się w szczura. Inne przydomki to Lunatyk (Lupin), Łapa (Syriusz) i Rogacz (James).
+
+P: W jakie zwierzę zmienia się Syriusz Black jako animag?
+A: W jelenia
+B: W dużego czarnego psa
+C: W wilka
+D: W kruka
+POPRAWNA: B
+W: Syriusz zmienia się w dużego czarnego psa i stąd jego przydomek Łapa. W tej postaci uciekł z Azkabanu.
+
+P: Jaką postać przybiera patronus Harry'ego?
+A: Łani
+B: Feniksa
+C: Jelenia
+D: Lwa
+POPRAWNA: C
+W: Patronus Harry'ego to jeleń, tak jak animagiczna postać jego ojca, Rogacza.
+
+P: Jaką postać przybiera patronus Hermiony?
+A: Wydry
+B: Kota
+C: Łabędzia
+D: Zająca
+POPRAWNA: A
+W: Patronus Hermiony przybiera postać wydry. Patronus odzwierciedla charakter czarodzieja.
+
+P: Jaki potwór ukrywa się w Komnacie Tajemnic?
+A: Akromantula
+B: Smok
+C: Mantykora
+D: Bazyliszek
+POPRAWNA: D
+W: W Komnacie Tajemnic ukrywa się bazyliszek, wielki wąż, którego spojrzenie zabija. Uczniowie widzieli go tylko w odbiciu, więc zostali jedynie spetryfikowani.
+
+P: Czym Harry zabija bazyliszka w Komnacie Tajemnic?
+A: Zaklęciem Avada Kedavra
+B: Mieczem Godryka Gryffindora
+C: Kłem feniksa
+D: Zatrutym sztyletem
+POPRAWNA: B
+W: Harry wyciągnął miecz Godryka Gryffindora z Tiary Przydziału, którą przyniósł mu feniks Fawkes. Miecz pojawia się dla prawdziwego Gryfona.
+
+P: Kto, opętany przez pamiętnik Toma Riddle'a, otwiera Komnatę Tajemnic w drugim tomie?
+A: Neville Longbottom
+B: Draco Malfoy
+C: Ginny Weasley
+D: Rubeus Hagrid
+POPRAWNA: C
+W: Ginny Weasley pisała w pamiętniku Toma Riddle'a, który przejął nad nią kontrolę. To ona nieświadomie otwierała Komnatę.
+
+P: Z jakim smokiem walczy Harry w pierwszym zadaniu Turnieju Trójmagicznego?
+A: Z rogogonem węgierskim
+B: Z chińskim ogniomiotem
+C: Z walijskim zielonym
+D: Ze szwedzkim krótkopyskim
+POPRAWNA: A
+W: Harry'emu przypadł rogogon węgierski, najgroźniejszy ze smoków. Przywołał swoją miotłę i zdobył złote jajo.
+
+P: Dzięki czemu Harry może oddychać pod wodą podczas drugiego zadania turnieju?
+A: Dzięki eliksirowi wielosokowemu
+B: Dzięki zaklęciu bąblogłowy
+C: Dzięki korzeniowi mandragory
+D: Dzięki skrzelozielu
+POPRAWNA: D
+W: Skrzeloziele to roślina, po której zjedzeniu wyrastają skrzela i błony między palcami. Dzięki niej Harry mógł przez godzinę pływać pod wodą.
+
+P: Kogo Harry musi uratować z dna jeziora w drugim zadaniu turnieju?
+A: Hermionę
+B: Rona
+C: Ginny
+D: Cho Chang
+POPRAWNA: B
+W: Na dnie jeziora czekało „to, czego najbardziej zawodnikowi brakuje”. Dla Harry'ego był to Ron.
+
+P: Z kim Hermiona idzie na Bal Bożonarodzeniowy?
+A: Z Ronem
+B: Z Cedrikiem Diggorym
+C: Z Wiktorem Krumem
+D: Z Neville'em
+POPRAWNA: C
+W: Hermiona poszła na bal z Wiktorem Krumem, gwiazdą quidditcha z Durmstrangu. Ron był o to bardzo zazdrosny.
+
+P: Kto przez cały czwarty rok podszywa się pod Alastora „Szalonookiego” Moody'ego?
+A: Barty Crouch junior
+B: Peter Pettigrew
+C: Igor Karkarow
+D: Ludo Bagman
+POPRAWNA: A
+W: Barty Crouch junior podszywał się pod Moody'ego, regularnie pijąc eliksir wielosokowy. Prawdziwy Moody był uwięziony w kufrze.
+
+P: Jak nazywa się eliksir, który pozwala przybrać wygląd innej osoby?
+A: Felix Felicis
+B: Veritaserum
+C: Amortencja
+D: Eliksir wielosokowy
+POPRAWNA: D
+W: Eliksir wielosokowy pozwala na godzinę przybrać wygląd innej osoby. Dodaje się do niego jej włos.
+
+P: Kim okazuje się tajemniczy Książę Półkrwi?
+A: Tomem Riddle'em
+B: Severusem Snape'em
+C: Syriuszem Blackiem
+D: Horacym Slughornem
+POPRAWNA: B
+W: Książę Półkrwi to Snape, a przydomek ułożył od nazwiska matki, Eileen Prince. Jego ojciec był mugolem.
+
+P: Jak nazywa się eliksir, który przynosi szczęście w każdym przedsięwzięciu?
+A: Amortencja
+B: Wywar Żywej Śmierci
+C: Felix Felicis
+D: Veritaserum
+POPRAWNA: C
+W: Felix Felicis, czyli płynne szczęście, sprawia, że wszystko się udaje. Harry wygrał fiolkę na pierwszej lekcji u Slughorna.
+
+P: Kto uczy eliksirów w szóstym tomie?
+A: Horacy Slughorn
+B: Severus Snape
+C: Remus Lupin
+D: Pomona Sprout
+POPRAWNA: A
+W: Horacy Slughorn wrócił do Hogwartu w szóstym tomie i przejął eliksiry. Snape objął wtedy obronę przed czarną magią.
+
+P: Czym Harry ratuje życie otrutego Rona w gabinecie Slughorna?
+A: Łzą feniksa
+B: Eliksirem wielosokowym
+C: Zaklęciem Episkey
+D: Bezoarem
+POPRAWNA: D
+W: Bezoar to kamień z żołądka kozy, który chroni przed większością trucizn. Harry wyczytał o nim w podręczniku Księcia Półkrwi.
+
+P: Ile horkruksów Voldemort stworzył celowo?
+A: Siedem
+B: Sześć
+C: Pięć
+D: Trzy
+POPRAWNA: B
+W: Voldemort celowo stworzył sześć horkruksów, by rozbić duszę na siedem części. Siódmym, przypadkowym, okazał się sam Harry.
+
+P: Kto ukrywał się pod inicjałami R.A.B. na liściku w fałszywym medalionie?
+A: Rabastan Lestrange
+B: Rubeus Hagrid
+C: Regulus Arcturus Black
+D: Ronald Bilius Weasley
+POPRAWNA: C
+W: R.A.B. to Regulus Arcturus Black, młodszy brat Syriusza. Był śmierciożercą, ale odwrócił się od Voldemorta i ukradł jego medalion.
+
+P: Kto zdradza Umbridge spotkania Gwardii Dumbledore'a?
+A: Marietta Edgecombe
+B: Cho Chang
+C: Zachariasz Smith
+D: Lavender Brown
+POPRAWNA: A
+W: Spotkania Gwardii zdradziła Marietta Edgecombe, przyjaciółka Cho Chang. Hermiona zaczarowała listę, więc na twarzy zdrajczyni pojawiły się pryszcze układające się w napis.
+
+P: Co Harry musiał pisać na szlabanie u Umbridge specjalnym piórem, które wycinało słowa na jego dłoni?
+A: Że nie będzie się spóźniał
+B: Że będzie szanował nauczycieli
+C: Że nie będzie walczył na korytarzach
+D: Że nie wolno mu opowiadać kłamstw
+POPRAWNA: D
+W: Harry musiał pisać, że nie wolno mu opowiadać kłamstw. Krwawe pióro Umbridge zostawiało te słowa wycięte na jego dłoni.
+
+P: Pod jakim adresem znajduje się dom rodziny Blacków, siedziba Zakonu Feniksa?
+A: Privet Drive 4
+B: Grimmauld Place 12
+C: Ulica Pokątna 93
+D: Spinner's End 7
+POPRAWNA: B
+W: Dom rodu Blacków stoi przy Grimmauld Place 12 w Londynie. Jest ukryty zaklęciem Fideliusa.
+
+P: Jak nazywa się stary skrzat domowy rodu Blacków?
+A: Zgredek
+B: Mrużka
+C: Stworek
+D: Gryfek
+POPRAWNA: C
+W: Stworek to stary, zrzędliwy skrzat Blacków. Po śmierci Syriusza zaczął służyć Harry'emu i z czasem go polubił.
+
+P: Kto zabija Syriusza Blacka w Departamencie Tajemnic?
+A: Bellatriks Lestrange
+B: Lucjusz Malfoy
+C: Lord Voldemort
+D: Peter Pettigrew
+POPRAWNA: A
+W: Bellatriks Lestrange, kuzynka Syriusza, trafiła go zaklęciem, a on wpadł za zasłonę w kamiennym łuku. Zniknął za nią na zawsze.
+
+P: Który z tych przedmiotów NIE jest jednym z Insygniów Śmierci?
+A: Czarna Różdżka
+B: Kamień Wskrzeszenia
+C: Peleryna-niewidka
+D: Zmieniacz czasu
+POPRAWNA: D
+W: Insygnia Śmierci to Czarna Różdżka, Kamień Wskrzeszenia i Peleryna-niewidka. Zmieniacz czasu do nich nie należy.
+
+P: Gdzie Harry pochował Zgredka?
+A: Na błoniach Hogwartu
+B: W ogrodzie Muszelki
+C: W Dolinie Godryka
+D: Obok Nory
+POPRAWNA: B
+W: Zgredek zginął, ratując przyjaciół z dworu Malfoyów. Harry pochował go łopatą, bez magii, w ogrodzie Muszelki, domu Billa i Fleur.
+
+P: Kto zabija węża Nagini podczas bitwy o Hogwart?
+A: Harry Potter
+B: Ron Weasley
+C: Neville Longbottom
+D: Hermiona Granger
+POPRAWNA: C
+W: Neville wyciągnął z Tiary Przydziału miecz Gryffindora i ściął Nagini. Zniszczył w ten sposób ostatni horkruks.
+
+P: Kto pokonuje Bellatriks Lestrange w bitwie o Hogwart?
+A: Molly Weasley
+B: Minerwa McGonagall
+C: Ginny Weasley
+D: Nimfadora Tonks
+POPRAWNA: A
+W: Molly Weasley pokonała Bellatriks w pojedynku, broniąc swojej córki Ginny.
+
+P: Jaką postać przybiera patronus Severusa Snape'a?
+A: Węża
+B: Kruka
+C: Nietoperza
+D: Łani
+POPRAWNA: D
+W: Patronus Snape'a to łania, taki sam jak patronus Lily Potter. Snape kochał ją przez całe życie.
+
+P: W jaki sposób Harry, Ron i Hermiona uciekają z banku Gringotta?
+A: Przez kominek
+B: Na grzbiecie smoka
+C: Świstoklikiem
+D: Na miotłach
+POPRAWNA: B
+W: Ukradli z banku czaszę Helgi Hufflepuff, a potem uciekli na grzbiecie smoka pilnującego skrytek.
+
+P: Jak ma na imię młodszy syn Harry'ego i Ginny?
+A: James Syriusz
+B: Teddy Remus
+C: Albus Severus
+D: Artur Rubeus
+POPRAWNA: C
+W: Dzieci Harry'ego i Ginny to James Syriusz, Albus Severus i Lily Luna. Albus dostał imiona po dwóch dyrektorach Hogwartu.
+
+P: Jak nazywa się czarodziej, który potrafi rozmawiać z wężami?
+A: Wężousty
+B: Animag
+C: Metamorfomag
+D: Legilimenta
+POPRAWNA: A
+W: Wężousty rozmawia z wężami w języku wężomowy. Harry umiał to, bo w jego bliźnie był kawałek duszy Voldemorta.
+
+P: Dzięki czemu Hermiona w trzecim tomie chodzi na kilka zajęć odbywających się w tym samym czasie?
+A: Dzięki eliksirowi wielosokowemu
+B: Dzięki pelerynie-niewidce
+C: Dzięki specjalnemu pozwoleniu McGonagall
+D: Dzięki zmieniaczowi czasu
+POPRAWNA: D
+W: Hermiona dostała zmieniacz czasu od McGonagall. Cofała się nim w czasie, żeby chodzić na wszystkie zajęcia.
+
+P: W kogo zmienia się bogin, gdy staje przed nim Neville?
+A: W Bellatriks Lestrange
+B: W profesora Snape'a
+C: W ogromnego pająka
+D: W dementora
+POPRAWNA: B
+W: Bogin zmienia się w to, czego najbardziej się boimy. Neville bał się Snape'a i ubrał go w wyobraźni w strój swojej babci.
+
+P: Do której szkoły magii uczęszcza Wiktor Krum?
+A: Do Beauxbatons
+B: Do Hogwartu
+C: Do Durmstrangu
+D: Do Salem
+POPRAWNA: C
+W: Wiktor Krum uczy się w Durmstrangu, szkole słynącej z surowości i czarnej magii. Fleur Delacour pochodzi z Beauxbatons.
+
+P: Jak brzmi w polskim przekładzie zaklęcie oszałamiające, w oryginale „Stupefy”?
+A: Drętwota
+B: Zamroź
+C: Ogłuszacz
+D: Paraliż
+POPRAWNA: A
+W: Stupefy w polskim przekładzie to „Drętwota”. Zaklęcie oszałamia i obezwładnia przeciwnika.
+
+P: Który centaur zostaje nauczycielem wróżbiarstwa w piątym tomie?
+A: Zakała
+B: Ronan
+C: Magorian
+D: Firenzo
+POPRAWNA: D
+W: Firenzo to centaur, którego Dumbledore zatrudnił jako nauczyciela wróżbiarstwa. Za to inne centaury wygnały go z lasu.
+
+P: Jakie stworzenia ciągną powozy wiozące uczniów ze stacji do Hogwartu?
+A: Hipogryfy
+B: Testrale
+C: Abraksany
+D: Jednorożce
+POPRAWNA: B
+W: Testrale to skrzydlate, szkieletowate konie. Widzą je tylko ci, którzy widzieli czyjąś śmierć, i dlatego Harry zobaczył je dopiero w piątym tomie.
+
+P: W jakie zwierzę zmienia się dziennikarka Rita Skeeter jako nielegalny animag?
+A: W muchę
+B: W pająka
+C: W żuka
+D: W ćmę
+POPRAWNA: C
+W: Rita Skeeter jako żuk podsłuchiwała ludzi. Hermiona odkryła to i trzymała ją w słoiku.
+
+P: Jak nazywa się tajemnicza komnata, która pojawia się, gdy ktoś naprawdę jej potrzebuje?
+A: Pokój Życzeń
+B: Komnata Tajemnic
+C: Sala Przepowiedni
+D: Gabinet Luster
+POPRAWNA: A
+W: Pokój Życzeń na siódmym piętrze pojawia się, gdy ktoś trzy razy przejdzie obok, myśląc o tym, czego potrzebuje. Zmienia się według potrzeb.
+
+P: Kto jest ministrem magii w pierwszych pięciu tomach?
+A: Rufus Scrimgeour
+B: Barty Crouch senior
+C: Pius Thicknesse
+D: Korneliusz Knot
+POPRAWNA: D
+W: Korneliusz Knot jest ministrem magii w pierwszych pięciu tomach. Długo nie chciał uwierzyć, że Voldemort wrócił.
+
+P: Jaki zawód wykonują rodzice Hermiony?
+A: Są nauczycielami
+B: Są dentystami
+C: Są lekarzami
+D: Są prawnikami
+POPRAWNA: B
+W: Rodzice Hermiony to mugole, którzy pracują jako dentyści. Przez to Hermiona dobrze zna świat mugoli i często tłumaczy go przyjaciołom.
+
+P: Kim była matka Hagrida?
+A: Wilą
+B: Goblinką
+C: Olbrzymką
+D: Czarownicą czystej krwi
+POPRAWNA: C
+W: Matką Hagrida była olbrzymka Fridwulfa. Dlatego Hagrid jest tak wielki i odporny na zaklęcia.
+
+P: Jak nazywa się grupa ulubionych uczniów zapraszanych przez profesora Slughorna?
+A: Klub Ślimaka
+B: Koło Eliksirów
+C: Kółko Wybrańców
+D: Bractwo Kociołka
+POPRAWNA: A
+W: Klub Ślimaka to grupa ulubieńców Slughorna, czyli uczniów zdolnych, sławnych lub z dobrymi koneksjami. Slughorn liczył, że później mu się odwdzięczą.
+
+P: Kto był Strażnikiem Tajemnicy Potterów i zdradził ich Voldemortowi?
+A: Syriusz Black
+B: Remus Lupin
+C: Severus Snape
+D: Peter Pettigrew
+POPRAWNA: D
+W: Potterowie ukryli się zaklęciem Fideliusa, a Strażnikiem Tajemnicy był Peter Pettigrew. Zdradził ich, a winę zrzucono na Syriusza.
+
+
+# ================================== POZIOM 3 – pytania 11–15 (do 1 000 000 zł)
+POZIOM: 3
+
+P: Które z tych imion NIE należy do pełnego imienia Dumbledore'a (Albus … Dumbledore)?
+A: Percival
+B: Wulfric
+C: Marvolo
+D: Brian
+POPRAWNA: C
+W: Pełne imię Dumbledore'a to Albus Percival Wulfric Brian Dumbledore. Marvolo to drugie imię Voldemorta, Toma Marvolo Riddle'a.
+
+P: W której skrytce banku Gringotta przechowywano Kamień Filozoficzny, zanim Hagrid go zabrał?
+A: 713
+B: 687
+C: 394
+D: 512
+POPRAWNA: A
+W: Hagrid zabrał paczuszkę z Kamieniem ze skrytki 713 tego samego dnia, gdy był z Harrym w banku. Wkrótce potem ktoś próbował się do niej włamać.
+
+P: Ile lat skończył Nicolas Flamel według pierwszego tomu?
+A: 500
+B: 606
+C: 777
+D: 665
+POPRAWNA: D
+W: Nicolas Flamel, twórca Kamienia Filozoficznego, skończył 665 lat. Jego żona Perenella miała 658.
+
+P: Ile schodów (klatek schodowych) jest w Hogwarcie według pierwszego tomu?
+A: 98
+B: 142
+C: 214
+D: 365
+POPRAWNA: B
+W: Hogwart ma 142 klatki schodowe. Niektóre schody zmieniają kierunek, a w innych zapadają się stopnie.
+
+P: Z jakiego drewna wykonana jest różdżka Harry'ego?
+A: Z cisu
+B: Z dębu
+C: Z ostrokrzewu
+D: Z wierzby
+POPRAWNA: C
+W: Różdżka Harry'ego ma 11 cali, jest z ostrokrzewu, a w rdzeniu ma pióro feniksa Fawkesa, tak jak różdżka Voldemorta.
+
+P: Ile prezentów urodzinowych naliczył Dudley na początku pierwszego tomu, narzekając, że to za mało?
+A: 36
+B: 24
+C: 42
+D: 50
+POPRAWNA: A
+W: Dudley dostał 36 prezentów, o jeden mniej niż rok wcześniej. Dlatego zrobił awanturę.
+
+P: Którą rocznicę śmierci obchodzi Prawie Bezgłowy Nick na przyjęciu w drugim tomie?
+A: Setną
+B: Trzechsetną
+C: Czterechsetną
+D: Pięćsetną
+POPRAWNA: D
+W: Prawie Bezgłowy Nick obchodzi pięćsetną rocznicę śmierci. Zmarł w Noc Duchów (31 października) 1492 roku.
+
+P: Która ocena z egzaminów SUM jest najniższa?
+A: Nędzny
+B: Troll
+C: Okropny
+D: Zadowalający
+POPRAWNA: B
+W: Najniższa ocena z SUM-ów to Troll. Kolejne to Okropny i Nędzny, a zdane: Zadowalający, Powyżej Oczekiwań i Wybitny.
+
+P: Jak brzmi rozwinięcie skrótu OWTM, czyli egzaminów zdawanych na siódmym roku?
+A: Ostateczne Wielkie Testy Magiczne
+B: Ogólnoszkolne Wymagające Testy Magii
+C: Okropnie Wyczerpujące Testy Magiczne
+D: Oficjalne Wyniki Testów Magicznych
+POPRAWNA: C
+W: OWTM to Okropnie Wyczerpujące Testy Magiczne, zdawane na siódmym roku. SUM-y zdaje się na piątym.
+
+P: Jak miała na imię i nazwisko matka Toma Riddle'a?
+A: Merope Gaunt
+B: Hepzibah Smith
+C: Eileen Prince
+D: Bathilda Bagshot
+POPRAWNA: A
+W: Merope Gaunt, potomkini Salazara Slytherina, była matką Voldemorta. Zmarła wkrótce po porodzie w sierocińcu.
+
+P: Jakie nazwisko panieńskie nosiła matka Severusa Snape'a?
+A: Gaunt
+B: Black
+C: Lestrange
+D: Prince
+POPRAWNA: D
+W: Matka Snape'a to Eileen Prince. Od jej nazwiska wziął się przydomek Książę Półkrwi.
+
+P: W jakiej miejscowości leży cmentarz, na którym Voldemort odzyskuje ciało w czwartym tomie?
+A: Dolina Godryka
+B: Little Hangleton
+C: Little Whinging
+D: Ottery St Catchpole
+POPRAWNA: B
+W: Cmentarz leży w Little Hangleton, wsi, w której mieszkała mugolska rodzina Riddle'ów, czyli ojciec Voldemorta.
+
+P: Czego NIE użyto w rytuale odrodzenia Voldemorta na cmentarzu?
+A: Kości ojca
+B: Ciała sługi
+C: Łzy feniksa
+D: Krwi wroga
+POPRAWNA: C
+W: W rytuale użyto kości ojca, ciała sługi (ręki Glizdogona) i krwi wroga, czyli Harry'ego. Łzy feniksa nie były potrzebne.
+
+P: Z jakiego drewna wykonana jest różdżka Draco Malfoya, którą Harry zdobywa w siódmym tomie?
+A: Z głogu
+B: Z cisu
+C: Z grabu
+D: Z orzecha
+POPRAWNA: A
+W: Różdżka Draco jest z głogu i ma włos jednorożca. Ponieważ Harry ją zdobył, przeszła na niego też wierność Czarnej Różdżki.
+
+P: Co znajduje się w rdzeniu różdżki Fleur Delacour?
+A: Pióro feniksa
+B: Włos jednorożca
+C: Włókno ze smoczego serca
+D: Włos wili
+POPRAWNA: D
+W: Rdzeniem różdżki Fleur jest włos wili, jej babci. Wile to piękne istoty o magicznym uroku.
+
+P: Który z trzech braci Peverellów otrzymał od Śmierci pelerynę-niewidkę?
+A: Antioch
+B: Ignotus
+C: Cadmus
+D: Marvolo
+POPRAWNA: B
+W: Według „Opowieści o trzech braciach” najmłodszy, Ignotus Peverell, poprosił Śmierć o pelerynę-niewidkę. Był przodkiem Harry'ego.
+
+P: Który przedmiot Dumbledore zapisał w testamencie Ronowi?
+A: Znicz z pierwszego meczu Harry'ego
+B: Egzemplarz „Baśni barda Beedle'a”
+C: Wygaszacz
+D: Miecz Gryffindora
+POPRAWNA: C
+W: Wygaszacz gasi i zapala światła, a później pomógł Ronowi wrócić do przyjaciół. Hermiona dostała „Baśnie barda Beedle'a”, a Harry pierwszego złapanego znicza.
+
+P: Kto w książce daje Harry'emu skrzeloziele przed drugim zadaniem turnieju?
+A: Zgredek
+B: Neville Longbottom
+C: Szalonooki Moody
+D: Hermiona Granger
+POPRAWNA: A
+W: W książce skrzeloziele przyniósł Harry'emu Zgredek, który podsłuchał nauczycieli. W filmie zrobił to Neville.
+
+P: Jak brzmi pełne nazwisko Prawie Bezgłowego Nicka?
+A: Sir Cadogan of Gryffindor
+B: Sir Patrick Delaney-Podmore
+C: Sir Godryk de Gryffindor
+D: Sir Nicholas de Mimsy-Porpington
+POPRAWNA: D
+W: Prawie Bezgłowy Nick to Sir Nicholas de Mimsy-Porpington, duch Gryffindoru. Kat źle wykonał egzekucję i głowa wisi mu na skrawku skóry.
+
+P: W którym roku Dumbledore pokonał czarnoksiężnika Grindelwalda (według karty z czekoladowej żaby)?
+A: 1938
+B: 1945
+C: 1956
+D: 1981
+POPRAWNA: B
+W: Według karty z czekoladowej żaby Dumbledore pokonał Grindelwalda w 1945 roku, w tym samym roku, w którym skończyła się II wojna światowa.
+
+P: Co znaleziono po rzekomej śmierci Petera Pettigrew z ręki Syriusza Blacka?
+A: Jego różdżkę
+B: Jego szatę
+C: Tylko jego palec
+D: Srebrną rękę
+POPRAWNA: C
+W: Pettigrew uciął sobie palec, wywołał wybuch i uciekł jako szczur. Wszyscy myśleli, że zginął, a winę przypisano Syriuszowi.
+
+P: Pod postacią którego pracownika ministerstwa Harry wchodzi do Ministerstwa Magii w siódmym tomie?
+A: Alberta Runcorna
+B: Rega Cattermole'a
+C: Mafaldy Hopkirk
+D: Dirka Cresswella
+POPRAWNA: A
+W: Harry wypił eliksir wielosokowy z włosem Alberta Runcorna, wysokiego urzędnika ministerstwa. Ron i Hermiona też przybrali postacie pracowników.
+
+P: Ile sykli jest w jednym galeonie?
+A: 29
+B: 12
+C: 100
+D: 17
+POPRAWNA: D
+W: Galeon to 17 srebrnych sykli, a sykl to 29 brązowych knutów.
+
+P: Jakie jest hasło do pokoju wspólnego Gryffindoru na samym początku pierwszego tomu?
+A: Świński ryj
+B: Caput Draconis
+C: Fortuna Major
+D: Smocze łajno
+POPRAWNA: B
+W: Na początku pierwszego tomu hasło brzmi „Caput Draconis”, po łacinie „głowa smoka”. Pilnuje go portret Grubej Damy.
+
+P: Jak brzmi łacińska dewiza Hogwartu?
+A: Tempus fugit, magia manet
+B: Per aspera ad astra
+C: Draco dormiens nunquam titillandus
+D: Scientia potentia est
+POPRAWNA: C
+W: Dewiza Hogwartu znaczy „Nie łaskocz śpiącego smoka”. To żartobliwa rada, by nie budzić niebezpieczeństwa.
+
+TEMAT: Boże Narodzenie w Polsce
+MUZYKA: swieta
+
+# ================================== POZIOM 1 – pytania 1–5 (do 1 000 zł)
+POZIOM: 1
+
+P: Którego dnia grudnia obchodzimy Wigilię?
+A: 23 grudnia
+B: 24 grudnia
+C: 25 grudnia
+D: 26 grudnia
+POPRAWNA: B
+W: Wigilia to 24 grudnia, dzień przed Bożym Narodzeniem. Wieczorem zasiadamy do uroczystej kolacji, czyli wieczerzy wigilijnej.
+
+P: Którego dnia przypada pierwszy dzień świąt Bożego Narodzenia?
+A: 24 grudnia
+B: 26 grudnia
+C: 25 grudnia
+D: 6 stycznia
+POPRAWNA: C
+W: Pierwszy dzień świąt Bożego Narodzenia to 25 grudnia, a drugi to 26 grudnia, czyli dzień świętego Szczepana.
+
+P: Ile potraw według tradycji powinno się znaleźć na wigilijnym stole?
+A: Dwanaście
+B: Siedem
+C: Dziesięć
+D: Piętnaście
+POPRAWNA: A
+W: Tradycja mówi o dwunastu potrawach. Liczba ta nawiązuje m.in. do dwunastu apostołów i dwunastu miesięcy roku.
+
+P: Czym dzielimy się z bliskimi przed rozpoczęciem wieczerzy wigilijnej?
+A: Chlebem
+B: Jabłkiem
+C: Makowcem
+D: Opłatkiem
+POPRAWNA: D
+W: Opłatek to cienki biały płatek z mąki i wody. Łamiąc się nim, składamy sobie życzenia i wybaczamy urazy.
+
+P: Na co według tradycji czekamy, zanim zasiądziemy do wieczerzy wigilijnej?
+A: Na bicie zegara o osiemnastej
+B: Na pierwszą gwiazdkę na niebie
+C: Na pierwszy śnieg
+D: Na przyjście kolędników
+POPRAWNA: B
+W: Pierwsza gwiazdka przypomina Gwiazdę Betlejemską, która według Ewangelii prowadziła Mędrców do Jezusa.
+
+P: Co tradycyjnie kładzie się pod obrusem na wigilijnym stole?
+A: Monety
+B: Gałązki jodły
+C: Sianko
+D: Opłatek
+POPRAWNA: C
+W: Sianko pod obrusem przypomina, że Jezus urodził się w ubogiej stajence i leżał w żłobie na sianie.
+
+P: Dla kogo zostawia się przy wigilijnym stole puste nakrycie?
+A: Dla niespodziewanego gościa
+B: Dla świętego Mikołaja
+C: Dla kolędników
+D: Dla księdza
+POPRAWNA: A
+W: Puste nakrycie zostawia się dla zbłąkanego wędrowca lub niespodziewanego gościa. Ma przypominać, że w Wigilię nikt nie powinien być sam.
+
+P: Jak nazywa się uroczysta msza odprawiana o północy z 24 na 25 grudnia?
+A: Roraty
+B: Rezurekcja
+C: Nieszpory
+D: Pasterka
+POPRAWNA: D
+W: Pasterka to msza o północy. Jej nazwa przypomina pasterzy, którzy jako pierwsi przyszli powitać Jezusa.
+
+P: Jakie drzewko stroimy w domach na święta Bożego Narodzenia?
+A: Brzozę
+B: Choinkę
+C: Wierzbę
+D: Palmę
+POPRAWNA: B
+W: Na święta stroimy choinkę, zwykle świerk, jodłę lub sosnę. Zielone drzewko symbolizuje życie, które trwa mimo zimy.
+
+P: Jaka ryba jest najpopularniejszym daniem wigilijnym w Polsce?
+A: Łosoś
+B: Dorsz
+C: Karp
+D: Pstrąg
+POPRAWNA: C
+W: Karp to najpopularniejsza ryba wigilijna w Polsce. Podaje się go smażonego albo w galarecie.
+
+P: Jaki barszcz podaje się najczęściej na Wigilię?
+A: Czerwony
+B: Biały
+C: Ukraiński
+D: Zielony
+POPRAWNA: A
+W: Na Wigilię podaje się zwykle czerwony barszcz z buraków, czysty i klarowny.
+
+P: Co tradycyjnie podaje się do wigilijnego barszczu czerwonego?
+A: Kluski śląskie
+B: Kopytka
+C: Knedle
+D: Uszka
+POPRAWNA: D
+W: Do barszczu podaje się uszka, czyli małe pierożki zlepione w kształt ucha.
+
+P: Czym najczęściej nadziewa się wigilijne uszka?
+A: Mięsem mielonym
+B: Grzybami
+C: Serem i ziemniakami
+D: Owocami
+POPRAWNA: B
+W: Wigilijne uszka nadziewa się najczęściej suszonymi grzybami, czasem z kapustą.
+
+P: Jak nazywają się tradycyjne pieśni o narodzeniu Jezusa?
+A: Suplikacje
+B: Gorzkie żale
+C: Kolędy
+D: Psalmy
+POPRAWNA: C
+W: Kolędy to pieśni o narodzeniu Jezusa, a polskich kolęd jest bardzo wiele. Śpiewa się je od Wigilii.
+
+P: Kim był święty Mikołaj?
+A: Biskupem
+B: Królem
+C: Rycerzem
+D: Pustelnikiem z Laponii
+POPRAWNA: A
+W: Święty Mikołaj był biskupem w mieście Mira w dzisiejszej Turcji. Słynął z dobroci i potajemnego obdarowywania biednych.
+
+P: Którego dnia obchodzimy mikołajki?
+A: 1 grudnia
+B: 13 grudnia
+C: 24 grudnia
+D: 6 grudnia
+POPRAWNA: D
+W: Mikołajki obchodzimy 6 grudnia, w dniu wspomnienia świętego Mikołaja. Dzieci dostają wtedy drobne prezenty.
+
+P: Jaki napój z suszonych owoców tradycyjnie podaje się do wieczerzy wigilijnej?
+A: Kakao
+B: Kompot z suszu
+C: Lemoniadę
+D: Kisiel
+POPRAWNA: B
+W: Kompot z suszu gotuje się z suszonych śliwek, jabłek i gruszek. Pomaga w trawieniu obfitej kolacji.
+
+P: Jak nazywa się zawijane ciasto drożdżowe z masą makową?
+A: Sernik
+B: Szarlotka
+C: Makowiec
+D: Babka
+POPRAWNA: C
+W: Makowiec to zwijane ciasto drożdżowe z masą makową. Mak symbolizował dawniej dostatek i urodzaj.
+
+P: Z jakiego miasta słyną tradycyjne polskie pierniki?
+A: Z Torunia
+B: Z Gniezna
+C: Z Zakopanego
+D: Z Olsztyna
+POPRAWNA: A
+W: Toruń słynie z pierników od średniowiecza. Jest tam nawet Muzeum Toruńskiego Piernika.
+
+P: W jakim mieście według Ewangelii urodził się Jezus?
+A: W Nazarecie
+B: W Jerozolimie
+C: W Kafarnaum
+D: W Betlejem
+POPRAWNA: D
+W: Jezus urodził się w Betlejem, małym mieście w Judei, w dzisiejszej Palestynie.
+
+P: Gdzie Maryja położyła nowo narodzonego Jezusa?
+A: W kołysce
+B: W żłobie
+C: W wiklinowym koszu
+D: W łóżeczku
+POPRAWNA: B
+W: Maryja położyła Jezusa w żłobie, czyli korycie, z którego jadły zwierzęta. Nie było dla nich miejsca w gospodzie.
+
+P: Jak mieli na imię Maryja i jej mąż, opiekun Jezusa?
+A: Maryja i Jakub
+B: Maryja i Piotr
+C: Maryja i Józef
+D: Maryja i Jan
+POPRAWNA: C
+W: Matka Jezusa to Maryja, a jej mąż, opiekun Jezusa, to święty Józef, z zawodu cieśla.
+
+P: Kto według Ewangelii jako pierwszy przybył pokłonić się nowo narodzonemu Jezusowi?
+A: Pasterze
+B: Trzej Królowie
+C: Król Herod
+D: Rzymscy żołnierze
+POPRAWNA: A
+W: Pierwsi przybyli pasterze, którzy pilnowali stad w pobliżu Betlejem. Anioł ogłosił im radosną nowinę.
+
+P: Ilu Mędrców ze Wschodu przybyło według tradycji do Betlejem?
+A: Dwóch
+B: Czterech
+C: Siedmiu
+D: Trzech
+POPRAWNA: D
+W: Ewangelia nie podaje liczby Mędrców. Tradycja mówi o trzech, bo przynieśli trzy dary.
+
+P: Jakie dary przynieśli Jezusowi Mędrcy ze Wschodu?
+A: Chleb, wino i sól
+B: Złoto, kadzidło i mirrę
+C: Srebro, perły i jedwab
+D: Miód, oliwę i owoce
+POPRAWNA: B
+W: Złoto oznaczało, że Jezus jest królem, kadzidło, że jest Bogiem, a mirra (wonna żywica) zapowiadała Jego cierpienie.
+
+P: Co według Ewangelii prowadziło Mędrców ze Wschodu do Betlejem?
+A: Anioł
+B: Głos z nieba
+C: Gwiazda
+D: Pasterze
+POPRAWNA: C
+W: Mędrców prowadziła gwiazda, która zatrzymała się nad miejscem narodzenia Jezusa.
+
+P: Jak według tradycji mieli na imię Trzej Królowie?
+A: Kacper, Melchior i Baltazar
+B: Piotr, Paweł i Jan
+C: Jakub, Józef i Szymon
+D: Kacper, Mikołaj i Baltazar
+POPRAWNA: A
+W: Imiona Kacper, Melchior i Baltazar nie pochodzą z Ewangelii, lecz z tradycji, która powstała kilkaset lat później.
+
+P: Którego dnia obchodzimy święto Trzech Króli?
+A: 1 stycznia
+B: 2 lutego
+C: 26 grudnia
+D: 6 stycznia
+POPRAWNA: D
+W: Święto Trzech Króli, czyli Objawienie Pańskie, obchodzimy 6 stycznia.
+
+P: Co pisze się kredą na drzwiach w święto Trzech Króli?
+A: Imiona domowników
+B: Litery K+M+B i bieżący rok
+C: Słowo „Pokój”
+D: Znak krzyża i datę urodzin
+POPRAWNA: B
+W: W święto Trzech Króli pisze się poświęconą kredą na drzwiach litery K+M+B i bieżący rok. To prośba o błogosławieństwo dla domu.
+
+P: Co robią kolędnicy?
+A: Sprzedają choinki
+B: Pieką pierniki dla sąsiadów
+C: Chodzą od domu do domu i śpiewają kolędy
+D: Przynoszą dzieciom prezenty
+POPRAWNA: C
+W: Kolędnicy chodzą po domach z kolędami i życzeniami, a w zamian dostają słodycze lub datki.
+
+P: Co tradycyjnie niosą kolędnicy na długim kiju?
+A: Gwiazdę
+B: Latarnię
+C: Dzwon
+D: Choinkę
+POPRAWNA: A
+W: Kolędnicy niosą na kiju gwiazdę, często obrotową i podświetloną. Przypomina gwiazdę, która prowadziła Mędrców.
+
+P: Jak nazywa się przedstawienie o narodzeniu Jezusa, wystawiane np. w szkołach?
+A: Dożynki
+B: Andrzejki
+C: Misterium
+D: Jasełka
+POPRAWNA: D
+W: Jasełka to przedstawienie o narodzeniu Jezusa z udziałem Maryi, Józefa, aniołów, pasterzy i Trzech Króli.
+
+P: Jak nazywa się makieta stajenki betlejemskiej z figurkami Świętej Rodziny?
+A: Kapliczka
+B: Szopka
+C: Ołtarzyk
+D: Stroik
+POPRAWNA: B
+W: Szopka to makieta stajenki z figurkami Świętej Rodziny, pasterzy i zwierząt. Tradycję szopek rozpowszechnił święty Franciszek z Asyżu.
+
+P: Ile niedziel liczy Adwent?
+A: Dwie
+B: Trzy
+C: Cztery
+D: Sześć
+POPRAWNA: C
+W: Adwent obejmuje cztery niedziele przed Bożym Narodzeniem. Zaczyna się pod koniec listopada albo na początku grudnia.
+
+P: Co robi się z wieńcem adwentowym w każdą kolejną niedzielę Adwentu?
+A: Zapala się kolejną świecę
+B: Dokłada się nową gałązkę
+C: Przenosi się go do innego pokoju
+D: Zawiesza się na nim bombkę
+POPRAWNA: A
+W: Na wieńcu adwentowym są cztery świece, a w każdą niedzielę Adwentu zapala się o jedną więcej. Gdy palą się wszystkie, święta są tuż-tuż.
+
+P: Jak nazywają się wczesne msze odprawiane w Adwencie?
+A: Pasterki
+B: Nieszpory
+C: Gorzkie żale
+D: Roraty
+POPRAWNA: D
+W: Roraty to msze ku czci Maryi, odprawiane w Adwencie wcześnie rano albo wieczorem. Zaczynają się w ciemnym kościele.
+
+P: Z czym dzieci tradycyjnie przychodzą na roraty?
+A: Z dzwoneczkami
+B: Z lampionami
+C: Z gałązkami jodły
+D: Z opłatkiem
+POPRAWNA: B
+W: Dzieci przychodzą na roraty z lampionami. Światło symbolizuje oczekiwanie na Jezusa, który jest „światłością świata”.
+
+P: Jak nazywa się okres przygotowania do świąt Bożego Narodzenia?
+A: Wielki Post
+B: Karnawał
+C: Adwent
+D: Okres zwykły
+POPRAWNA: C
+W: Adwent, od łacińskiego „adventus”, czyli „przyjście”, to czas oczekiwania i przygotowania do świąt.
+
+P: Którego świętego wspominamy w drugi dzień świąt, 26 grudnia?
+A: Świętego Szczepana
+B: Świętego Mikołaja
+C: Świętego Józefa
+D: Świętego Stanisława
+POPRAWNA: A
+W: 26 grudnia wspominamy świętego Szczepana, pierwszego chrześcijańskiego męczennika.
+
+P: Kto według ludowego podania mówi ludzkim głosem o północy w Wigilię?
+A: Choinki
+B: Kolędnicy
+C: Gwiazdy
+D: Zwierzęta
+POPRAWNA: D
+W: Według ludowego podania zwierzęta mówią ludzkim głosem o północy w Wigilię. Dlatego dostawały wtedy opłatek i lepsze jedzenie.
+
+P: Co według przesądu warto włożyć do portfela po Wigilii, aby nie brakowało pieniędzy?
+A: Kawałek opłatka
+B: Łuskę karpia
+C: Źdźbło siana
+D: Igłę z choinki
+POPRAWNA: B
+W: Łuska karpia w portfelu ma przynieść pieniądze przez cały rok. Przypomina srebrną monetę.
+
+P: Jak brzmi dalszy ciąg początku kolędy: „Wśród nocnej ciszy…”?
+A: …gwiazdy świecą
+B: …pasterze śpią
+C: …głos się rozchodzi
+D: …anioł śpiewa
+POPRAWNA: C
+W: „Wśród nocnej ciszy głos się rozchodzi” to jedna z najstarszych polskich kolęd, znana od XVIII wieku.
+
+P: Jak brzmi dalszy ciąg początku kolędy: „Bóg się rodzi, moc…”?
+A: …truchleje
+B: …się wzmaga
+C: …zwycięża
+D: …przemija
+POPRAWNA: A
+W: „Bóg się rodzi, moc truchleje” to początek kolędy Franciszka Karpińskiego. „Truchleje” znaczy „drży ze strachu”.
+
+P: Który z tych utworów jest kolędą?
+A: „Rota”
+B: „Mazurek Dąbrowskiego”
+C: „Góralu, czy ci nie żal”
+D: „Lulajże, Jezuniu”
+POPRAWNA: D
+W: „Lulajże, Jezuniu” to kolęda-kołysanka. Jej melodię wykorzystał Fryderyk Chopin w jednym ze swoich utworów.
+
+P: Kto „przybieżał do Betlejem” w znanej kolędzie?
+A: Królowie
+B: Pasterze
+C: Aniołowie
+D: Rybacy
+POPRAWNA: B
+W: W kolędzie „Przybieżeli do Betlejem pasterze” pasterze przychodzą do Jezusa i grają mu na lirach.
+
+P: Jak brzmi dalszy ciąg początku kolędy: „Dzisiaj w Betlejem, dzisiaj w Betlejem, wesoła…”?
+A: …zabawa
+B: …gromada
+C: …nowina
+D: …kraina
+POPRAWNA: C
+W: „Dzisiaj w Betlejem wesoła nowina” to radosna kolęda o tym, że Panna Maryja porodziła Syna.
+
+P: Dokąd zaprasza kolęda „Pójdźmy wszyscy do…”?
+A: Do stajenki
+B: Do kościoła
+C: Do Betlejem
+D: Do żłóbka
+POPRAWNA: A
+W: „Pójdźmy wszyscy do stajenki” zaprasza do Jezusa i Maryi w betlejemskiej stajence.
+
+P: Jaki kolor dominuje w stroju świętego Mikołaja?
+A: Zielony
+B: Niebieski
+C: Biały
+D: Czerwony
+POPRAWNA: D
+W: Mikołaj nosi czerwony strój z białym futerkiem. Ten wygląd spopularyzowały w XX wieku reklamy i ilustracje.
+
+P: Czym według popularnych opowieści podróżuje święty Mikołaj?
+A: Karetą
+B: Saniami
+C: Balonem
+D: Na koniu
+POPRAWNA: B
+W: Mikołaj według opowieści podróżuje saniami ciągniętymi przez renifery, które potrafią latać.
+
+P: W jakiej krainie według popularnej legendy mieszka święty Mikołaj?
+A: Na Islandii
+B: Na Alasce
+C: W Laponii
+D: Na Grenlandii
+POPRAWNA: C
+W: Według popularnej legendy Mikołaj mieszka w Laponii w Finlandii. W Rovaniemi jest nawet jego wioska dla turystów.
+
+P: Jak nazywają się szklane kule wieszane na choince?
+A: Bombki
+B: Bańki mydlane
+C: Kulki
+D: Paciorki
+POPRAWNA: A
+W: Bombki to szklane kule na choinkę, wydmuchiwane i ręcznie malowane. Polska słynie z ich produkcji.
+
+P: Co zwykle umieszcza się na samym czubku choinki?
+A: Jabłko
+B: Dzwonek
+C: Świecę
+D: Gwiazdę lub szpic
+POPRAWNA: D
+W: Na czubku choinki zwykle umieszcza się gwiazdę albo szpic. Gwiazda przypomina Gwiazdę Betlejemską.
+
+P: Kiedy w większości polskich domów otwiera się prezenty świąteczne?
+A: Rano 25 grudnia
+B: W Wigilię po kolacji
+C: 6 stycznia
+D: W Sylwestra
+POPRAWNA: B
+W: W większości polskich domów prezenty otwiera się w Wigilię po kolacji. W wielu innych krajach robi się to rano 25 grudnia.
+
+P: Jak potocznie nazywamy prezenty wręczane w Wigilię?
+A: Andrzejki
+B: Walentynki
+C: Gwiazdka
+D: Zajączek
+POPRAWNA: C
+W: Prezenty wręczane w Wigilię nazywamy gwiazdką, bo daje się je po ukazaniu się pierwszej gwiazdki.
+
+P: Jaki film od lat emitowany jest w polskiej telewizji w czasie świąt i stał się świąteczną tradycją?
+A: „Kevin sam w domu”
+B: „Krzyżacy”
+C: „Potop”
+D: „Titanic”
+POPRAWNA: A
+W: Film „Kevin sam w domu” z 1990 roku od lat pokazuje się w polskiej telewizji w święta i stał się częścią tradycji.
+
+P: Jaka zasada tradycyjnie dotyczy potraw wigilijnych?
+A: Muszą być na ostro
+B: Muszą być na zimno
+C: Muszą być z ziemniaków
+D: Są bezmięsne
+POPRAWNA: D
+W: Wigilia była dniem postu, dlatego na stole są potrawy bezmięsne: ryby, grzyby, kapusta, mak i pierogi.
+
+P: Która zupa, obok barszczu czerwonego, jest najczęściej podawana w Wigilię?
+A: Pomidorowa
+B: Grzybowa
+C: Ogórkowa
+D: Żurek
+POPRAWNA: B
+W: Obok barszczu najczęściej podaje się zupę grzybową z suszonych grzybów leśnych, czasem z łazankami.
+
+P: Jakie nadzienie mają najczęściej pierogi wigilijne?
+A: Mięso
+B: Ser z ziemniakami
+C: Kapustę z grzybami
+D: Jagody
+POPRAWNA: C
+W: Pierogi wigilijne nadziewa się zwykle kapustą kiszoną z grzybami. Są też ruskie i z innymi farszami.
+
+P: Jaką rybę podaje się w Wigilię w oleju, w śmietanie albo w occie?
+A: Śledzia
+B: Szczupaka
+C: Tuńczyka
+D: Węgorza
+POPRAWNA: A
+W: Śledź to tania i lubiana ryba, która od wieków gości na postnym stole. Podaje się go w oleju, śmietanie lub occie.
+
+P: Z czego wypieka się opłatek?
+A: Z mąki, mleka i jajek
+B: Z mąki i miodu
+C: Z mąki kukurydzianej i cukru
+D: Z mąki i wody
+POPRAWNA: D
+W: Opłatek wypieka się tylko z mąki i wody między gorącymi żelaznymi formami, które odbijają na nim obrazki.
+
+P: Co tradycyjnie robi się po wieczerzy wigilijnej?
+A: Ubiera się choinkę
+B: Śpiewa się kolędy
+C: Puszcza się fajerwerki
+D: Chodzi się na kulig
+POPRAWNA: B
+W: Po wieczerzy śpiewa się kolędy, otwiera prezenty, a wiele osób idzie potem na Pasterkę.
+
+P: Jak nazywa się roślina doniczkowa z czerwonymi liśćmi, kojarzona ze świętami?
+A: Storczyk
+B: Fiołek afrykański
+C: Gwiazda betlejemska
+D: Kaktus
+POPRAWNA: C
+W: Gwiazda betlejemska ma czerwone liście (przykwiatki) ułożone w kształt gwiazdy. Pochodzi z Meksyku.
+
+P: Pod gałązką jakiej rośliny zgodnie ze zwyczajem całują się zakochani?
+A: Jemioły
+B: Ostrokrzewu
+C: Bluszczu
+D: Jałowca
+POPRAWNA: A
+W: Całowanie się pod jemiołą przyszło do nas z Anglii. Jemioła od dawna uchodzi za roślinę przynoszącą szczęście.
+
+P: Jakie ozdoby choinkowe dzieci najczęściej robią same z pasków kolorowego papieru?
+A: Bombki
+B: Lampki
+C: Szpice
+D: Łańcuchy
+POPRAWNA: D
+W: Łańcuchy z pasków kolorowego papieru, sklejonych w ogniwa, to najprostsza ozdoba, jaką dzieci robią same.
+
+P: Która z tych postaci zwykle NIE występuje w grupie kolędników?
+A: Anioł
+B: Pirat
+C: Diabeł
+D: Śmierć
+POPRAWNA: B
+W: W grupie kolędników występują m.in. Herod, anioł, diabeł, Śmierć, turoń i gwiazdor. Pirata wśród nich nie ma.
+
+P: Jak nazywa się wigilijne danie z kapusty kiszonej i grochu?
+A: Bigos
+B: Kapuśniak
+C: Groch z kapustą
+D: Łazanki
+POPRAWNA: C
+W: Groch z kapustą to tradycyjne, sycące danie z kapusty kiszonej i grochu. Często doprawia się je grzybami.
+
+P: Gdzie w wielu polskich domach trzymano żywego karpia przed Wigilią?
+A: W wannie
+B: W akwarium w szkole
+C: Na balkonie w śniegu
+D: W beczce w piwnicy
+POPRAWNA: A
+W: Kiedyś żywe karpie kupowano kilka dni przed Wigilią i trzymano w wannie, by były świeże. Dziś wiele osób z tego rezygnuje.
+
+P: Co dzieci piszą do świętego Mikołaja przed świętami?
+A: Wiersz
+B: Wypracowanie
+C: Kartkę z życzeniami dla rodziców
+D: List z prośbą o prezent
+POPRAWNA: D
+W: Dzieci piszą listy do Mikołaja z prośbą o prezenty. Kładą je na parapecie albo wysyłają pocztą.
+
+P: Jak ma na imię renifer świętego Mikołaja z czerwonym, świecącym nosem?
+A: Kometek
+B: Rudolf
+C: Błyskawiczek
+D: Fircyk
+POPRAWNA: B
+W: Renifer Rudolf ma czerwony, świecący nos, który oświetla drogę saniom w mglistą noc.
+
+P: Jakie zwierzęta tradycyjnie przedstawia się w szopce tuż przy żłóbku?
+A: Koń i pies
+B: Kot i mysz
+C: Wół i osioł
+D: Lew i baranek
+POPRAWNA: C
+W: W szopce przy żłóbku przedstawia się wołu i osła. Ich oddech miał ogrzewać nowo narodzonego Jezusa.
+
+P: Jak nazywa się kalendarz z okienkami, w którym codziennie otwiera się jedno okienko aż do Wigilii?
+A: Adwentowy
+B: Liturgiczny
+C: Gregoriański
+D: Ścienny
+POPRAWNA: A
+W: Kalendarz adwentowy ma okienka do otwierania każdego dnia aż do Wigilii. Zwykle kryją czekoladki albo obrazki.
+
+P: Ile okienek ma najczęściej kalendarz adwentowy?
+A: 12
+B: 30
+C: 31
+D: 24
+POPRAWNA: D
+W: Kalendarz adwentowy ma najczęściej 24 okienka, od 1 do 24 grudnia.
+
+P: Które przyprawy nazywamy korzennymi i dodajemy do pierników?
+A: Pieprz, sól i bazylię
+B: Cynamon, goździki i imbir
+C: Oregano, tymianek i majeranek
+D: Koperek, pietruszkę i szczypiorek
+POPRAWNA: B
+W: Przyprawy korzenne to m.in. cynamon, goździki, imbir, gałka muszkatołowa i kardamon. Nadają piernikom ciepły, aromatyczny smak.
+
+P: Kto według Ewangelii ogłosił pasterzom narodzenie Jezusa?
+A: Król Herod
+B: Trzej Królowie
+C: Anioł
+D: Prorok Izajasz
+POPRAWNA: C
+W: Anioł ogłosił pasterzom, że w Betlejem narodził się Zbawiciel. Potem dołączyły do niego zastępy aniołów śpiewające „Chwała na wysokości Bogu”.
+
+P: Jak nazywał się król, który według Ewangelii kazał zabić dzieci w Betlejem?
+A: Herod
+B: Dawid
+C: Salomon
+D: Saul
+POPRAWNA: A
+W: Król Herod bał się nowo narodzonego „Króla Żydowskiego” i kazał zabić chłopców w Betlejem. Święta Rodzina uciekła wtedy do Egiptu.
+
+P: Jak nazywa się okres zabaw i balów, który zaczyna się po świętach Bożego Narodzenia?
+A: Adwent
+B: Wielki Post
+C: Post ścisły
+D: Karnawał
+POPRAWNA: D
+W: Karnawał to czas zabaw i balów. Zaczyna się po świętach (zwykle od Trzech Króli) i trwa do Środy Popielcowej.
+
+P: Jak kończy się przysłowie: „Jaka Wigilia, taki…”?
+A: …cały tydzień
+B: …cały rok
+C: …i Sylwester
+D: …nowy dom
+POPRAWNA: B
+W: Przysłowie „Jaka Wigilia, taki cały rok” zachęca, by tego dnia być miłym i zgodnym, bo tak ma wyglądać cały rok.
+
+P: Jakiego koloru jest tradycyjnie obrus na wigilijnym stole?
+A: Czerwonego
+B: Zielonego
+C: Białego
+D: Złotego
+POPRAWNA: C
+W: Biały obrus oznacza czystość i świąteczny nastrój. Pod nim kładzie się sianko.
+
+P: Co według żartobliwej tradycji dostają od Mikołaja niegrzeczne dzieci?
+A: Rózgę
+B: Pustą skarpetę
+C: Węgiel w pudełku
+D: Kartkę z upomnieniem
+POPRAWNA: A
+W: Rózga to żartobliwa „nagroda” dla niegrzecznych dzieci. Ma zachęcić je do poprawy.
+
+P: Gdzie w Polsce święty Mikołaj zostawia prezenty w nocy z 5 na 6 grudnia?
+A: W skrzynce na listy
+B: Na parapecie
+C: Na wycieraczce
+D: Pod poduszką lub w bucie
+POPRAWNA: D
+W: W nocy z 5 na 6 grudnia Mikołaj zostawia drobne prezenty pod poduszką albo w wyczyszczonym bucie.
+
+P: Jak nazywa się świąteczna dekoracja stołu z gałązek iglaków, szyszek i świecy?
+A: Wianek
+B: Stroik
+C: Bukiet
+D: Pająk
+POPRAWNA: B
+W: Stroik to świąteczna dekoracja z gałązek świerku lub jodły, szyszek, wstążek i świecy, ustawiana na stole lub drzwiach.
+
+P: Które z tych drzew NIE jest typową choinką?
+A: Świerk
+B: Jodła
+C: Dąb
+D: Sosna
+POPRAWNA: C
+W: Choinką bywa świerk, jodła albo sosna, czyli drzewo iglaste. Dąb jest liściasty i zimą traci liście.
+
+P: Jak nazywa się zwyczaj odwiedzania przez księdza domów parafian w okresie po Bożym Narodzeniu?
+A: Kolęda
+B: Pielgrzymka
+C: Procesja
+D: Odpust
+POPRAWNA: A
+W: Po Bożym Narodzeniu ksiądz odwiedza domy parafian z błogosławieństwem. Taką wizytę też nazywamy kolędą.
+
+P: Ile dni dzieli mikołajki (6 grudnia) od Wigilii (24 grudnia)?
+A: 12
+B: 14
+C: 20
+D: 18
+POPRAWNA: D
+W: Od 6 do 24 grudnia jest 18 dni, bo 24 − 6 = 18.
+
+P: Kogo przedstawiają główne figurki w szopce bożonarodzeniowej?
+A: Trzech Apostołów
+B: Świętą Rodzinę
+C: Świętego Mikołaja i elfy
+D: Proroków
+POPRAWNA: B
+W: Główne figurki szopki to Święta Rodzina: Maryja, Józef i Dzieciątko Jezus. Obok stoją pasterze, Trzej Królowie i zwierzęta.
+
+P: Jakiego koloru jest opłatek, którym dzielą się ludzie przy wigilijnym stole?
+A: Różowego
+B: Żółtego
+C: Białego
+D: Zielonego
+POPRAWNA: C
+W: Ludzie dzielą się białym opłatkiem, a kolorowy, np. różowy, był dawniej przeznaczony dla zwierząt.
+
+P: Czyje narodziny świętujemy w Boże Narodzenie?
+A: Jezusa
+B: Świętego Mikołaja
+C: Świętego Józefa
+D: Świętego Jana Chrzciciela
+POPRAWNA: A
+W: W Boże Narodzenie świętujemy narodziny Jezusa Chrystusa.
+
+P: W jakim budynku według tradycji urodził się Jezus?
+A: W pałacu
+B: W gospodzie
+C: W świątyni
+D: W stajence
+POPRAWNA: D
+W: Według tradycji Jezus urodził się w stajence albo w grocie, w której trzymano zwierzęta.
+
+P: Jakie ozdoby wycina się z białego papieru i przykleja na okna?
+A: Serduszka
+B: Śnieżynki
+C: Motylki
+D: Liście
+POPRAWNA: B
+W: Śnieżynki wycina się z białego papieru złożonego kilka razy, więc wychodzą symetryczne jak prawdziwe płatki śniegu.
+
+P: Które polskie miasto słynie z kolorowych, strzelistych szopek bożonarodzeniowych?
+A: Gdańsk
+B: Wrocław
+C: Kraków
+D: Lublin
+POPRAWNA: C
+W: Kraków słynie z kolorowych, strzelistych szopek ozdobionych błyszczącymi folijkami i wzorowanych na krakowskich zabytkach.
+
+P: Co składamy sobie nawzajem, łamiąc się opłatkiem?
+A: Życzenia
+B: Prezenty
+C: Obietnice poprawy
+D: Pocałunki w rękę
+POPRAWNA: A
+W: Łamiąc się opłatkiem, składamy sobie życzenia zdrowia, szczęścia i pomyślności na nowy rok.
+
+P: Jakie ciasto korzenne z miodem piecze się często na święta, nawet kilka tygodni wcześniej?
+A: Biszkopt
+B: Sernik
+C: Drożdżówkę
+D: Piernik
+POPRAWNA: D
+W: Piernik z miodem i przyprawami korzennymi piecze się nawet kilka tygodni przed świętami, żeby zmiękł i dojrzał.
+
+P: Jaki fragment czyta się często przy stole przed wieczerzą wigilijną?
+A: Fragment „Pana Tadeusza”
+B: Fragment Ewangelii o narodzeniu Jezusa
+C: Fragment kalendarza
+D: Fragment listu od Mikołaja
+POPRAWNA: B
+W: Przed wieczerzą często czyta się fragment Ewangelii świętego Łukasza o narodzeniu Jezusa w Betlejem.
+
+P: W jakiej porze roku obchodzimy w Polsce Boże Narodzenie?
+A: Jesienią
+B: Wiosną
+C: Zimą
+D: Latem
+POPRAWNA: C
+W: Boże Narodzenie obchodzimy zimą. Astronomiczna zima zaczyna się około 21–22 grudnia.
+
+P: Gdzie zwykle kładzie się prezenty w Wigilię?
+A: Pod choinką
+B: W lodówce
+C: Na strychu
+D: W szafie
+POPRAWNA: A
+W: Prezenty kładzie się pod choinką i otwiera po wieczerzy wigilijnej.
+
+P: Które z tych dań NIE jest tradycyjnie podawane w Wigilię?
+A: Barszcz z uszkami
+B: Karp smażony
+C: Pierogi z kapustą
+D: Kotlet schabowy
+POPRAWNA: D
+W: Kotlet schabowy jest mięsny, a w Wigilię tradycyjnie nie je się mięsa. Pozostałe dania należą do wigilijnego menu.
+
+P: Jak w kalendarzu kościelnym nazywa się święto 25 grudnia?
+A: Objawienie Pańskie
+B: Uroczystość Narodzenia Pańskiego
+C: Wniebowstąpienie
+D: Zwiastowanie Pańskie
+POPRAWNA: B
+W: 25 grudnia to Uroczystość Narodzenia Pańskiego, jedno z najważniejszych świąt chrześcijańskich.
+
+P: Z jakich warzyw przygotowuje się barszcz czerwony?
+A: Z marchwi
+B: Z pomidorów
+C: Z buraków
+D: Z kapusty
+POPRAWNA: C
+W: Barszcz czerwony gotuje się z buraków, często na zakwasie z buraków, który nadaje mu kwaskowaty smak.
+
+P: Które suszone owoce nadają kompotowi wigilijnemu charakterystyczny, dymny smak?
+A: Wędzone śliwki
+B: Rodzynki
+C: Morele
+D: Figi
+POPRAWNA: A
+W: Wędzone śliwki dają kompotowi charakterystyczny, dymny smak i ciemny kolor.
+
+P: Co polscy harcerze co roku przynoszą z Betlejem i przekazują dalej przed świętami?
+A: Garść ziemi
+B: Kamień z groty
+C: Kawałek drewna ze żłobu
+D: Płomień – Betlejemskie Światło Pokoju
+POPRAWNA: D
+W: Betlejemskie Światło Pokoju to płomień zapalony w Grocie Narodzenia w Betlejem. Harcerze przekazują go z miasta do miasta jako znak pokoju.
+
+
+
+# ================================== POZIOM 2 – pytania 6–10 (do 32 000 zł)
+POZIOM: 2
+
+P: Co oznacza łacińskie słowo „vigilia”, od którego pochodzi nazwa Wigilii?
+A: Ucztę
+B: Czuwanie
+C: Gwiazdę
+D: Narodziny
+POPRAWNA: B
+W: Vigilia to po łacinie „czuwanie”. W Wigilię czuwamy w oczekiwaniu na narodziny Jezusa.
+
+P: Kto tradycyjnie przynosi prezenty w Wigilię w Wielkopolsce?
+A: Gwiazdor
+B: Dziadek Mróz
+C: Aniołek
+D: Dzieciątko
+POPRAWNA: A
+W: W Wielkopolsce, na Kujawach i Pomorzu prezenty przynosi Gwiazdor, brodata postać w kożuchu, czasem z rózgą.
+
+P: Kto według tradycji przynosi prezenty w Wigilię na Górnym Śląsku?
+A: Gwiazdor
+B: Dziadek Mróz
+C: Dzieciątko
+D: Szopkarz
+POPRAWNA: C
+W: Na Górnym Śląsku prezenty przynosi Dzieciątko, czyli mały Jezus. Dzieci często nie widzą go, tylko słyszą dzwonek.
+
+P: Kto według tradycji przynosi dzieciom prezenty w Wigilię w Małopolsce?
+A: Gwiazdor
+B: Aniołek
+C: Turoń
+D: Dziadek Mróz
+POPRAWNA: B
+W: W Małopolsce prezenty w Wigilię przynosi Aniołek. To tradycja związana z aniołami z betlejemskiej nocy.
+
+P: Komu według tradycji daje się kolorowy (np. różowy) opłatek?
+A: Zwierzętom gospodarskim
+B: Dzieciom
+C: Księdzu
+D: Kolędnikom
+POPRAWNA: A
+W: Kolorowy opłatek dawano zwierzętom gospodarskim, by podziękować im za pracę i zapewnić zdrowie w nowym roku.
+
+P: Jakie owoce wieszano dawniej na choinkach jako ozdobę?
+A: Banany
+B: Cytryny
+C: Śliwki
+D: Jabłka
+POPRAWNA: D
+W: Dawniej na choinkach wieszano jabłka, orzechy i pierniki. Jabłka przypominały owoc z rajskiego drzewa.
+
+P: Jakim stworem z rogami, przypominającym byka, przebierają się kolędnicy?
+A: Koziołkiem
+B: Turoniem
+C: Smokiem
+D: Niedźwiedziem
+POPRAWNA: B
+W: Turoń to kolędnicza postać z rogami i kłapiącym pyskiem. Jego taniec miał zapewnić urodzaj.
+
+P: Czym różnią się pastorałki od kolęd?
+A: Są śpiewane tylko w kościele
+B: Są po łacinie
+C: Są lżejsze, bardziej ludowe i swobodne w treści
+D: Są śpiewane wyłącznie w Adwencie
+POPRAWNA: C
+W: Pastorałki to lżejsze, ludowe piosenki świąteczne, często żartobliwe, np. o pasterzach. Kolędy mają bardziej religijny charakter.
+
+P: Od jakiego staropolskiego słowa pochodzi nazwa „jasełka”?
+A: „Jasła” – żłób
+B: „Jasny” – świetlisty
+C: „Jasion” – drzewo
+D: „Jaskółka” – ptak
+POPRAWNA: A
+W: Staropolskie słowo „jasła” znaczy „żłób”. Od niego pochodzi nazwa „jasełka”, czyli przedstawienie o narodzeniu Jezusa.
+
+P: Jaką dawną, staropolską nazwą określano okres świąt Bożego Narodzenia?
+A: Dziady
+B: Kupała
+C: Jare Święto
+D: Gody
+POPRAWNA: D
+W: Godami nazywano dawniej okres świąt Bożego Narodzenia i Nowego Roku. Słowo „gody” oznaczało uroczystość i ucztę, stąd np. „gody weselne”.
+
+P: Kogo według chrześcijańskiej tradycji symbolizuje 12 potraw wigilijnych?
+A: Dwanaście plemion Izraela
+B: Dwunastu apostołów
+C: Dwunastu królów Polski
+D: Dwunastu proroków
+POPRAWNA: B
+W: Dwanaście potraw symbolizuje dwunastu apostołów, a według innych wyjaśnień dwanaście miesięcy roku.
+
+P: Co jest głównym składnikiem kutii?
+A: Ryż i rodzynki
+B: Kasza jęczmienna i grzyby
+C: Pszenica, mak i miód
+D: Ziemniaki i kapusta
+POPRAWNA: C
+W: Kutię przygotowuje się z gotowanej pszenicy, maku i miodu, często z bakaliami. Jest popularna na wschodzie Polski.
+
+P: Czym jest „ryba po grecku”, popularne danie świąteczne?
+A: Rybą pod warzywami w sosie pomidorowym
+B: Rybą pieczoną z oliwkami i fetą
+C: Rybą w cieście francuskim
+D: Rybą duszoną w winie
+POPRAWNA: A
+W: Ryba po grecku to smażona ryba przykryta duszonymi warzywami (marchewką, pietruszką, cebulą) w sosie pomidorowym. Mimo nazwy to polskie danie.
+
+P: Z którym regionem Polski kojarzą się makówki – deser z bułki, maku i bakalii?
+A: Z Kaszubami
+B: Z Podhalem
+C: Z Mazurami
+D: Ze Śląskiem
+POPRAWNA: D
+W: Makówki to śląski deser z czerstwej bułki przekładanej masą makową z bakaliami. Podaje się je na zimno.
+
+P: Co oznacza według wróżby wyciągnięcie spod obrusu długiego, zielonego źdźbła siana?
+A: Chorobę w rodzinie
+B: Długie życie lub rychły ślub
+C: Przeprowadzkę
+D: Zgubę pieniędzy
+POPRAWNA: B
+W: Według wróżby długie, zielone źdźbło siana zapowiada długie życie, a pannie także rychły ślub. Krótkie i suche oznaczało coś odwrotnego.
+
+P: Czym jest podłaźniczka?
+A: Kolędnikiem z gwiazdą
+B: Ciastem z miodem
+C: Przystrojonym czubkiem jodły lub świerku zawieszonym u sufitu
+D: Ozdobą z opłatka
+POPRAWNA: C
+W: Podłaźniczka to czubek jodły lub świerku zawieszony u sufitu i przystrojony jabłkami, orzechami i ozdobami z opłatka. To dawniejsza wersja choinki.
+
+P: Kim był święty Szczepan, wspominany 26 grudnia?
+A: Pierwszym męczennikiem chrześcijańskim
+B: Biskupem krakowskim
+C: Pierwszym papieżem
+D: Jednym z Trzech Króli
+POPRAWNA: A
+W: Święty Szczepan był diakonem w Jerozolimie i za wiarę ukamienowano go. Uważa się go za pierwszego męczennika chrześcijaństwa.
+
+P: Czym według tradycji obsypuje się ludzi w kościele w dniu świętego Szczepana?
+A: Płatkami róż
+B: Sianem
+C: Pierniczkami
+D: Owsem lub innym ziarnem
+POPRAWNA: D
+W: Obsypywanie owsem lub innym ziarnem w dniu świętego Szczepana przypomina kamienowanie świętego. Jednocześnie wróży urodzaj.
+
+P: Jakie święto przypada 28 grudnia?
+A: Świętego Józefa
+B: Świętych Młodzianków
+C: Świętej Rodziny
+D: Matki Bożej Gromnicznej
+POPRAWNA: B
+W: 28 grudnia wspominamy Świętych Młodzianków, czyli dzieci z Betlejem zabite na rozkaz Heroda.
+
+P: Do którego dnia zgodnie z polską tradycją śpiewa się kolędy?
+A: Do 6 stycznia
+B: Do 31 stycznia
+C: Do 2 lutego
+D: Do Wielkanocy
+POPRAWNA: C
+W: Kolędy śpiewa się zwyczajowo do 2 lutego, czyli do święta Ofiarowania Pańskiego (Matki Bożej Gromnicznej).
+
+P: Kto napisał słowa kolędy „Bóg się rodzi”?
+A: Franciszek Karpiński
+B: Adam Mickiewicz
+C: Jan Kochanowski
+D: Ignacy Krasicki
+POPRAWNA: A
+W: „Bóg się rodzi” napisał poeta Franciszek Karpiński. Kolęda nazywana jest „polonezem koronacyjnym Boga”.
+
+P: Z jakiego kraju pochodzi kolęda „Cicha noc”?
+A: Z Polski
+B: Z Włoch
+C: Z Anglii
+D: Z Austrii
+POPRAWNA: D
+W: „Cicha noc” powstała w 1818 roku w Austrii. Słowa napisał ksiądz Joseph Mohr, a muzykę organista Franz Xaver Gruber.
+
+P: Na architekturze jakiego miasta wzorowane są tradycyjne szopki krakowskie?
+A: Betlejem
+B: Krakowa
+C: Rzymu
+D: Jerozolimy
+POPRAWNA: B
+W: Szopki krakowskie wzorowane są na krakowskich zabytkach, takich jak wieże kościoła Mariackiego i Wawel.
+
+P: Na jaką listę w 2018 roku wpisano tradycję szopkarstwa krakowskiego?
+A: Listę Siedmiu Cudów Świata
+B: Listę Pomników Historii
+C: Listę niematerialnego dziedzictwa kulturowego UNESCO
+D: Księgę rekordów Guinnessa
+POPRAWNA: C
+W: W 2018 roku szopkarstwo krakowskie trafiło na listę niematerialnego dziedzictwa kulturowego UNESCO, jako pierwsza polska tradycja na tej liście.
+
+P: Która stacja telewizyjna od lat pokazuje w święta film „Kevin sam w domu”?
+A: Polsat
+B: TVP Kultura
+C: TVN
+D: TV Puls
+POPRAWNA: A
+W: Polsat pokazuje „Kevina samego w domu” w święta od lat 90. Film co roku ogląda kilka milionów widzów.
+
+P: Jak inaczej nazywa się gwiazdę betlejemską?
+A: Amarylis
+B: Grudnik
+C: Ciemiernik
+D: Poinsecja
+POPRAWNA: D
+W: Gwiazda betlejemska to poinsecja, nazwana tak od Joela Poinsetta, który przywiózł ją z Meksyku do USA.
+
+P: Jaki kolor szat liturgicznych obowiązuje w Kościele katolickim w Adwencie?
+A: Biały
+B: Fioletowy
+C: Zielony
+D: Czerwony
+POPRAWNA: B
+W: W Adwencie kapłan nosi fioletowe szaty, co oznacza czas oczekiwania, pokuty i przygotowania.
+
+P: Ku czci kogo odprawiane są roraty?
+A: Świętego Józefa
+B: Świętego Mikołaja
+C: Najświętszej Maryi Panny
+D: Świętego Jana Chrzciciela
+POPRAWNA: C
+W: Roraty odprawia się ku czci Maryi, która oczekiwała narodzin Jezusa. Ich nazwa pochodzi od łacińskich słów „Rorate caeli”.
+
+P: Kiedy Boże Narodzenie obchodzi większość wiernych Kościoła prawosławnego w Polsce?
+A: 7 stycznia
+B: 25 grudnia
+C: 6 stycznia
+D: 19 stycznia
+POPRAWNA: A
+W: Większość prawosławnych w Polsce liczy daty według kalendarza juliańskiego, dlatego Boże Narodzenie obchodzi 7 stycznia.
+
+P: Od którego roku Wigilia jest w Polsce ustawowo dniem wolnym od pracy?
+A: Od 1990
+B: Od 2004
+C: Od 2011
+D: Od 2025
+POPRAWNA: D
+W: Wigilia jest ustawowo dniem wolnym od pracy od 2025 roku. Wcześniej wiele osób musiało tego dnia pracować.
+
+P: Jak nazywają się kolędnicy, którzy odgrywają przedstawienie o królu Herodzie?
+A: Szopkarze
+B: Herody
+C: Turonie
+D: Draby
+POPRAWNA: B
+W: Herody to kolędnicy, którzy odgrywają przedstawienie o królu Herodzie. Występują w nim m.in. Herod, Żyd, diabeł, Śmierć i anioł.
+
+P: Kto w przedstawieniu kolędników ścina na koniec króla Heroda?
+A: Anioł
+B: Żołnierz
+C: Śmierć
+D: Pasterz
+POPRAWNA: C
+W: Na końcu przedstawienia Śmierć ścina kosą okrutnego Heroda, a diabeł zabiera go do piekła. To kara za zło, które wyrządził.
+
+P: Jaką słodką zupę z ryżem i rodzynkami podaje się w niektórych domach na Wigilię?
+A: Migdałową
+B: Owocową
+C: Mleczną z makaronem
+D: Czekoladową
+POPRAWNA: A
+W: Zupa migdałowa to słodka zupa na mleku z migdałami, ryżem i rodzynkami. Jest podawana zwłaszcza w niektórych regionach.
+
+P: O kim opowiada kolęda „Mędrcy świata, monarchowie”?
+A: O pasterzach
+B: O aniołach
+C: O Józefie
+D: O Trzech Królach
+POPRAWNA: D
+W: „Mędrcy świata, monarchowie” opowiada o Trzech Królach, którzy podążają za gwiazdą do Betlejem.
+
+P: Jak brzmi dalszy ciąg kolędy: „Gdy się Chrystus rodzi i na świat przychodzi, ciemna noc w jasności…”?
+A: …gwiazd wiele zrodzi
+B: …promienistej brodzi
+C: …anioł nas prowadzi
+D: …złotej się przechodzi
+POPRAWNA: B
+W: Kolęda mówi, że ciemna noc „brodzi” (tonie) w promienistej jasności. Tak opisuje blask, który rozjaśnił świat w chwili narodzin Jezusa.
+
+P: Czego według ludowego przesądu nie należy robić w Wigilię, by nie brakowało niczego przez cały rok?
+A: Śpiewać kolęd
+B: Jeść ryb
+C: Pożyczać rzeczy z domu
+D: Ubierać choinki
+POPRAWNA: C
+W: Według przesądu, kto w Wigilię pożycza rzeczy z domu, ten „wynosi” dobrobyt i może mu czegoś brakować przez cały rok.
+
+P: Kto według ludowej wróżby powinien jako pierwszy przekroczyć próg domu w święta, by przynieść szczęście?
+A: Mężczyzna
+B: Kobieta
+C: Dziecko
+D: Kominiarz
+POPRAWNA: A
+W: Według ludowej wróżby pierwszy gość mężczyzna w święta przynosił szczęście i zdrowie na cały rok.
+
+P: Czym są tradycyjne „pająki” w polskich domach w czasie świąt?
+A: Pierniczkami w kształcie pająków
+B: Kolędnikami w czarnych strojach
+C: Przesądem związanym z pierwszym gościem
+D: Wiszącymi ozdobami ze słomy i bibuły
+POPRAWNA: D
+W: Pająki to wiszące ozdoby ze słomy, bibuły i grochu, przypominające żyrandole. Wiesza się je pod sufitem.
+
+P: W którym stuleciu choinka upowszechniła się w polskich domach?
+A: W XVI wieku
+B: W XIX wieku
+C: W XVII wieku
+D: W XX wieku po II wojnie światowej
+POPRAWNA: B
+W: Choinka przyszła do Polski z Niemiec. W miastach upowszechniła się w XIX wieku, a na wsi jeszcze później.
+
+P: Kto w czasach PRL miał zastąpić świętego Mikołaja jako postać przynosząca prezenty?
+A: Gwiazdor
+B: Pan Zima
+C: Dziadek Mróz
+D: Śnieżny Król
+POPRAWNA: C
+W: W PRL starano się zastąpić religijnego świętego Mikołaja Dziadkiem Mrozem, postacią z tradycji rosyjskiej.
+
+P: Od kogo pochodzi nazwa „Pasterka”?
+A: Od pasterzy, którzy przyszli do Betlejem
+B: Od pastorałki
+C: Od pastora
+D: Od pasternaku podawanego na Wigilię
+POPRAWNA: A
+W: Nazwa „Pasterka” pochodzi od pasterzy, którzy jako pierwsi powitali Jezusa w nocy jego narodzin.
+
+P: Kiedy tradycyjnie w polskich domach ubierano choinkę?
+A: W pierwszą niedzielę Adwentu
+B: 6 grudnia
+C: 25 grudnia
+D: W Wigilię, 24 grudnia
+POPRAWNA: D
+W: Choinkę tradycyjnie ubierano w Wigilię rano, a stała zwykle do Trzech Króli lub do 2 lutego.
+
+P: Od którego dnia tradycyjnie kolędnicy zaczynali chodzić po domach?
+A: Od 6 grudnia
+B: Od 26 grudnia
+C: Od 1 stycznia
+D: Od 2 lutego
+POPRAWNA: B
+W: Kolędnicy zaczynali chodzić po domach od 26 grudnia, czyli od dnia świętego Szczepana.
+
+P: Kto zwykle rozpoczyna dzielenie się opłatkiem przy wigilijnym stole?
+A: Najmłodsze dziecko
+B: Gość
+C: Gospodarz domu lub najstarsza osoba
+D: Ten, kto pierwszy zobaczył gwiazdkę
+POPRAWNA: C
+W: Opłatkiem zwykle zaczyna się dzielić gospodarz domu lub najstarsza osoba przy stole. Pierwsze życzenia składa domownikom.
+
+P: Kiedy odbywa się konkurs szopek krakowskich na Rynku Głównym w Krakowie?
+A: W pierwszy czwartek grudnia
+B: W Wigilię
+C: 6 stycznia
+D: W ostatnią niedzielę listopada
+POPRAWNA: A
+W: Konkurs szopek krakowskich odbywa się w pierwszy czwartek grudnia przy pomniku Adama Mickiewicza na Rynku Głównym.
+
+P: Na kogo zbierają pieniądze kolędnicy misyjni?
+A: Na remont kościoła
+B: Na budowę szopki
+C: Na ubogich emerytów
+D: Na dzieci w krajach misyjnych
+POPRAWNA: D
+W: Kolędnicy misyjni zbierają pieniądze na pomoc dzieciom w krajach misyjnych w Afryce, Azji i Ameryce Południowej.
+
+P: Jak nazywa się barwny przemarsz ulicami polskich miast w święto 6 stycznia?
+A: Parada Mikołajów
+B: Orszak Trzech Króli
+C: Pochód Pasterzy
+D: Marsz Gwiazdy
+POPRAWNA: B
+W: Orszak Trzech Króli to barwny pochód ulicami miast w święto 6 stycznia, z królami, aniołami i kolędami.
+
+P: Z jakiego regionu pochodzi kolęda „Oj maluśki, maluśki”?
+A: Z Kaszub
+B: Z Mazowsza
+C: Z Podhala
+D: Z Wielkopolski
+POPRAWNA: C
+W: „Oj maluśki, maluśki” to kolęda góralska z Podhala, śpiewana z charakterystyczną gwarą.
+
+P: Czym były Szczodre Gody u dawnych Słowian?
+A: Świętem przesilenia zimowego
+B: Świętem plonów
+C: Świętem wiosny
+D: Świętem zmarłych
+POPRAWNA: A
+W: Szczodre Gody to dawne słowiańskie święto przesilenia zimowego, gdy dzień zaczyna się wydłużać. Wiele jego zwyczajów przeszło do Bożego Narodzenia.
+
+P: Z czym tradycyjnie podaje się w Wigilię kluski lub łazanki?
+A: Z sosem grzybowym
+B: Z serem żółtym
+C: Z twarogiem
+D: Z makiem
+POPRAWNA: D
+W: Kluski albo łazanki z makiem i miodem to słodkie danie wigilijne. Mak wróżył dobrobyt i spokojny sen.
+
+
+# ================================== POZIOM 3 – pytania 11–15 (do 1 000 000 zł)
+POZIOM: 3
+
+P: Jakiego koloru jest świeca zapalana w trzecią niedzielę Adwentu (niedzielę Gaudete)?
+A: Złotego
+B: Białego
+C: Różowego
+D: Czerwonego
+POPRAWNA: C
+W: W trzecią niedzielę Adwentu, Gaudete („Radujcie się”), zapala się świecę różową, bo radość ze zbliżających się świąt rośnie.
+
+P: Od którego roku święto Trzech Króli (6 stycznia) jest w Polsce dniem wolnym od pracy?
+A: Od 2011
+B: Od 1989
+C: Od 2004
+D: Od 2019
+POPRAWNA: A
+W: Święto Trzech Króli zostało dniem wolnym od pracy w 2011 roku. Wcześniej nie było nim od 1960 roku.
+
+P: W jakim okresie karp stał się powszechnym daniem wigilijnym w Polsce?
+A: W czasach saskich
+B: W okresie zaborów
+C: W dwudziestoleciu międzywojennym
+D: W czasach PRL
+POPRAWNA: D
+W: Karp stał się popularny w PRL, gdy hodowano go masowo w stawach i łatwo było go kupić. Wcześniej na Wigilię jadano raczej szczupaki, sandacze czy śledzie.
+
+P: W którym utworze Fryderyk Chopin wykorzystał melodię kolędy „Lulajże, Jezuniu”?
+A: W Polonezie As-dur
+B: W Scherzu h-moll
+C: W Mazurku a-moll
+D: W Etiudzie „Rewolucyjnej”
+POPRAWNA: B
+W: Chopin wykorzystał melodię „Lulajże, Jezuniu” w środkowej części Scherza h-moll op. 20. To rzadki przykład cytatu kolędy w jego muzyce.
+
+P: Z czego przygotowuje się śląską siemieniotkę?
+A: Z maku
+B: Z suszonych grzybów
+C: Z siemienia konopnego
+D: Z kaszy jaglanej
+POPRAWNA: C
+W: Siemieniotkę, zwaną też konopiotką, gotuje się z utłuczonego siemienia konopnego, czyli nasion konopi. To tradycyjna śląska zupa wigilijna.
+
+P: Czym jest śląska moczka?
+A: Deserem z piernika, bakalii i kompotu
+B: Zupą rybną
+C: Rodzajem pierogów z kapustą
+D: Napojem z miodu i wody
+POPRAWNA: A
+W: Moczka to śląski wigilijny deser z rozmoczonego piernika, bakalii, suszonych owoców i kompotu. Ma gęstą konsystencję.
+
+P: Czym są „światy” w dawnej polskiej tradycji świątecznej?
+A: Rodzajem kolęd
+B: Grupą kolędników
+C: Świecami na wieńcu adwentowym
+D: Ozdobami z opłatka wieszanymi pod sufitem
+POPRAWNA: D
+W: „Światy” to przestrzenne kule i gwiazdy z kolorowego opłatka wieszane pod sufitem. Symbolizowały świat i niebo.
+
+P: Z jakiego miasta pochodził święty Mikołaj, biskup?
+A: Z Aleksandrii
+B: Z Miry w Licji
+C: Z Antiochii
+D: Z Betlejem
+POPRAWNA: B
+W: Święty Mikołaj był biskupem w Mirze w Licji, czyli w dzisiejszej Turcji, w IV wieku.
+
+P: W jakim mieście spoczywa większość relikwii świętego Mikołaja?
+A: W Rzymie
+B: W Wiedniu
+C: W Bari
+D: W Krakowie
+POPRAWNA: C
+W: W 1087 roku żeglarze przewieźli relikwie świętego Mikołaja z Miry do włoskiego Bari, gdzie spoczywają w bazylice.
+
+P: Co według najpopularniejszego wyjaśnienia oznacza napis K+M+B (C+M+B) na drzwiach?
+A: Christus mansionem benedicat – niech Chrystus błogosławi temu domowi
+B: Kacper, Melchior, Baltazar – wyłącznie imiona królów
+C: Kościół Matki Bożej
+D: Krzyż, Modlitwa, Błogosławieństwo
+POPRAWNA: A
+W: C+M+B to skrót łacińskiej modlitwy „Christus mansionem benedicat”, czyli „Niech Chrystus błogosławi temu domowi”. Litery kojarzą się też z imionami Mędrców.
+
+P: Kto jest uważany za twórcę wieńca adwentowego?
+A: Marcin Luter
+B: Święty Franciszek z Asyżu
+C: Papież Grzegorz Wielki
+D: Johann Hinrich Wichern
+POPRAWNA: D
+W: Wieniec adwentowy wymyślił w 1839 roku niemiecki pastor Johann Hinrich Wichern dla dzieci z sierocińca. Wieniec miał wtedy wiele świec, po jednej na każdy dzień.
+
+P: Od jakich łacińskich słów pochodzi nazwa „roraty”?
+A: „Gloria in excelsis”
+B: „Rorate caeli”
+C: „Ave Maria”
+D: „Adeste fideles”
+POPRAWNA: B
+W: Nazwa „roraty” pochodzi od pieśni „Rorate caeli desuper”, czyli „Spuśćcie rosę, niebiosa”.
+
+P: Od jakiego łacińskiego słowa pochodzi wyraz „kolęda”?
+A: „Collegium”
+B: „Colonia”
+C: „Calendae” – pierwszy dzień miesiąca
+D: „Columba” – gołębica
+POPRAWNA: C
+W: „Kolęda” pochodzi od łacińskiego „calendae”, czyli pierwszego dnia miesiąca u Rzymian, kiedy obdarowywano się podarunkami.
+
+P: Czym były szczodraki?
+A: Bułeczkami lub pierożkami dawanymi kolędnikom
+B: Darami dla księdza po kolędzie
+C: Pieśniami śpiewanymi w Sylwestra
+D: Ozdobami ze słomy
+POPRAWNA: A
+W: Szczodraki to drożdżowe bułeczki lub pierożki, którymi dawniej obdarowywano kolędników, zwłaszcza w okolicy Trzech Króli.
+
+P: W którym roku odbył się pierwszy konkurs szopek krakowskich?
+A: W 1918
+B: W 1956
+C: W 1989
+D: W 1937
+POPRAWNA: D
+W: Pierwszy konkurs szopek krakowskich zorganizowano w 1937 roku. Po przerwie w czasie wojny wznowiono go w 1945 roku.
+
+P: W rytmie jakiego tańca napisana jest kolęda „Bóg się rodzi”?
+A: Mazurka
+B: Poloneza
+C: Krakowiaka
+D: Walca
+POPRAWNA: B
+W: „Bóg się rodzi” ma rytm poloneza, uroczystego polskiego tańca. Dlatego brzmi tak dostojnie.
+
+P: Komu tradycja przypisuje autorstwo słów kolędy „W żłobie leży”?
+A: Janowi Kochanowskiemu
+B: Mikołajowi Rejowi
+C: Piotrowi Skardze
+D: Franciszkowi Karpińskiemu
+POPRAWNA: C
+W: Słowa „W żłobie leży” tradycja przypisuje Piotrowi Skardze, kaznodziei z XVI–XVII wieku. Autorstwo nie jest jednak pewne.
+
+P: Kto dawniej, zwłaszcza na wsi, roznosił opłatki po domach parafii przed świętami?
+A: Organista
+B: Sołtys
+C: Kolędnicy
+D: Kościelny dzwonnik z wójtem
+POPRAWNA: A
+W: Dawniej organista albo kościelny roznosił przed świętami opłatki po domach i dostawał za to drobny datek.
+
+P: Jakim świętem kończy się w liturgii Kościoła katolickiego okres Bożego Narodzenia?
+A: Objawieniem Pańskim
+B: Ofiarowaniem Pańskim
+C: Świętem Świętej Rodziny
+D: Świętem Chrztu Pańskiego
+POPRAWNA: D
+W: Okres Bożego Narodzenia kończy się w liturgii świętem Chrztu Pańskiego, czyli w niedzielę po Trzech Królach.
+
+P: Ile dni może trwać najdłuższy możliwy Adwent?
+A: 24
+B: 28
+C: 30
+D: 35
+POPRAWNA: B
+W: Adwent ma zawsze cztery niedziele, ale jego długość zależy od dnia tygodnia, w który wypada Boże Narodzenie. Najdłuższy trwa 28 dni (gdy 25 grudnia to niedziela), a najkrótszy 22 dni.
+
+P: W którym roku Franciszek Karpiński wydał zbiór „Pieśni nabożne” z kolędą „Bóg się rodzi”?
+A: W 1764
+B: W 1830
+C: W 1792
+D: W 1815
+POPRAWNA: C
+W: Karpiński wydał „Pieśni nabożne” w 1792 roku. Znalazła się tam m.in. kolęda „Bóg się rodzi” i pieśń „Kiedy ranne wstają zorze”.
+
+P: W której miejscowości znajduje się słynna, zabytkowa ruchoma szopka z setkami figurek?
+A: W Wambierzycach
+B: W Wieliczce
+C: W Częstochowie
+D: W Kalwarii Zebrzydowskiej
+POPRAWNA: A
+W: W Wambierzycach na Dolnym Śląsku jest zabytkowa ruchoma szopka z kilkuset figurkami, z których część się porusza.
+
+P: W którym roku po raz pierwszy wykonano kolędę „Cicha noc”?
+A: W 1648
+B: W 1772
+C: W 1901
+D: W 1818
+POPRAWNA: D
+W: „Cicha noc” pierwszy raz zabrzmiała w Wigilię 1818 roku w kościele w Oberndorfie koło Salzburga.
+
+P: Jak brzmi polska nazwa botaniczna rośliny zwanej gwiazdą betlejemską?
+A: Ostrokrzew kolczasty
+B: Wilczomlecz nadobny
+C: Szlumbergera ścięta
+D: Jemioła pospolita
+POPRAWNA: B
+W: Botaniczna nazwa gwiazdy betlejemskiej to wilczomlecz nadobny. Należy do rodziny wilczomleczowatych, a jej sok może podrażniać skórę.
+
+P: Od nazwy jakiego zwierzęcia pochodzi nazwa kolędniczej postaci „turoń”?
+A: Od tura
+B: Od turkawki
+C: Od tygrysa
+D: Od turbota
+POPRAWNA: A
+W: Turoń pochodzi od tura, dzikiego bydła, które dawniej żyło w Polsce i wyginęło w XVII wieku.
+
+TEMAT: Szkoła podstawowa – klasy 1–3
+MUZYKA: szkola
+
+# ================================== POZIOM 1 – pytania 1–5 (do 1 000 zł) – materiał klasy 1
+POZIOM: 1
+
+P: Ile to jest 2 + 3?
+A: 4
+B: 5
+C: 6
+D: 23
+POPRAWNA: B
+W: Do 2 dodajemy 3, czyli liczymy dalej: 3, 4, 5. Wychodzi 5.
+
+P: Ile to jest 7 − 4?
+A: 2
+B: 4
+C: 3
+D: 11
+POPRAWNA: C
+W: Od 7 odejmujemy 4, czyli cofamy się o 4: 6, 5, 4, 3. Zostaje 3.
+
+P: Ile to jest 5 + 5?
+A: 10
+B: 55
+C: 9
+D: 0
+POPRAWNA: A
+W: 5 + 5 = 10, bo dwie dłonie po 5 palców to razem 10 palców.
+
+P: Ile to jest 10 − 6?
+A: 16
+B: 3
+C: 6
+D: 4
+POPRAWNA: D
+W: Od 10 odejmujemy 6 i zostaje 4. Sprawdzamy: 4 + 6 = 10.
+
+P: Ile to jest 8 + 6?
+A: 12
+B: 14
+C: 15
+D: 86
+POPRAWNA: B
+W: 8 + 6 liczymy przez 10: 8 + 2 = 10, potem dodajemy jeszcze 4. Wychodzi 14.
+
+P: Ile to jest 15 − 7?
+A: 7
+B: 9
+C: 8
+D: 22
+POPRAWNA: C
+W: 15 − 7 liczymy przez 10: 15 − 5 = 10, potem odejmujemy jeszcze 2. Zostaje 8.
+
+P: Ile to jest 9 + 9?
+A: 18
+B: 99
+C: 17
+D: 19
+POPRAWNA: A
+W: 9 + 9 to prawie 10 + 10 = 20, ale za każdym razem brakuje 1. Dlatego 20 − 2 = 18.
+
+P: Ile to jest 20 − 5?
+A: 25
+B: 10
+C: 14
+D: 15
+POPRAWNA: D
+W: 20 − 5 = 15. Sprawdzamy: 15 + 5 = 20.
+
+P: Ile to jest 12 + 8?
+A: 18
+B: 20
+C: 22
+D: 128
+POPRAWNA: B
+W: 12 + 8: najpierw 2 + 8 = 10, potem 10 + 10 = 20.
+
+P: Która z tych liczb jest największa?
+A: 17
+B: 70
+C: 71
+D: 7
+POPRAWNA: C
+W: Najpierw patrzymy na dziesiątki: 70 i 71 mają ich po 7. Potem na jedności: 71 ma 1, a 70 ma 0, więc 71 jest największa.
+
+P: Która z tych liczb jest najmniejsza?
+A: 9
+B: 12
+C: 19
+D: 21
+POPRAWNA: A
+W: Liczba 9 ma tylko jedną cyfrę, a pozostałe mają dwie. Dlatego 9 jest najmniejsza.
+
+P: Jaka liczba jest tuż po liczbie 39?
+A: 38
+B: 49
+C: 30
+D: 40
+POPRAWNA: D
+W: Po 39 następuje 40, bo 39 + 1 = 40. Zaczyna się nowa dziesiątka.
+
+P: Jaka liczba jest tuż przed liczbą 50?
+A: 51
+B: 49
+C: 40
+D: 45
+POPRAWNA: B
+W: Tuż przed 50 jest 49, bo 50 − 1 = 49.
+
+P: Ile boków ma trójkąt?
+A: 2
+B: 4
+C: 3
+D: 5
+POPRAWNA: C
+W: Trójkąt ma 3 boki i 3 rogi (wierzchołki). Nazwa mówi to sama: „trój-kąt”.
+
+P: Ile boków ma kwadrat?
+A: 4
+B: 3
+C: 5
+D: 6
+POPRAWNA: A
+W: Kwadrat ma 4 równe boki i 4 kąty proste.
+
+P: Która figura nie ma żadnych boków ani rogów?
+A: Kwadrat
+B: Trójkąt
+C: Prostokąt
+D: Koło
+POPRAWNA: D
+W: Koło jest okrągłe, więc nie ma boków ani rogów. Jego brzeg to okrąg.
+
+P: Ile łap mają razem dwa psy?
+A: 4
+B: 8
+C: 6
+D: 10
+POPRAWNA: B
+W: Każdy pies ma 4 łapy, a dwa psy to 4 + 4 = 8 łap.
+
+P: Ile dni ma tydzień?
+A: 5
+B: 10
+C: 7
+D: 12
+POPRAWNA: C
+W: Tydzień ma 7 dni: poniedziałek, wtorek, środę, czwartek, piątek, sobotę i niedzielę.
+
+P: Ile miesięcy ma rok?
+A: 12
+B: 10
+C: 7
+D: 24
+POPRAWNA: A
+W: Rok ma 12 miesięcy, od stycznia do grudnia.
+
+P: Jaki dzień tygodnia jest po sobocie?
+A: Piątek
+B: Poniedziałek
+C: Środa
+D: Niedziela
+POPRAWNA: D
+W: Po sobocie jest niedziela, a po niedzieli zaczyna się nowy tydzień od poniedziałku.
+
+P: Jaki miesiąc jest po marcu?
+A: Luty
+B: Kwiecień
+C: Maj
+D: Czerwiec
+POPRAWNA: B
+W: Kolejne miesiące to styczeń, luty, marzec, kwiecień, maj. Po marcu jest kwiecień.
+
+P: Który miesiąc jest pierwszy w roku?
+A: Grudzień
+B: Wrzesień
+C: Styczeń
+D: Marzec
+POPRAWNA: C
+W: Rok zaczyna się 1 stycznia, a dzień ten nazywamy Nowym Rokiem.
+
+P: Który miesiąc jest ostatni w roku?
+A: Grudzień
+B: Listopad
+C: Styczeń
+D: Październik
+POPRAWNA: A
+W: Grudzień to ostatni, dwunasty miesiąc roku. Wtedy są święta Bożego Narodzenia i Sylwester.
+
+P: W którym miesiącu zaczyna się rok szkolny?
+A: W czerwcu
+B: W styczniu
+C: W sierpniu
+D: We wrześniu
+POPRAWNA: D
+W: Rok szkolny zaczyna się we wrześniu i trwa do końca czerwca. Potem są wakacje.
+
+P: Ile groszy ma jeden złoty?
+A: 10
+B: 100
+C: 50
+D: 1000
+POPRAWNA: B
+W: Jeden złoty to 100 groszy, czyli 1 zł = 100 gr.
+
+P: Ile godzin ma doba?
+A: 12
+B: 60
+C: 24
+D: 7
+POPRAWNA: C
+W: Doba ma 24 godziny, czyli tyle, ile trwa dzień i noc razem.
+
+P: Ile minut ma godzina?
+A: 60
+B: 100
+C: 30
+D: 24
+POPRAWNA: A
+W: Godzina ma 60 minut, a minuta ma 60 sekund.
+
+P: Która z tych liczb jest parzysta?
+A: 3
+B: 5
+C: 9
+D: 8
+POPRAWNA: D
+W: Liczby parzyste można podzielić na dwie równe części, a 8 to 4 + 4. Parzyste kończą się na 0, 2, 4, 6 lub 8.
+
+P: Ola miała 6 jabłek i zjadła 2. Ile jabłek jej zostało?
+A: 8
+B: 4
+C: 3
+D: 2
+POPRAWNA: B
+W: Ola miała 6 jabłek i zjadła 2, więc 6 − 2 = 4.
+
+P: Tomek miał 3 kredki i dostał jeszcze 4. Ile ma teraz kredek?
+A: 1
+B: 6
+C: 7
+D: 34
+POPRAWNA: C
+W: Tomek miał 3 kredki i dostał 4, więc 3 + 4 = 7.
+
+P: Ile to jest połowa z 10?
+A: 5
+B: 2
+C: 20
+D: 4
+POPRAWNA: A
+W: Połowa to jedna z dwóch równych części, a 10 to 5 i 5. Połowa z 10 to więc 5.
+
+P: Ile to jest 10 + 10 + 10?
+A: 20
+B: 100
+C: 101010
+D: 30
+POPRAWNA: D
+W: 10 + 10 + 10 to trzy dziesiątki, czyli 30.
+
+P: Jaki kształt ma piłka?
+A: Sześcianu
+B: Kuli
+C: Walca
+D: Stożka
+POPRAWNA: B
+W: Piłka ma kształt kuli, bo jest okrągła ze wszystkich stron.
+
+P: Ile dziesiątek ma liczba 40?
+A: 40
+B: 0
+C: 4
+D: 14
+POPRAWNA: C
+W: Liczba 40 składa się z 4 dziesiątek i 0 jedności.
+
+P: Ile zapłacisz za 3 zeszyty, jeśli jeden kosztuje 2 zł?
+A: 6 zł
+B: 5 zł
+C: 32 zł
+D: 2 zł
+POPRAWNA: A
+W: 3 zeszyty po 2 zł to 2 + 2 + 2 = 6 zł.
+
+P: Ile palców mają razem obie dłonie?
+A: 5
+B: 8
+C: 20
+D: 10
+POPRAWNA: D
+W: Każda dłoń ma 5 palców, a dwie dłonie to 5 + 5 = 10 palców.
+
+P: Ile liter ma wyraz „kot”?
+A: 2
+B: 3
+C: 4
+D: 5
+POPRAWNA: B
+W: Wyraz „kot” ma 3 litery: k, o, t.
+
+P: Która litera jest pierwsza w alfabecie?
+A: B
+B: Z
+C: A
+D: O
+POPRAWNA: C
+W: Alfabet zaczyna się od litery A, a kończy na Ż.
+
+P: Jak nazywa się zbiór wszystkich liter ułożonych po kolei?
+A: Alfabet
+B: Słownik
+C: Elementarz
+D: Zeszyt
+POPRAWNA: A
+W: Alfabet to wszystkie litery ułożone w ustalonej kolejności. Dzięki niemu łatwo szukać słów w słowniku.
+
+P: Która z tych liter oznacza samogłoskę?
+A: B
+B: K
+C: M
+D: A
+POPRAWNA: D
+W: Samogłoski to a, ą, e, ę, i, o, ó, u, y. Litery B, K, M oznaczają spółgłoski.
+
+P: Jakim znakiem kończymy zdanie pytające?
+A: Kropką
+B: Znakiem zapytania
+C: Przecinkiem
+D: Wykrzyknikiem
+POPRAWNA: B
+W: Na końcu pytania stawiamy znak zapytania (?), np. „Jak masz na imię?”.
+
+P: Jakim znakiem kończymy zwykłe zdanie oznajmujące, np. „Ala ma kota”?
+A: Znakiem zapytania
+B: Przecinkiem
+C: Kropką
+D: Dwukropkiem
+POPRAWNA: C
+W: Zwykłe zdanie, które o czymś informuje, kończymy kropką.
+
+P: Jaki wyraz ma przeciwne znaczenie do wyrazu „duży”?
+A: Mały
+B: Wysoki
+C: Gruby
+D: Ogromny
+POPRAWNA: A
+W: Przeciwieństwem słowa „duży” jest „mały”, np. duży słoń i mała mrówka.
+
+P: Jaki wyraz ma przeciwne znaczenie do wyrazu „wesoły”?
+A: Radosny
+B: Szczęśliwy
+C: Uśmiechnięty
+D: Smutny
+POPRAWNA: D
+W: Przeciwieństwem słowa „wesoły” jest „smutny”. „Radosny” i „szczęśliwy” znaczą prawie to samo co „wesoły”.
+
+P: Który z tych wyrazów zawsze piszemy wielką literą?
+A: Pies
+B: Warszawa
+C: Stół
+D: Rower
+POPRAWNA: B
+W: Nazwy miast, np. Warszawa, piszemy wielką literą. Zwykłe rzeczy, np. stół czy rower, piszemy małą.
+
+P: Na ile sylab dzielimy wyraz „mama”?
+A: Na jedną
+B: Na trzy
+C: Na dwie
+D: Na cztery
+POPRAWNA: C
+W: „Mama” dzielimy na 2 sylaby: ma-ma. W każdej sylabie jest jedna samogłoska.
+
+P: Na ile sylab dzielimy wyraz „lokomotywa”?
+A: Na pięć
+B: Na cztery
+C: Na trzy
+D: Na sześć
+POPRAWNA: A
+W: „Lokomotywa” to lo-ko-mo-ty-wa, czyli 5 sylab. Ma też 5 samogłosek: o, o, o, y, a.
+
+P: Kto napisał wiersz „Lokomotywa”?
+A: Jan Brzechwa
+B: Maria Konopnicka
+C: Adam Mickiewicz
+D: Julian Tuwim
+POPRAWNA: D
+W: Wiersz „Lokomotywa” napisał Julian Tuwim. Zaczyna się od słów „Stoi na stacji lokomotywa”.
+
+P: Kto napisał wiersz „Kaczka Dziwaczka”?
+A: Julian Tuwim
+B: Jan Brzechwa
+C: Wanda Chotomska
+D: Maria Konopnicka
+POPRAWNA: B
+W: „Kaczkę Dziwaczkę” napisał Jan Brzechwa, autor „Akademii Pana Kleksa”.
+
+P: Który wyraz rymuje się z wyrazem „kotek”?
+A: Pies
+B: Myszka
+C: Płotek
+D: Kotka
+POPRAWNA: C
+W: „Kotek” i „płotek” kończą się tak samo, na „-otek”, dlatego się rymują.
+
+P: Co mówimy, gdy ktoś nam w czymś pomoże?
+A: Dziękuję
+B: Przepraszam
+C: Do widzenia
+D: Smacznego
+POPRAWNA: A
+W: Gdy ktoś nam pomoże, mówimy „dziękuję”. To jedno z „magicznych słów”, obok „proszę” i „przepraszam”.
+
+P: Jak brzmi zdrobnienie wyrazu „dom”?
+A: Domowy
+B: Domy
+C: Domownik
+D: Domek
+POPRAWNA: D
+W: Zdrobnienie to wyraz, który oznacza coś małego albo miłego. Od „dom” tworzymy „domek”.
+
+P: Jak brzmi wyraz „kot” w liczbie mnogiej?
+A: Kotek
+B: Koty
+C: Kocur
+D: Kocię
+POPRAWNA: B
+W: Liczba mnoga oznacza więcej niż jedną rzecz: jeden kot, dwa koty.
+
+P: Jak nazywa się mała świnka, przyjaciel Kubusia Puchatka?
+A: Tygrysek
+B: Kłapouchy
+C: Prosiaczek
+D: Królik
+POPRAWNA: C
+W: Prosiaczek to mała, nieśmiała świnka, najlepszy przyjaciel Kubusia Puchatka.
+
+P: Co działo się z nosem Pinokia, gdy kłamał?
+A: Rósł
+B: Robił się czerwony
+C: Znikał
+D: Kichał
+POPRAWNA: A
+W: Gdy Pinokio kłamał, jego nos robił się coraz dłuższy. Ta historia uczy, że kłamstwo szybko wychodzi na jaw.
+
+P: Ile jest pór roku?
+A: 2
+B: 3
+C: 12
+D: 4
+POPRAWNA: D
+W: Są 4 pory roku: wiosna, lato, jesień i zima.
+
+P: Jaka pora roku przychodzi po zimie?
+A: Lato
+B: Wiosna
+C: Jesień
+D: Znowu zima
+POPRAWNA: B
+W: Po zimie przychodzi wiosna. Rośliny wtedy budzą się do życia i wracają ptaki.
+
+P: W jakiej porze roku liście na drzewach żółkną i opadają?
+A: Wiosną
+B: Latem
+C: Jesienią
+D: Zimą
+POPRAWNA: C
+W: Jesienią liście żółkną, czerwienieją i opadają, bo drzewa szykują się do zimy.
+
+P: Które z tych zwierząt jest ssakiem?
+A: Krowa
+B: Wróbel
+C: Karp
+D: Mrówka
+POPRAWNA: A
+W: Krowa jest ssakiem, bo karmi młode mlekiem. Wróbel to ptak, karp to ryba, a mrówka to owad.
+
+P: Z czego robi się masło?
+A: Z mąki
+B: Z jajek
+C: Z oleju
+D: Ze śmietany
+POPRAWNA: D
+W: Masło robi się ze śmietany, którą długo się ubija, aż oddzieli się tłuszcz.
+
+P: Które zwierzę zasypia na zimę?
+A: Wilk
+B: Niedźwiedź
+C: Sarna
+D: Wróbel
+POPRAWNA: B
+W: Niedźwiedź przesypia zimę w gawrze, bo zimą trudno mu znaleźć jedzenie.
+
+P: Ile nóg ma pająk?
+A: 6
+B: 4
+C: 8
+D: 10
+POPRAWNA: C
+W: Pająk ma 8 nóg, dlatego nie jest owadem. Owady mają 6 nóg.
+
+P: Ile nóg ma owad, na przykład mrówka?
+A: 6
+B: 8
+C: 4
+D: 2
+POPRAWNA: A
+W: Każdy owad ma 6 nóg, np. mrówka, pszczoła i biedronka.
+
+P: Które zwierzę woła „kukuryku”?
+A: Kaczka
+B: Gęś
+C: Indyk
+D: Kogut
+POPRAWNA: D
+W: „Kukuryku!” woła kogut, zwykle wcześnie rano.
+
+P: Jak nazywa się dziecko krowy?
+A: Źrebię
+B: Cielę
+C: Prosię
+D: Jagnię
+POPRAWNA: B
+W: Dziecko krowy to cielę, a dziecko konia to źrebię.
+
+P: Jak nazywa się dziecko konia?
+A: Koźlę
+B: Cielę
+C: Źrebię
+D: Szczenię
+POPRAWNA: C
+W: Młody koń to źrebię. Cielę to młoda krowa, a szczenię to młody pies.
+
+P: Który ptak przylatuje do Polski wiosną i często buduje gniazda na słupach i dachach?
+A: Bocian
+B: Wróbel
+C: Gołąb
+D: Sikorka
+POPRAWNA: A
+W: Bocian przylatuje do Polski wiosną z ciepłej Afryki. W Polsce gniazduje bardzo dużo bocianów.
+
+P: Które drzewo ma igły zamiast liści?
+A: Dąb
+B: Brzoza
+C: Klon
+D: Sosna
+POPRAWNA: D
+W: Sosna ma igły zamiast liści, jest drzewem iglastym. Dąb, brzoza i klon to drzewa liściaste.
+
+P: Czego potrzebuje roślina, aby rosnąć?
+A: Tylko ciemności
+B: Wody, światła i powietrza
+C: Cukru i soli
+D: Muzyki
+POPRAWNA: B
+W: Roślina potrzebuje wody, światła i powietrza. Ze światła słonecznego wytwarza sobie pokarm.
+
+P: Która część rośliny pobiera wodę z ziemi?
+A: Kwiat
+B: Liść
+C: Korzeń
+D: Owoc
+POPRAWNA: C
+W: Korzeń trzyma roślinę w ziemi i pobiera z niej wodę.
+
+P: Na jakim drzewie rosną żołędzie?
+A: Na dębie
+B: Na sośnie
+C: Na brzozie
+D: Na jabłoni
+POPRAWNA: A
+W: Żołędzie to owoce dębu. Chętnie jedzą je dziki, wiewiórki i sójki.
+
+P: Które warzywo jest pomarańczowe i rośnie w ziemi?
+A: Ogórek
+B: Pomidor
+C: Sałata
+D: Marchewka
+POPRAWNA: D
+W: Marchewka rośnie w ziemi, a nad ziemią widać tylko zielone liście, tzw. natkę.
+
+P: Co pokazuje termometr?
+A: Godzinę
+B: Temperaturę
+C: Wagę
+D: Kierunek wiatru
+POPRAWNA: B
+W: Termometr pokazuje temperaturę, czyli jak ciepło lub zimno jest powietrze, woda albo nasze ciało.
+
+P: Jak nazywa się planeta, na której mieszkamy?
+A: Mars
+B: Księżyc
+C: Ziemia
+D: Słońce
+POPRAWNA: C
+W: Mieszkamy na planecie Ziemia, trzeciej planecie od Słońca.
+
+P: Co świeci na niebie w ciągu dnia i daje nam ciepło?
+A: Słońce
+B: Księżyc
+C: Gwiazda Polarna
+D: Chmura
+POPRAWNA: A
+W: Słońce to gwiazda, która daje nam światło i ciepło. Bez niej nie byłoby życia na Ziemi.
+
+P: Z czego powstaje lód?
+A: Z piasku
+B: Z soli
+C: Z mleka
+D: Z zamarzniętej wody
+POPRAWNA: D
+W: Lód to zamarznięta woda. Woda zamarza w temperaturze 0 stopni.
+
+P: Który ptak poluje nocą i ma duże, okrągłe oczy?
+A: Jaskółka
+B: Sowa
+C: Wróbel
+D: Kura
+POPRAWNA: B
+W: Sowa poluje nocą. Ma duże oczy, które dobrze widzą w ciemności, i świetny słuch.
+
+P: Do pojemnika w jakim kolorze wrzucamy papier i tekturę?
+A: Zielonego
+B: Żółtego
+C: Niebieskiego
+D: Brązowego
+POPRAWNA: C
+W: Papier i tekturę wrzucamy do niebieskiego pojemnika. Z makulatury robi się nowy papier.
+
+P: Do pojemnika w jakim kolorze wrzucamy szklane butelki i słoiki?
+A: Zielonego
+B: Niebieskiego
+C: Żółtego
+D: Czarnego
+POPRAWNA: A
+W: Szkło wrzucamy do zielonego pojemnika. Szkło można przetapiać bez końca.
+
+P: Do pojemnika w jakim kolorze wrzucamy plastikowe butelki i puszki?
+A: Niebieskiego
+B: Zielonego
+C: Brązowego
+D: Żółtego
+POPRAWNA: D
+W: Plastik i metal (puszki) wrzucamy do żółtego pojemnika.
+
+P: Jak nazywa się stolica Polski?
+A: Kraków
+B: Warszawa
+C: Gdańsk
+D: Poznań
+POPRAWNA: B
+W: Stolicą Polski jest Warszawa, położona nad Wisłą.
+
+P: Jakie kolory ma flaga Polski?
+A: Niebiesko-żółte
+B: Czerwono-zielone
+C: Biało-czerwone
+D: Biało-niebieskie
+POPRAWNA: C
+W: Flaga Polski jest biało-czerwona: biały pas u góry, czerwony na dole.
+
+P: Jaki ptak jest w godle Polski?
+A: Orzeł biały
+B: Bocian
+C: Sokół
+D: Gołąb
+POPRAWNA: A
+W: W godle Polski jest biały orzeł w złotej koronie na czerwonym tle.
+
+P: Jak nazywa się hymn Polski?
+A: „Rota”
+B: „Lokomotywa”
+C: „Sto lat”
+D: „Mazurek Dąbrowskiego”
+POPRAWNA: D
+W: Hymn Polski to „Mazurek Dąbrowskiego”, który zaczyna się słowami „Jeszcze Polska nie zginęła”. Śpiewamy go na stojąco.
+
+P: Jak nazywa się najdłuższa rzeka w Polsce?
+A: Odra
+B: Wisła
+C: Warta
+D: Bug
+POPRAWNA: B
+W: Wisła jest najdłuższą rzeką w Polsce. Płynie przez Kraków i Warszawę aż do Bałtyku.
+
+P: Nad jakim morzem leży Polska?
+A: Czarnym
+B: Śródziemnym
+C: Bałtyckim
+D: Czerwonym
+POPRAWNA: C
+W: Polska leży nad Morzem Bałtyckim. Latem jeździmy tam nad morze.
+
+P: Jak nazywają się najwyższe góry w Polsce?
+A: Tatry
+B: Sudety
+C: Bieszczady
+D: Alpy
+POPRAWNA: A
+W: Najwyższe góry w Polsce to Tatry. Ich najwyższy szczyt to Rysy.
+
+P: Kto według legendy pokonał Smoka Wawelskiego?
+A: Rycerz
+B: Król Krak
+C: Czarodziej
+D: Szewc Skuba
+POPRAWNA: D
+W: Szewczyk Skuba dał smokowi barana wypchanego siarką. Smok pił tyle wody, że pękł.
+
+P: Która postać z legendy jest symbolem Warszawy?
+A: Smok
+B: Syrenka
+C: Złota Kaczka
+D: Lajkonik
+POPRAWNA: B
+W: Syrenka z mieczem i tarczą jest w herbie Warszawy. Według legendy broni miasta.
+
+P: Pod jaki numer dzwonimy w razie wypadku lub pożaru?
+A: 100
+B: 111
+C: 112
+D: 911
+POPRAWNA: C
+W: 112 to numer alarmowy. Dzwonimy pod niego, gdy ktoś jest w niebezpieczeństwie, a połączenie jest bezpłatne.
+
+P: Przy jakim świetle na sygnalizatorze możemy przejść przez jezdnię?
+A: Przy zielonym
+B: Przy czerwonym
+C: Przy żółtym
+D: Przy migającym czerwonym
+POPRAWNA: A
+W: Przez jezdnię przechodzimy tylko przy zielonym świetle. Wcześniej rozglądamy się w lewo, w prawo i jeszcze raz w lewo.
+
+P: Kto gasi pożary?
+A: Policjant
+B: Listonosz
+C: Lekarz
+D: Strażak
+POPRAWNA: D
+W: Pożary gasi strażak. Straż pożarna pomaga też przy wypadkach i powodziach.
+
+P: Jak po angielsku powiemy „kot”?
+A: Dog
+B: Cat
+C: Cow
+D: Car
+POPRAWNA: B
+W: Kot po angielsku to „cat”, a czyta się to „ket”.
+
+P: Jak po angielsku powiemy „pies”?
+A: Duck
+B: Pig
+C: Dog
+D: Doll
+POPRAWNA: C
+W: Pies po angielsku to „dog”.
+
+P: Co oznacza angielskie słowo „red”?
+A: Czerwony
+B: Zielony
+C: Niebieski
+D: Żółty
+POPRAWNA: A
+W: „Red” znaczy czerwony. Inne kolory to blue (niebieski), green (zielony) i yellow (żółty).
+
+P: Co oznacza angielskie słowo „one”?
+A: Trzy
+B: Dwa
+C: Dziesięć
+D: Jeden
+POPRAWNA: D
+W: „One” znaczy jeden. Potem są two (dwa) i three (trzy).
+
+P: Jaki kolor powstanie, gdy zmieszamy farbę żółtą z niebieską?
+A: Fioletowy
+B: Zielony
+C: Pomarańczowy
+D: Brązowy
+POPRAWNA: B
+W: Z żółtej i niebieskiej farby powstaje zielona. Spróbuj na lekcji plastyki!
+
+P: Jaki kolor powstanie, gdy zmieszamy farbę czerwoną z białą?
+A: Szary
+B: Zielony
+C: Różowy
+D: Czarny
+POPRAWNA: C
+W: Z czerwonej i białej farby powstaje różowa. Biały kolor rozjaśnia inne kolory.
+
+P: Ile linii ma pięciolinia, na której zapisuje się nuty?
+A: Pięć
+B: Cztery
+C: Sześć
+D: Trzy
+POPRAWNA: A
+W: Pięciolinia ma 5 linii, a nuty pisze się na liniach i między nimi.
+
+P: Na którym instrumencie gra się, uderzając w niego pałeczkami?
+A: Na flecie
+B: Na skrzypcach
+C: Na gitarze
+D: Na bębnie
+POPRAWNA: D
+W: Na bębnie gra się pałeczkami. To instrument perkusyjny, tak jak talerze i trójkąt.
+
+
+# ================================== POZIOM 2 – pytania 6–10 (do 32 000 zł) – materiał klasy 2
+POZIOM: 2
+
+P: Ile to jest 3 · 4?
+A: 7
+B: 12
+C: 34
+D: 9
+POPRAWNA: B
+W: 3 · 4 to trzy razy po 4, czyli 4 + 4 + 4 = 12.
+
+P: Ile to jest 6 · 7?
+A: 36
+B: 48
+C: 42
+D: 13
+POPRAWNA: C
+W: 6 · 7 = 42. Można to policzyć tak: 6 · 7 = 6 · 5 + 6 · 2 = 30 + 12 = 42.
+
+P: Ile to jest 8 · 5?
+A: 40
+B: 35
+C: 45
+D: 13
+POPRAWNA: A
+W: 8 · 5 to osiem piątek: 5, 10, 15, 20, 25, 30, 35, 40.
+
+P: Ile to jest 24 : 6?
+A: 3
+B: 6
+C: 18
+D: 4
+POPRAWNA: D
+W: 24 : 6 = 4, bo 4 · 6 = 24. Dzielenie sprawdzamy mnożeniem.
+
+P: Ile to jest 35 : 5?
+A: 6
+B: 7
+C: 8
+D: 30
+POPRAWNA: B
+W: 35 : 5 = 7, bo 7 · 5 = 35.
+
+P: Ile to jest 45 + 38?
+A: 73
+B: 82
+C: 83
+D: 93
+POPRAWNA: C
+W: 45 + 38: dziesiątki 40 + 30 = 70, jedności 5 + 8 = 13, razem 70 + 13 = 83.
+
+P: Ile to jest 100 − 47?
+A: 53
+B: 63
+C: 47
+D: 57
+POPRAWNA: A
+W: 100 − 47: najpierw 100 − 40 = 60, potem 60 − 7 = 53.
+
+P: Ile centymetrów ma jeden metr?
+A: 10
+B: 1000
+C: 60
+D: 100
+POPRAWNA: D
+W: Metr ma 100 centymetrów, czyli 1 m = 100 cm. Linijka ma zwykle 20 lub 30 cm.
+
+P: Ile minut trwa kwadrans?
+A: 10 minut
+B: 15 minut
+C: 25 minut
+D: 30 minut
+POPRAWNA: B
+W: Kwadrans to ćwierć godziny, czyli 15 minut, bo 60 : 4 = 15.
+
+P: Ile minut ma pół godziny?
+A: 15
+B: 50
+C: 30
+D: 20
+POPRAWNA: C
+W: Pół godziny to połowa z 60 minut, czyli 30 minut.
+
+P: Duża wskazówka zegara pokazuje 12, a mała 3. Która jest godzina?
+A: 3:00
+B: 12:15
+C: 12:03
+D: 9:00
+POPRAWNA: A
+W: Gdy duża wskazówka jest na 12, mamy pełną godzinę, a mała wskazuje, którą. Mała na 3, więc jest 3:00 (albo 15:00).
+
+P: Jutro jest piątek. Jaki dzień tygodnia jest dzisiaj?
+A: Sobota
+B: Środa
+C: Wtorek
+D: Czwartek
+POPRAWNA: D
+W: Jeśli jutro jest piątek, to dzisiaj jest dzień przed piątkiem, czyli czwartek.
+
+P: Ile dni ma luty w roku, który nie jest przestępny?
+A: 30
+B: 28
+C: 31
+D: 29
+POPRAWNA: B
+W: Luty ma zwykle 28 dni. Co 4 lata, w roku przestępnym, ma 29 dni.
+
+P: Ile dni ma zwykły rok?
+A: 360
+B: 366
+C: 365
+D: 300
+POPRAWNA: C
+W: Zwykły rok ma 365 dni, a przestępny 366, bo luty ma wtedy 29 dni.
+
+P: Jaki obwód ma kwadrat o boku 5 cm?
+A: 20 cm
+B: 25 cm
+C: 10 cm
+D: 15 cm
+POPRAWNA: A
+W: Obwód to suma długości wszystkich boków. Kwadrat ma 4 boki po 5 cm, więc 4 · 5 = 20 cm.
+
+P: Kasia kupiła 4 paczki, a w każdej było 6 cukierków. Ile cukierków ma Kasia?
+A: 10
+B: 20
+C: 46
+D: 24
+POPRAWNA: D
+W: 4 paczki po 6 cukierków to 4 · 6 = 24 cukierki.
+
+P: Kupiłeś lody za 7 zł 50 gr i zapłaciłeś banknotem 10 zł. Ile dostaniesz reszty?
+A: 3 zł 50 gr
+B: 2 zł 50 gr
+C: 3 zł
+D: 2 zł
+POPRAWNA: B
+W: 10 zł − 7 zł 50 gr = 2 zł 50 gr. Sprawdzamy: 7 zł 50 gr + 2 zł 50 gr = 10 zł.
+
+P: Jak nazywamy wyrazy, które są nazwami osób, zwierząt, roślin i rzeczy (np. „mama”, „pies”, „stół”)?
+A: Czasownikami
+B: Przymiotnikami
+C: Rzeczownikami
+D: Liczebnikami
+POPRAWNA: C
+W: Rzeczowniki to nazwy osób, zwierząt, roślin i rzeczy. Odpowiadają na pytania „kto?” i „co?”.
+
+P: Który z tych wyrazów jest czasownikiem, czyli nazywa czynność?
+A: Biegać
+B: Wesoły
+C: Rower
+D: Szybki
+POPRAWNA: A
+W: Czasownik nazywa czynność i odpowiada na pytanie „co robi?”. „Biegać” to czasownik.
+
+P: Który z tych wyrazów jest przymiotnikiem, czyli opisuje, jaki ktoś lub coś jest?
+A: Skakać
+B: Kot
+C: Czytać
+D: Zielony
+POPRAWNA: D
+W: Przymiotnik opisuje cechę i odpowiada na pytanie „jaki?”. Na przykład zielony liść.
+
+P: Jak poprawnie zapisać nazwę zielonego płaza, który skacze i kumka?
+A: Rzaba
+B: Żaba
+C: Źaba
+D: Szaba
+POPRAWNA: B
+W: „Żaba” piszemy przez „ż”. To wyraz, którego pisownię trzeba zapamiętać.
+
+P: Jak poprawnie zapisać nazwę zielonego warzywa, które się kisi?
+A: Ogurek
+B: Ogórrek
+C: Ogórek
+D: Ogurrek
+POPRAWNA: C
+W: „Ogórek” piszemy przez „ó”, chociaż nie wymienia się ono na „o” (ogórki też mają „ó”). To wyraz do zapamiętania.
+
+P: Jak poprawnie zapisać nazwę gorącego napoju z liści?
+A: Herbata
+B: Cherbata
+C: Herbatta
+D: Cherbatta
+POPRAWNA: A
+W: „Herbata” piszemy przez „h”. To wyraz do zapamiętania.
+
+P: Ile liter ma polski alfabet?
+A: 26
+B: 24
+C: 30
+D: 32
+POPRAWNA: D
+W: Polski alfabet ma 32 litery, w tym litery z ogonkami i kreskami: ą, ć, ę, ł, ń, ó, ś, ź, ż.
+
+P: Jak nazywamy dwie litery, które razem oznaczają jedną głoskę, np. „sz”, „cz”, „rz”?
+A: Sylabą
+B: Dwuznakiem
+C: Samogłoską
+D: Wyrazem
+POPRAWNA: B
+W: Dwuznak to dwie litery oznaczające jedną głoskę: ch, cz, dz, dź, dż, rz, sz.
+
+P: Jak brzmi wyraz „człowiek” w liczbie mnogiej?
+A: Człowieki
+B: Człowieków
+C: Ludzie
+D: Człowiekowie
+POPRAWNA: C
+W: Liczba mnoga od „człowiek” to „ludzie”. To wyjątek, bo forma jest zupełnie inna.
+
+P: Jak miał na imię pies z książki „O psie, który jeździł koleją”?
+A: Lampo
+B: Reksio
+C: Burek
+D: Azor
+POPRAWNA: A
+W: Lampo to pies, który sam podróżował pociągami po Włoszech. Książkę napisał Roman Pisarski na podstawie prawdziwej historii.
+
+P: Kto napisał książkę „Dzieci z Bullerbyn”?
+A: Maria Konopnicka
+B: Jan Brzechwa
+C: Hans Christian Andersen
+D: Astrid Lindgren
+POPRAWNA: D
+W: „Dzieci z Bullerbyn” napisała szwedzka pisarka Astrid Lindgren, autorka też „Pippi Pończoszanki”.
+
+P: Gdzie mieszkał Plastuś z „Plastusiowego pamiętnika”?
+A: W tornistrze
+B: W piórniku
+C: W szufladzie
+D: W kieszeni
+POPRAWNA: B
+W: Plastuś, ludzik z plasteliny, mieszkał w piórniku Tosi. Książkę napisała Maria Kownacka.
+
+P: Kto napisał „O krasnoludkach i sierotce Marysi”?
+A: Julian Tuwim
+B: Jan Brzechwa
+C: Maria Konopnicka
+D: Juliusz Słowacki
+POPRAWNA: C
+W: „O krasnoludkach i sierotce Marysi” napisała Maria Konopnicka, autorka też „Roty”.
+
+P: Kto jest autorem książek o Kubusiu Puchatku?
+A: Alan Alexander Milne
+B: Astrid Lindgren
+C: Carlo Collodi
+D: Bracia Grimm
+POPRAWNA: A
+W: Kubusia Puchatka wymyślił angielski pisarz Alan Alexander Milne dla swojego syna Krzysia.
+
+P: Kto napisał baśń „Brzydkie kaczątko”?
+A: Charles Perrault
+B: Bracia Grimm
+C: Jan Brzechwa
+D: Hans Christian Andersen
+POPRAWNA: D
+W: „Brzydkie kaczątko” napisał duński baśniopisarz Hans Christian Andersen. Kaczątko wyrosło na pięknego łabędzia.
+
+P: W jakiej kolejności rozwija się motyl?
+A: Jajo – motyl – gąsienica – poczwarka
+B: Jajo – gąsienica – poczwarka – motyl
+C: Gąsienica – jajo – motyl – poczwarka
+D: Poczwarka – jajo – gąsienica – motyl
+POPRAWNA: B
+W: Motyl rozwija się tak: z jaja wychodzi gąsienica, która zamienia się w poczwarkę, a z niej wylatuje motyl.
+
+P: Czym oddychają ryby?
+A: Płucami
+B: Skórą
+C: Skrzelami
+D: Płetwami
+POPRAWNA: C
+W: Ryby oddychają skrzelami, które pobierają tlen z wody.
+
+P: Jak nazywamy zwierzę, które je tylko rośliny?
+A: Roślinożerca
+B: Mięsożerca
+C: Wszystkożerca
+D: Owadożerca
+POPRAWNA: A
+W: Roślinożercy jedzą tylko rośliny, np. krowa, sarna i zając. Mięsożercy jedzą mięso, a wszystkożercy jedno i drugie.
+
+P: Które z tych zwierząt jest płazem?
+A: Jaszczurka
+B: Wąż
+C: Ryba
+D: Żaba
+POPRAWNA: D
+W: Żaba jest płazem: żyje i w wodzie, i na lądzie, a z jej jaj (skrzeku) wychodzą kijanki.
+
+P: Po której stronie nieba wschodzi Słońce?
+A: Na zachodzie
+B: Na wschodzie
+C: Na północy
+D: Na południu
+POPRAWNA: B
+W: Słońce wschodzi na wschodzie, a zachodzi na zachodzie. Stąd nazwy tych kierunków.
+
+P: Jak nazywa się największy ssak żyjący dziko w Polsce?
+A: Jeleń
+B: Niedźwiedź
+C: Żubr
+D: Łoś
+POPRAWNA: C
+W: Żubr to największy dziko żyjący ssak w Polsce. Mieszka m.in. w Puszczy Białowieskiej.
+
+P: Które miasto było pierwszą stolicą Polski?
+A: Gniezno
+B: Kraków
+C: Warszawa
+D: Poznań
+POPRAWNA: A
+W: Pierwszą stolicą Polski było Gniezno. Nazwa wiąże się z gniazdem orła z legendy.
+
+P: Co zobaczył Lech w legendzie o powstaniu państwa polskiego?
+A: Złotą kaczkę
+B: Smoka
+C: Syrenkę
+D: Białego orła w gnieździe
+POPRAWNA: D
+W: Według legendy Lech zobaczył białego orła w gnieździe na tle czerwonego nieba. Stąd nasze godło i barwy.
+
+P: Od imion jakich postaci z legendy pochodzi nazwa Warszawy?
+A: Lecha i Czecha
+B: Warsa i Sawy
+C: Kraka i Wandy
+D: Piasta i Rzepichy
+POPRAWNA: B
+W: Według legendy rybak Wars i jego żona Sawa przyjęli w swojej chacie księcia. Na ich cześć miasto nazwano Warszawą.
+
+P: Kto był pierwszym królem Polski?
+A: Mieszko I
+B: Kazimierz Wielki
+C: Bolesław Chrobry
+D: Władysław Jagiełło
+POPRAWNA: C
+W: Pierwszym królem Polski był Bolesław Chrobry, koronowany w 1025 roku. Jego ojciec Mieszko I był księciem.
+
+P: Którego dnia obchodzimy Narodowe Święto Niepodległości?
+A: 11 listopada
+B: 3 maja
+C: 1 września
+D: 24 grudnia
+POPRAWNA: A
+W: 11 listopada 1918 roku Polska odzyskała niepodległość po 123 latach zaborów.
+
+P: Którego dnia obchodzimy Święto Konstytucji 3 Maja?
+A: 1 maja
+B: 11 listopada
+C: 15 sierpnia
+D: 3 maja
+POPRAWNA: D
+W: 3 maja 1791 roku uchwalono Konstytucję 3 Maja, pierwszą taką ustawę w Europie.
+
+P: Jak nazywa się najwyższy szczyt w Polsce?
+A: Giewont
+B: Rysy
+C: Śnieżka
+D: Kasprowy Wierch
+POPRAWNA: B
+W: Rysy w Tatrach mają 2499 m. To najwyższy szczyt Polski.
+
+P: Który słynny polski astronom „wstrzymał Słońce, ruszył Ziemię”?
+A: Fryderyk Chopin
+B: Jan Matejko
+C: Mikołaj Kopernik
+D: Tadeusz Kościuszko
+POPRAWNA: C
+W: Mikołaj Kopernik odkrył, że to Ziemia krąży wokół Słońca, a nie odwrotnie. Stąd słowa, że „wstrzymał Słońce, ruszył Ziemię”.
+
+P: Na jakim instrumencie grał słynny polski kompozytor Fryderyk Chopin?
+A: Na fortepianie
+B: Na skrzypcach
+C: Na trąbce
+D: Na gitarze
+POPRAWNA: A
+W: Fryderyk Chopin był genialnym pianistą i grał na fortepianie. Komponował m.in. mazurki i polonezy.
+
+P: Jak po angielsku powiemy „dziękuję”?
+A: Please
+B: Sorry
+C: Hello
+D: Thank you
+POPRAWNA: D
+W: Dziękuję po angielsku to „thank you”. Proszę to „please”, a przepraszam „sorry”.
+
+P: Co oznacza angielskie słowo „Monday”?
+A: Niedziela
+B: Poniedziałek
+C: Piątek
+D: Miesiąc
+POPRAWNA: B
+W: „Monday” to poniedziałek. Kolejne dni to Tuesday, Wednesday, Thursday, Friday, Saturday i Sunday.
+
+P: Jaka nuta jest w gamie po kolei po „do, re, mi…”?
+A: Sol
+B: La
+C: Fa
+D: Si
+POPRAWNA: C
+W: Gama to do, re, mi, fa, sol, la, si, do. Po „mi” jest „fa”.
+
+
+# ================================== POZIOM 3 – pytania 11–15 (do 1 000 000 zł) – materiał klasy 3
+POZIOM: 3
+
+P: Ile to jest 7 · 8?
+A: 54
+B: 56
+C: 64
+D: 48
+POPRAWNA: B
+W: 7 · 8 = 56. Łatwo to zapamiętać, bo cyfry idą po kolei: 5, 6, 7, 8, czyli 56 = 7 · 8.
+
+P: Ile to jest 72 : 9?
+A: 9
+B: 7
+C: 8
+D: 6
+POPRAWNA: C
+W: 72 : 9 = 8, bo 8 · 9 = 72.
+
+P: Ile to jest 250 + 375?
+A: 625
+B: 525
+C: 615
+D: 725
+POPRAWNA: A
+W: 250 + 375: setki 200 + 300 = 500, dziesiątki i jedności 50 + 75 = 125, razem 625.
+
+P: Ile to jest 2 + 3 · 4?
+A: 20
+B: 24
+C: 9
+D: 14
+POPRAWNA: D
+W: Najpierw mnożymy, potem dodajemy: 3 · 4 = 12, a potem 2 + 12 = 14.
+
+P: Jak zapisujemy cyframi rzymskimi liczbę 9?
+A: VIIII
+B: IX
+C: XI
+D: VIV
+POPRAWNA: B
+W: W liczbach rzymskich I to 1, a X to 10. I przed X oznacza „10 bez 1”, czyli 9.
+
+P: Ile gramów ma jeden kilogram?
+A: 100
+B: 10
+C: 1000
+D: 60
+POPRAWNA: C
+W: 1 kilogram to 1000 gramów. Kostka masła waży zwykle 200 gramów.
+
+P: Ile metrów ma jeden kilometr?
+A: 1000
+B: 100
+C: 10 000
+D: 10
+POPRAWNA: A
+W: 1 kilometr to 1000 metrów. Przejście go pieszo zajmuje ok. 12–15 minut.
+
+P: Film zaczął się o 17:45 i trwał 1 godzinę i 30 minut. O której się skończył?
+A: 18:75
+B: 18:15
+C: 19:30
+D: 19:15
+POPRAWNA: D
+W: Od 17:45 mija 1 godzina i jest 18:45. Potem jeszcze 30 minut i jest 19:15.
+
+P: Jaki obwód ma prostokąt o bokach 6 cm i 4 cm?
+A: 10 cm
+B: 20 cm
+C: 24 cm
+D: 14 cm
+POPRAWNA: B
+W: Obwód prostokąta to suma boków: 6 + 4 + 6 + 4 = 20 cm.
+
+P: Jaką liczbę należy wpisać w okienko: □ · 6 = 54?
+A: 8
+B: 48
+C: 9
+D: 7
+POPRAWNA: C
+W: Szukamy liczby, która razy 6 da 54. 9 · 6 = 54, więc w okienku jest 9.
+
+P: Ile pełnych tygodni jest w 30 dniach?
+A: 4
+B: 3
+C: 5
+D: 6
+POPRAWNA: A
+W: Tydzień ma 7 dni, a 4 tygodnie to 28 dni. 30 dni to 4 pełne tygodnie i 2 dni.
+
+P: Jaką częścią mowy jest wyraz „szybko” w zdaniu „Kasia biegnie szybko”?
+A: Rzeczownikiem
+B: Przymiotnikiem
+C: Czasownikiem
+D: Przysłówkiem
+POPRAWNA: D
+W: Przysłówek opisuje, jak ktoś coś robi, i odpowiada na pytanie „jak?”. Kasia biegnie szybko.
+
+P: Jak poprawnie zapisać nazwę zwierzęcia, które nosi skorupę?
+A: Rzółw
+B: Żółw
+C: Żułw
+D: Rzułw
+POPRAWNA: B
+W: „Żółw” piszemy przez „ż” i „ó”. To wyraz do zapamiętania.
+
+P: Który wyraz pokrewny wyjaśnia, dlaczego „stół” piszemy przez „ó”?
+A: Krzesło
+B: Obrus
+C: Stoły
+D: Stołówka
+POPRAWNA: C
+W: W wyrazie „stół” piszemy „ó”, bo w formie „stoły” wymienia się ono na „o”.
+
+P: W którym zdaniu „nie” jest zapisane poprawnie?
+A: Nie lubię szpinaku.
+B: Nielubię szpinaku.
+C: Nie-lubię szpinaku.
+D: Nielubie szpinaku.
+POPRAWNA: A
+W: „Nie” z czasownikami piszemy osobno: nie lubię, nie wiem, nie mam.
+
+P: Jaki jest podmiot w zdaniu „Mały pies głośno szczeka”?
+A: Szczeka
+B: Głośno
+C: Mały
+D: Pies
+POPRAWNA: D
+W: Podmiot mówi, kto lub co wykonuje czynność. Szczeka pies, więc to „pies” jest podmiotem.
+
+P: Jak nazywamy wyrazy o podobnym znaczeniu, np. „smutny” i „przygnębiony”?
+A: Przeciwieństwami
+B: Wyrazami bliskoznacznymi
+C: Rymami
+D: Zdrobnieniami
+POPRAWNA: B
+W: Wyrazy bliskoznaczne mają podobne znaczenie, np. smutny i przygnębiony albo duży i wielki.
+
+P: Kto napisał książkę „Akademia Pana Kleksa”?
+A: Julian Tuwim
+B: Kornel Makuszyński
+C: Jan Brzechwa
+D: Maria Konopnicka
+POPRAWNA: C
+W: „Akademię Pana Kleksa” napisał Jan Brzechwa. Pan Kleks prowadzi w niej szkołę dla chłopców o imionach na literę A.
+
+P: Kto wystrugał Pinokia z kawałka drewna?
+A: Dżeppetto
+B: Kot i Lis
+C: Świerszcz Mówiący
+D: Majster Wisienka
+POPRAWNA: A
+W: Pinokia wystrugał z drewna stary stolarz Dżeppetto, który traktował go jak syna.
+
+P: Który kontynent jest największy?
+A: Afryka
+B: Europa
+C: Ameryka Północna
+D: Azja
+POPRAWNA: D
+W: Azja to największy kontynent na Ziemi. Leżą na niej m.in. Chiny i Indie.
+
+P: Która planeta jest najbliżej Słońca?
+A: Wenus
+B: Merkury
+C: Mars
+D: Ziemia
+POPRAWNA: B
+W: Merkury to najbliższa Słońcu i najmniejsza planeta Układu Słonecznego.
+
+P: Jak nazywa się stan skupienia wody w postaci pary?
+A: Stały
+B: Ciekły
+C: Gazowy
+D: Twardy
+POPRAWNA: C
+W: Woda może być stała (lód), ciekła (woda) i gazowa (para). Para wodna to gaz.
+
+P: Który kierunek świata jest zwykle u góry mapy?
+A: Północ
+B: Południe
+C: Wschód
+D: Zachód
+POPRAWNA: A
+W: Na mapach północ jest zwykle u góry, południe na dole, wschód po prawej, a zachód po lewej.
+
+P: Jaki kształt ma znak drogowy „ustąp pierwszeństwa”?
+A: Koła
+B: Ośmiokąta
+C: Kwadratu
+D: Trójkąta zwróconego wierzchołkiem w dół
+POPRAWNA: D
+W: Znak „ustąp pierwszeństwa” to trójkąt zwrócony wierzchołkiem w dół. Kierowca musi przepuścić innych.
+
+P: Ile lat musi mieć dziecko, aby mogło samo jeździć rowerem po drodze z kartą rowerową?
+A: 8 lat
+B: 10 lat
+C: 12 lat
+D: 14 lat
+POPRAWNA: B
+W: Kartę rowerową można zdobyć od 10 roku życia. Wtedy dziecko może samo jeździć rowerem po drodze.
+
+`;

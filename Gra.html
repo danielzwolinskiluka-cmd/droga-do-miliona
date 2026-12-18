@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Droga do Miliona</title>
+<style>
+  :root {
+    --tlo-1: #1a2a72;
+    --tlo-2: #0a1038;
+    --tlo-3: #04061a;
+    --ramka: #6f7fd6;
+    --ramka-jasna: #b9c3ff;
+    --pole: #0a1446;
+    --pole-2: #050a2c;
+    --zloto: #f6c445;
+    --zloto-ciemne: #c98a12;
+    --pomarancz: #ff9a1f;
+    --zielony: #2fbf5b;
+    --czerwony: #d83838;
+    --tekst: #eef1ff;
+    --tekst-2: #9aa6dd;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    color: var(--tekst);
+    background: radial-gradient(ellipse at 50% 0%, var(--tlo-1) 0%, var(--tlo-2) 55%, var(--tlo-3) 100%) fixed;
+    overflow-x: hidden;
+  }
+  /* świetlne promienie w tle */
+  body::before {
+    content: ""; position: fixed; inset: -50%;
+    background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(120,140,255,.06) 0deg 6deg, transparent 6deg 18deg);
+    animation: obrot 120s linear infinite; pointer-events: none; z-index: 0;
+  }
+  @keyframes obrot { to { transform: rotate(360deg); } }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  button:disabled { cursor: default; }
+
+  .ekran { display: none; position: relative; z-index: 1; min-height: 100vh; }
+  .ekran.aktywny { display: flex; }
+
+  /* ---------- Przyciski ---------- */
+  .btn-glowny {
+    background: linear-gradient(180deg, var(--zloto), var(--zloto-ciemne));
+    color: #2a1a00; font-weight: 700; font-size: 1.15rem; letter-spacing: .03em;
+    border: 0; border-radius: 999px; padding: .85em 2.2em;
+    box-shadow: 0 0 0 2px rgba(255,255,255,.25) inset, 0 8px 30px rgba(246,196,69,.35);
+    transition: transform .15s, box-shadow .15s, filter .15s;
+  }
+  .btn-glowny:hover:not(:disabled) { transform: translateY(-2px); filter: brightness(1.08); }
+  .btn-glowny:disabled { filter: grayscale(1) brightness(.6); box-shadow: none; }
+  .btn-drugi {
+    background: rgba(255,255,255,.06); border: 1px solid var(--ramka); border-radius: 999px;
+    padding: .6em 1.4em; font-size: .95rem; transition: background .15s;
+  }
+  .btn-drugi:hover:not(:disabled) { background: rgba(255,255,255,.14); }
+  .btn-drugi:disabled { opacity: .4; }
+
+  /* ---------- Ekran startowy ---------- */
+  #ekran-start, #ekran-koniec { flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem 1rem; gap: 1.2rem; }
+  .logo {
+    width: 140px; height: 140px; border-radius: 50%; display: grid; place-items: center;
+    background: radial-gradient(circle at 50% 35%, #2b3fa8, #0b1240 70%);
+    box-shadow: 0 0 0 4px var(--zloto), 0 0 0 10px rgba(246,196,69,.18), 0 0 60px rgba(246,196,69,.35);
+    animation: puls 3s ease-in-out infinite;
+  }
+  .logo span { font-size: 1.55rem; white-space: nowrap; font-weight: 800; color: var(--zloto); text-shadow: 0 2px 12px rgba(246,196,69,.6); }
+  .logo small { display: block; font-size: .8rem; letter-spacing: .3em; color: var(--tekst-2); margin-top: -.3rem; }
+  @keyframes puls { 50% { box-shadow: 0 0 0 4px var(--zloto), 0 0 0 14px rgba(246,196,69,.1), 0 0 90px rgba(246,196,69,.5); } }
+  h1 { margin: .3rem 0 0; font-size: clamp(2rem, 5vw, 3.2rem); letter-spacing: .04em;
+       background: linear-gradient(180deg, #fff, var(--zloto)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .podtytul { margin: 0; color: var(--tekst-2); font-size: 1.1rem; }
+  .karta {
+    background: rgba(5,10,44,.7); border: 1px solid rgba(111,127,214,.5); border-radius: 16px;
+    padding: 1.1rem 1.4rem; min-width: min(460px, 92vw); max-width: 92vw; backdrop-filter: blur(4px);
+  }
+  .karta label { display: block; color: var(--tekst-2); font-size: .9rem; margin-bottom: .4rem; }
+  select {
+    width: 100%; font: inherit; font-size: 1.05rem; color: var(--tekst); background: var(--pole);
+    border: 1px solid var(--ramka); border-radius: 10px; padding: .55em .8em;
+  }
+  .temat-jeden { font-size: 1.25rem; font-weight: 600; color: var(--zloto); }
+  #info-tematu { margin-top: .7rem; font-size: .9rem; color: var(--tekst-2); line-height: 1.5; }
+  #info-tematu .ostrz { color: var(--pomarancz); }
+  .bledy { max-width: min(720px, 92vw); text-align: left; font-size: .88rem; }
+  .bledy details { background: rgba(80,30,0,.35); border: 1px solid rgba(255,154,31,.5); border-radius: 12px; padding: .6rem 1rem; }
+  .bledy summary { cursor: pointer; color: var(--pomarancz); font-weight: 600; }
+  .bledy ul { margin: .5rem 0 0; padding-left: 1.2rem; color: #ffd9b0; }
+  .blad-krytyczny { background: rgba(120,0,0,.45); border: 1px solid var(--czerwony); border-radius: 12px; padding: 1rem 1.2rem; max-width: 640px; line-height: 1.5; }
+  .skroty { color: var(--tekst-2); font-size: .82rem; }
+  kbd { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25); border-radius: 4px; padding: 0 .35em; font-family: inherit; }
+
+  input[type=text] {
+    width: 100%; font: inherit; font-size: 1.1rem; color: var(--tekst); background: var(--pole);
+    border: 1px solid var(--ramka); border-radius: 10px; padding: .55em .8em; outline: none;
+  }
+  input[type=text]:focus { border-color: var(--zloto); box-shadow: 0 0 0 3px rgba(246,196,69,.25); }
+  input.blad { border-color: var(--czerwony); box-shadow: 0 0 0 3px rgba(216,56,56,.3); }
+  .podpowiedz { color: #ff9c9c; font-size: .85rem; margin-top: .35rem; text-align: left; }
+  .karta label { text-align: left; }
+
+  /* TOP 10 */
+  .top-karta h2 { margin: 0 0 .6rem; font-size: 1.15rem; color: var(--zloto); }
+  .top { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  .top th { color: var(--tekst-2); font-weight: 600; font-size: .78rem; text-transform: uppercase; letter-spacing: .05em; padding: .3rem .4rem; text-align: left; border-bottom: 1px solid rgba(111,127,214,.35); }
+  .top td { padding: .38rem .4rem; text-align: left; border-bottom: 1px solid rgba(111,127,214,.12); }
+  .top td.kw, .top th.kw { text-align: right; color: var(--zloto); font-weight: 700; white-space: nowrap; }
+  .top td.poz { color: var(--tekst-2); width: 2.2em; }
+  .top td.mal { color: var(--tekst-2); font-size: .82rem; }
+  .top tr.nowy td { background: rgba(255,154,31,.22); }
+  .top tr:nth-child(1) td.poz { color: var(--zloto); font-weight: 800; }
+  .top-pusto { color: var(--tekst-2); font-size: .92rem; padding: .4rem 0; }
+  .btn-link { background: none; border: 0; color: var(--tekst-2); font-size: .8rem; text-decoration: underline; margin-top: .6rem; }
+  .btn-link:hover { color: var(--tekst); }
+  .wynik-miejsce { margin: 0; font-weight: 600; color: var(--pomarancz); min-height: 1.2em; }
+
+  /* zegar */
+  .zegar { position: relative; width: 66px; height: 66px; flex: none; }
+  .zegar[hidden] { display: none; }
+  .zegar svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+  .zegar-tlo { fill: rgba(5,10,44,.85); stroke: rgba(111,127,214,.35); stroke-width: 5; }
+  .zegar-luk { fill: none; stroke: var(--zielony); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 175.93; stroke-dashoffset: 0; transition: stroke-dashoffset .25s linear, stroke .3s; }
+  .zegar span { position: absolute; inset: 0; display: grid; place-items: center; font-size: 1.35rem; font-weight: 800; }
+  .zegar.uwaga .zegar-luk { stroke: var(--pomarancz); }
+  .zegar.krytyczny .zegar-luk { stroke: var(--czerwony); }
+  .zegar.krytyczny span { color: #ff8080; animation: tykanie 1s ease-in-out infinite; }
+  .zegar.stop { opacity: .5; }
+  @keyframes tykanie { 50% { transform: scale(1.18); } }
+
+  /* ---------- Ekran gry ---------- */
+  #ekran-gra { padding: 1rem; }
+  .gra-uklad { display: grid; grid-template-columns: 1fr 250px; gap: 1.2rem; width: 100%; max-width: 1280px; margin: 0 auto; }
+  .gra-glowna { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+
+  .pasek { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  .kola { display: flex; gap: .7rem; }
+  .kolo {
+    width: 84px; height: 54px; border-radius: 50%;
+    background: radial-gradient(circle at 50% 30%, #2a3ca5, #0a1243);
+    border: 2px solid var(--ramka-jasna); display: grid; place-items: center;
+    font-weight: 800; font-size: 1.05rem; position: relative;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .kolo svg { width: 28px; height: 28px; fill: currentColor; }
+  .kolo:hover:not(:disabled) { transform: scale(1.07); box-shadow: 0 0 18px rgba(185,195,255,.6); }
+  .kolo:disabled { opacity: .55; }
+  .kolo.uzyte { opacity: .45; }
+  .kolo.uzyte::after {
+    content: ""; position: absolute; inset: 8px 4px;
+    background: linear-gradient(to top right, transparent calc(50% - 2px), var(--czerwony) calc(50% - 2px), var(--czerwony) calc(50% + 2px), transparent calc(50% + 2px));
+  }
+  .pasek-prawo { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+  .temat-plakietka { color: var(--tekst-2); font-size: .9rem; padding: .3em .9em; border: 1px solid rgba(111,127,214,.4); border-radius: 999px; }
+  .btn-ikona { background: rgba(255,255,255,.06); border: 1px solid var(--ramka); border-radius: 50%; width: 40px; height: 40px; font-size: 1.1rem; position: relative; }
+  .btn-ikona.wyl { opacity: .45; }
+  .btn-ikona.wyl::after { content: ""; position: absolute; left: 8px; right: 8px; top: 50%; height: 2px; background: var(--czerwony); transform: rotate(-45deg); }
+
+  .scena { flex: 1; min-height: 180px; display: flex; align-items: center; justify-content: center; }
+  #panel-pomocy { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+  .pomoc-karta {
+    background: rgba(5,10,44,.85); border: 1px solid var(--ramka); border-radius: 14px; padding: .9rem 1.1rem;
+    min-width: 260px; animation: wjazd .35s ease-out;
+  }
+  .pomoc-karta h3 { margin: 0 0 .6rem; font-size: .95rem; color: var(--tekst-2); font-weight: 600; }
+  @keyframes wjazd { from { opacity: 0; transform: translateY(10px) scale(.97); } }
+  .dymek { background: #fff; color: #18204d; border-radius: 14px; padding: .7rem .9rem; position: relative; font-size: 1.02rem; max-width: 360px; }
+  .dymek::before { content: ""; position: absolute; left: 18px; top: -8px; border: 8px solid transparent; border-top: 0; border-bottom-color: #fff; }
+  .kropki span { display: inline-block; width: 7px; height: 7px; margin: 0 2px; border-radius: 50%; background: #18204d; animation: kropka 1s infinite; }
+  .kropki span:nth-child(2) { animation-delay: .15s; } .kropki span:nth-child(3) { animation-delay: .3s; }
+  @keyframes kropka { 50% { opacity: .2; transform: translateY(-3px); } }
+  .slupki { display: flex; gap: 14px; align-items: flex-end; height: 150px; padding-top: 18px; }
+  .slupek { width: 46px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+  .slupek .wartosc { font-size: .85rem; font-weight: 700; margin-bottom: 4px; }
+  .slupek .belka { width: 100%; height: 0; background: linear-gradient(180deg, var(--zloto), var(--zloto-ciemne)); border-radius: 4px 4px 0 0; transition: height 1.4s cubic-bezier(.2,.8,.2,1); }
+  .slupek .lit { margin-top: 6px; font-weight: 800; color: var(--zloto); }
+  .wyjasnienie { max-width: 720px; width: 100%; border-width: 2px; }
+  .wyjasnienie.dobrze { border-color: var(--zielony, #2fbf5b); }
+  .wyjasnienie.zle { border-color: var(--czerwony); }
+  .wyjasnienie h3 { font-size: 1.15rem; color: var(--tekst); }
+  .wyjasnienie .pop { margin: 0 0 .5rem; color: var(--tekst-2); }
+  .wyjasnienie .pop b { color: var(--zloto); }
+  .wyjasnienie .tresc { margin: 0 0 .8rem; line-height: 1.5; font-size: 1.02rem; }
+  .wyjasnienie .tresc::before { content: "💡 "; }
+  .wyjasnienie .dol { display: flex; justify-content: flex-end; align-items: center; gap: .8rem; }
+  .wyjasnienie .dol small { color: var(--tekst-2); }
+
+  .pytanie-info { text-align: center; color: var(--tekst-2); font-size: .95rem; }
+  .pytanie-info b { color: var(--zloto); }
+
+  /* kształt pól z „ściętymi” bokami: obramowanie (zewnętrzny) + wypełnienie (wewnętrzny) */
+  .ksztalt { clip-path: polygon(28px 0, calc(100% - 28px) 0, 100% 50%, calc(100% - 28px) 100%, 28px 100%, 0 50%); }
+  .pytanie {
+    background: linear-gradient(180deg, var(--ramka-jasna), var(--ramka)); padding: 2px;
+  }
+  .pytanie > div {
+    background: linear-gradient(180deg, #14237a, var(--pole-2));
+    min-height: 110px; display: flex; align-items: center; justify-content: center; text-align: center;
+    padding: 1rem 3.2rem; font-size: clamp(1.1rem, 2.2vw, 1.5rem); font-weight: 600; line-height: 1.35;
+  }
+  .pytanie.wejscie { animation: wjazd .45s ease-out; }
+
+  .odpowiedzi { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 1.4rem; }
+  .odp {
+    border: 0; padding: 2px; background: linear-gradient(180deg, var(--ramka-jasna), var(--ramka)); text-align: left;
+    transition: transform .12s, filter .12s;
+  }
+  .odp > div {
+    background: linear-gradient(180deg, #102072, var(--pole-2));
+    min-height: 62px; display: flex; align-items: center; gap: .6rem; padding: .55rem 2.4rem; font-size: clamp(1rem, 1.7vw, 1.15rem);
+    transition: background .2s;
+  }
+  .odp .litera { color: var(--zloto); font-weight: 800; }
+  .odp:not(.wybrana):hover:not(:disabled) > div { background: linear-gradient(180deg, #1d34a8, #0b1550); }
+  .odp.wybrana { background: linear-gradient(180deg, #ffe0a8, var(--pomarancz)); }
+  .odp.wybrana > div { background: linear-gradient(180deg, #ffad3b, #d86f00); color: #1b0f00; }
+  .odp.wybrana .litera { color: #fff; }
+  .odp.zatwierdzona > div { animation: miganie .5s ease-in-out infinite alternate; }
+  @keyframes miganie { to { filter: brightness(1.25); } }
+  .odp.poprawna { background: linear-gradient(180deg, #c9ffd9, var(--zielony)); }
+  .odp.poprawna > div { background: linear-gradient(180deg, #3fd46c, #188a3c); color: #031a0a; animation: blysk .3s ease-in-out 5 alternate; }
+  .odp.poprawna .litera { color: #fff; }
+  .odp.bledna { background: linear-gradient(180deg, #ffc9c9, var(--czerwony)); }
+  .odp.bledna > div { background: linear-gradient(180deg, #e24a4a, #8f1717); color: #fff; animation: none; }
+  .odp.bledna .litera { color: #fff; }
+  @keyframes blysk { to { filter: brightness(1.35); } }
+  .odp.usunieta { opacity: .35; }
+  .odp.usunieta .tekst, .odp.usunieta .litera { visibility: hidden; }
+
+  .akcje { display: flex; justify-content: center; min-height: 58px; align-items: center; }
+
+  /* drabinka nagród */
+  .drabinka {
+    background: rgba(5,10,44,.78); border: 1px solid rgba(111,127,214,.5); border-radius: 16px; padding: .7rem .6rem;
+    align-self: start; position: sticky; top: 1rem;
+  }
+  .drabinka ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column-reverse; gap: 2px; }
+  .drabinka li { display: flex; justify-content: space-between; padding: .28rem .8rem; border-radius: 999px; font-size: .98rem; color: var(--zloto); transition: background .3s; }
+  .drabinka li .nr { color: var(--tekst-2); width: 2.2em; }
+  .drabinka li.prog { color: #fff; font-weight: 700; }
+  .drabinka li.zaliczona { opacity: .55; }
+  .drabinka li.aktualna { background: linear-gradient(90deg, var(--pomarancz), #ffb84d); color: #1b0f00; font-weight: 800; }
+  .drabinka li.aktualna .nr { color: #3a2200; }
+  .drabinka .legenda { margin-top: .6rem; text-align: center; font-size: .75rem; color: var(--tekst-2); }
+
+  /* komunikat między pytaniami */
+  .toast {
+    position: fixed; left: 50%; top: 38%; transform: translate(-50%, -50%) scale(.8); opacity: 0; pointer-events: none;
+    background: rgba(5,10,44,.95); border: 2px solid var(--zloto); border-radius: 18px; padding: 1.1rem 2.4rem; text-align: center;
+    box-shadow: 0 0 60px rgba(246,196,69,.4); z-index: 50; transition: opacity .25s, transform .25s;
+  }
+  .toast.widoczny { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  .toast .duza { font-size: 2.2rem; font-weight: 800; color: var(--zloto); }
+  .toast .mala { color: var(--tekst-2); }
+
+  /* ---------- Ekran końcowy ---------- */
+  .wynik-naglowek { font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 800; margin: 0; }
+  .wynik-kwota { font-size: clamp(2.6rem, 8vw, 4.8rem); font-weight: 900; color: var(--zloto); text-shadow: 0 0 40px rgba(246,196,69,.5); margin: 0; }
+  .wynik-opis { color: var(--tekst-2); max-width: 600px; line-height: 1.5; margin: 0; }
+  .wynik-opis b { color: var(--tekst); }
+  .rzad { display: flex; gap: .8rem; flex-wrap: wrap; justify-content: center; }
+
+  /* ---------- Okno dialogowe ---------- */
+  .modal { position: fixed; inset: 0; background: rgba(0,0,10,.7); display: grid; place-items: center; z-index: 100; }
+  .modal[hidden] { display: none; }
+  .modal-okno { background: var(--pole); border: 1px solid var(--ramka); border-radius: 16px; padding: 1.5rem; max-width: 440px; width: 92vw; text-align: center; animation: wjazd .25s ease-out; }
+  .modal-okno p { font-size: 1.1rem; line-height: 1.45; margin: 0 0 1.2rem; }
+
+  /* konfetti */
+  .konf { position: fixed; top: -12px; width: 10px; height: 16px; z-index: 60; pointer-events: none; animation: spadanie linear forwards; }
+  @keyframes spadanie { to { transform: translateY(110vh) rotate(720deg); } }
+
+  /* ---------- Mniejsze ekrany ---------- */
+  @media (max-width: 900px) {
+    .gra-uklad { grid-template-columns: 1fr; }
+    .drabinka { display: none; }
+    .odpowiedzi { grid-template-columns: 1fr; }
+    .scena { min-height: 120px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ======================= EKRAN STARTOWY ======================= -->
+<section id="ekran-start" class="ekran aktywny">
+  <div class="logo"><div><span>1 000 000</span><small>ZŁOTYCH</small></div></div>
+  <h1 id="tytul">Droga do Miliona</h1>
+  <p class="podtytul">15 pytań dzieli Cię od miliona złotych</p>
+
+  <div id="blok-tematu" class="karta">
+    <label for="imie">Twoje imię</label>
+    <input id="imie" type="text" maxlength="20" placeholder="Wpisz imię…" autocomplete="off">
+    <div id="imie-podpowiedz" class="podpowiedz" hidden>Wpisz swoje imię, aby rozpocząć grę.</div>
+    <label for="wybor-tematu" style="margin-top:.9rem">Temat pytań</label>
+    <select id="wybor-tematu"></select>
+    <div id="temat-jeden" class="temat-jeden" hidden></div>
+    <div id="info-tematu"></div>
+  </div>
+
+  <button id="btn-start" class="btn-glowny">Rozpocznij grę</button>
+  <div class="skroty">Sterowanie: kliknij odpowiedź lub naciśnij <kbd>A</kbd>–<kbd>D</kbd>, a potem <kbd>Enter</kbd>, aby ją zatwierdzić.</div>
+  <div id="bledy" class="bledy"></div>
+
+  <div class="karta top-karta">
+    <h2>🏆 TOP 10 wyników</h2>
+    <div id="top-start"></div>
+    <button id="btn-wyczysc" class="btn-link">Wyczyść listę wyników</button>
+  </div>
+</section>
+
+<!-- ======================= EKRAN GRY ======================= -->
+<section id="ekran-gra" class="ekran">
+  <div class="gra-uklad">
+    <div class="gra-glowna">
+      <header class="pasek">
+        <div class="kola">
+          <button class="kolo" id="kolo-5050" title="Pół na pół – usuwa dwie błędne odpowiedzi">50:50</button>
+          <button class="kolo" id="kolo-telefon" title="Telefon do przyjaciela">
+            <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          </button>
+          <button class="kolo" id="kolo-publicznosc" title="Pytanie do publiczności">
+            <svg viewBox="0 0 24 24"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 2 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></svg>
+          </button>
+        </div>
+        <div id="zegar" class="zegar" title="Czas na odpowiedź">
+          <svg viewBox="0 0 64 64"><circle class="zegar-tlo" cx="32" cy="32" r="28"/><circle id="zegar-luk" class="zegar-luk" cx="32" cy="32" r="28"/></svg>
+          <span id="zegar-liczba">60</span>
+        </div>
+        <div class="pasek-prawo">
+          <span id="temat-nazwa" class="temat-plakietka"></span>
+          <button id="btn-muzyka" class="btn-ikona" title="Włącz / wyłącz muzykę">🎵</button>
+          <button id="btn-dzwiek" class="btn-ikona" title="Włącz / wyłącz efekty dźwiękowe">🔊</button>
+          <button id="btn-rezygnuj" class="btn-drugi">Rezygnuję i zabieram pieniądze</button>
+        </div>
+      </header>
+
+      <div class="scena"><div id="panel-pomocy"></div></div>
+
+      <div class="pytanie-info">
+        Pytanie <b id="nr-pytania">1</b> z 15 · gramy o <b id="kwota-pytania">100 zł</b> · gwarantowane: <b id="gwarantowana">0 zł</b>
+      </div>
+      <div id="pytanie" class="pytanie ksztalt"><div id="pytanie-tekst" class="ksztalt"></div></div>
+
+      <div class="odpowiedzi">
+        <button class="odp ksztalt" data-i="0"><div class="ksztalt"><span class="litera">A:</span><span class="tekst"></span></div></button>
+        <button class="odp ksztalt" data-i="1"><div class="ksztalt"><span class="litera">B:</span><span class="tekst"></span></div></button>
+        <button class="odp ksztalt" data-i="2"><div class="ksztalt"><span class="litera">C:</span><span class="tekst"></span></div></button>
+        <button class="odp ksztalt" data-i="3"><div class="ksztalt"><span class="litera">D:</span><span class="tekst"></span></div></button>
+      </div>
+
+      <div class="akcje"><button id="btn-zatwierdz" class="btn-glowny" hidden>Ostateczna odpowiedź</button></div>
+    </div>
+
+    <aside class="drabinka">
+      <ol id="drabinka"></ol>
+      <div class="legenda">Białe kwoty są gwarantowane</div>
+    </aside>
+  </div>
+</section>
+
+<!-- ======================= EKRAN KOŃCOWY ======================= -->
+<section id="ekran-koniec" class="ekran">
+  <p id="wynik-naglowek" class="wynik-naglowek"></p>
+  <p class="wynik-opis">Twoja wygrana:</p>
+  <p id="wynik-kwota" class="wynik-kwota"></p>
+  <p id="wynik-opis" class="wynik-opis"></p>
+  <p id="wynik-miejsce" class="wynik-miejsce"></p>
+  <div class="rzad">
+    <button id="btn-ponownie" class="btn-glowny">Zagraj ponownie</button>
+    <button id="btn-menu" class="btn-drugi">Menu główne</button>
+  </div>
+  <div class="karta top-karta">
+    <h2>🏆 TOP 10 wyników</h2>
+    <div id="top-koniec"></div>
+  </div>
+</section>
+
+<div id="toast" class="toast"><div class="duza" id="toast-duza"></div><div class="mala" id="toast-mala"></div></div>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-okno">
+    <p id="modal-tekst"></p>
+    <div class="rzad">
+      <button id="modal-tak" class="btn-glowny">Tak</button>
+      <button id="modal-nie" class="btn-drugi">Nie, gram dalej</button>
+    </div>
+  </div>
+</div>
+
+<!-- zapamiętanie ewentualnych błędów w pliku pytania.js -->
+<script>window.__bladWczytania = false; window.addEventListener('error', function () { window.__bladWczytania = true; });</script>
+<script src="pytania.js" charset="utf-8"></script>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------------------------------------------------------------- stałe */
+  const KWOTY = [100, 200, 300, 500, 1000, 2000, 4000, 8000, 16000, 32000, 64000, 125000, 250000, 500000, 1000000];
+  const PROGI = [4, 9];               // indeksy kwot gwarantowanych (1 000 zł i 32 000 zł)
+  const LITERY = ['A', 'B', 'C', 'D'];
+  const POZIOMY = 3, NA_POZIOM = 5;   // poziom 1 = pytania 1–5, poziom 2 = 6–10, poziom 3 = 11–15
+  const PRZYJACIELE = ['Ania', 'Tomek', 'Kasia', 'Marek', 'Ola', 'Piotr', 'babcia Zosia', 'wujek Staszek', 'Magda', 'Krzysiek'];
+
+  const $ = id => document.getElementById(id);
+  const ust = Object.assign({ tytul: 'Droga do Miliona', mieszajOdpowiedzi: true, dzwieki: true, czasNaOdpowiedz: 60, wyjasnienia: true }, window.USTAWIENIA || {});
+  const LIMIT = Math.max(0, parseInt(ust.czasNaOdpowiedz, 10) || 0);   // 0 = bez limitu czasu
+  const OBWOD = 175.93;                                                 // obwód okręgu zegara (2·π·28)
+  const KLUCZ_WYNIKI = 'drogaDoMiliona.wyniki', KLUCZ_IMIE = 'drogaDoMiliona.imie', KLUCZ_MUZYKA = 'drogaDoMiliona.muzyka';
+  const MUZYKA_NAZWY = { teleturniej: 'teleturniejowa', magia: 'magiczna', polska: 'mazurek', kosmos: 'kosmiczna', swieta: 'świąteczna', szkola: 'szkolna', brak: 'bez muzyki' };
+
+  /* ------------------------------------------- pamięć przeglądarki (TOP 10) */
+  const pamiec = (() => {
+    const zapas = {};
+    return {
+      czytaj(k) { try { return localStorage.getItem(k); } catch (e) { return zapas[k] ?? null; } },
+      zapisz(k, v) { try { localStorage.setItem(k, v); } catch (e) { zapas[k] = v; } },
+      usun(k) { try { localStorage.removeItem(k); } catch (e) { delete zapas[k]; } }
+    };
+  })();
+  function wczytajWyniki() {
+    try { const w = JSON.parse(pamiec.czytaj(KLUCZ_WYNIKI) || '[]'); return Array.isArray(w) ? w : []; }
+    catch (e) { return []; }
+  }
+  const porownaj = (a, b) => (b.kwota - a.kwota) || (a.czas - b.czas) || (a.data < b.data ? -1 : 1);
+  function dodajWynik(w) {
+    const lista = wczytajWyniki();
+    lista.push(w);
+    lista.sort(porownaj);
+    const top = lista.slice(0, 10);
+    pamiec.zapisz(KLUCZ_WYNIKI, JSON.stringify(top));
+    const miejsce = top.findIndex(x => x.id === w.id);
+    return miejsce;   // -1 = poza TOP 10
+  }
+  const czasTekst = s => { s = Math.round(s || 0); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+  function renderTop(idKontenera, idNowego) {
+    const lista = wczytajWyniki();
+    const el = $(idKontenera);
+    if (!lista.length) { el.innerHTML = '<div class="top-pusto">Brak wyników – zagraj jako pierwszy!</div>'; return; }
+    el.innerHTML = '<table class="top"><thead><tr><th>#</th><th>Imię</th><th>Temat</th><th>Czas</th><th class="kw">Wygrana</th></tr></thead><tbody>' +
+      lista.map((w, i) => '<tr class="' + (w.id === idNowego ? 'nowy' : '') + '"><td class="poz">' + (i + 1) + '.</td><td>' + esc(w.imie) +
+        '</td><td class="mal">' + esc(skr(w.temat || '')) + '</td><td class="mal">' + czasTekst(w.czas) + '</td><td class="kw">' + zl(w.kwota) + '</td></tr>').join('') +
+      '</tbody></table>';
+  }
+
+  /* -------------------------------------------------------------- narzędzia */
+  const zl = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' zł';
+  const losuj = a => a[Math.floor(Math.random() * a.length)];
+  const skr = s => { s = s || ''; return s.length > 60 ? s.slice(0, 57) + '…' : s; };
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  function tasuj(a) {
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+
+  /* ------------------------------------------------- wczytanie pliku pytań */
+  function parsuj(tekst) {
+    const tematy = [], bledy = [];
+    let temat = null, poziom = 1, p = null;
+
+    function zamknij() {
+      if (!p) return;
+      const brak = [];
+      if (!p.pytanie) brak.push('treści pytania');
+      p.odp.forEach((o, i) => { if (o == null) brak.push('odpowiedzi ' + LITERY[i]); });
+      if (p.poprawna < 0) brak.push('oznaczenia poprawnej odpowiedzi (POPRAWNA:)');
+      if (brak.length) {
+        bledy.push('Linia ' + p.linia + ': w pytaniu „' + skr(p.pytanie) + '” brakuje ' + brak.join(', ') + '. Pytanie pominięto.');
+      } else {
+        if (!temat) { temat = { nazwa: 'Pytania', pytania: [] }; tematy.push(temat); }
+        temat.pytania.push(p);
+      }
+      p = null;
+    }
+
+    tekst.split(/\r?\n/).forEach((surowa, idx) => {
+      const l = surowa.trim(), nr = idx + 1;
+      let m;
+      if (!l || l[0] === '#') return;
+      if ((m = l.match(/^TEMAT\s*:\s*(.+)$/i))) {
+        zamknij(); temat = { nazwa: m[1].trim(), pytania: [] }; tematy.push(temat); poziom = 1; return;
+      }
+      if ((m = l.match(/^MUZYKA\s*:\s*(\S+)\s*$/i))) {
+        const s = m[1].toLowerCase();
+        if (!temat) bledy.push('Linia ' + nr + ': linia MUZYKA musi stać po linii TEMAT.');
+        else if (!MUZYKA_NAZWY[s]) bledy.push('Linia ' + nr + ': nieznany rodzaj muzyki „' + m[1] + '”. Dostępne: ' + Object.keys(MUZYKA_NAZWY).join(', ') + '.');
+        else temat.muzyka = s;
+        return;
+      }
+      if ((m = l.match(/^POZIOM\s*:?\s*(\d+)\s*$/i))) {
+        zamknij(); let n = parseInt(m[1], 10);
+        if (n < 1 || n > POZIOMY) { bledy.push('Linia ' + nr + ': poziom musi być liczbą od 1 do ' + POZIOMY + ' (wpisano ' + n + ').'); n = Math.min(POZIOMY, Math.max(1, n)); }
+        poziom = n; return;
+      }
+      if ((m = l.match(/^P\s*:\s*(.+)$/i))) {
+        zamknij(); p = { pytanie: m[1].trim(), odp: [null, null, null, null], poprawna: -1, poziom: poziom, linia: nr }; return;
+      }
+      if ((m = l.match(/^(\*?)\s*([ABCD])\s*[:)]\s*(.+)$/i))) {
+        if (!p) { bledy.push('Linia ' + nr + ': odpowiedź „' + skr(l) + '” nie należy do żadnego pytania (brak linii P:).'); return; }
+        const k = LITERY.indexOf(m[2].toUpperCase());
+        p.odp[k] = m[3].trim();
+        if (m[1]) p.poprawna = k;
+        return;
+      }
+      if ((m = l.match(/^(?:W|WYJAŚNIENIE|WYJASNIENIE)\s*:\s*(.+)$/i))) {
+        if (!p) { bledy.push('Linia ' + nr + ': wyjaśnienie „' + skr(l) + '” nie należy do żadnego pytania (brak linii P:).'); return; }
+        p.wyjasnienie = (p.wyjasnienie ? p.wyjasnienie + ' ' : '') + m[1].trim();
+        return;
+      }
+      if ((m = l.match(/^POPRAWNA\s*:\s*(\S+)/i))) {
+        if (!p) { bledy.push('Linia ' + nr + ': „POPRAWNA” bez pytania.'); return; }
+        const k = LITERY.indexOf(m[1].toUpperCase());
+        if (k < 0) bledy.push('Linia ' + nr + ': poprawna odpowiedź musi być literą A, B, C lub D (wpisano „' + m[1] + '”).');
+        else p.poprawna = k;
+        return;
+      }
+      bledy.push('Linia ' + nr + ': nie rozpoznano wiersza „' + skr(l) + '”.');
+    });
+    zamknij();
+    const nrLinii = s => parseInt((s.match(/\d+/) || [0])[0], 10);
+    bledy.sort((a, b) => nrLinii(a) - nrLinii(b));
+
+    return { tematy: tematy.filter(t => t.pytania.length), bledy };
+  }
+
+  let dane = { tematy: [], bledy: [] };
+  let bladKrytyczny = null;
+  if (typeof window.PYTANIA !== 'string') {
+    bladKrytyczny = window.__bladWczytania
+      ? 'Plik <b>pytania.js</b> zawiera błąd i nie mógł zostać wczytany. Najczęstsza przyczyna: usunięty znak <b>`</b> na początku lub końcu listy pytań albo użycie znaku <b>`</b> w treści pytania.'
+      : 'Nie znaleziono pliku <b>pytania.js</b>. Upewnij się, że leży w tym samym folderze co plik Gra.html.';
+  } else {
+    dane = parsuj(window.PYTANIA);
+    if (!dane.tematy.length) bladKrytyczny = 'W pliku <b>pytania.js</b> nie ma żadnego poprawnie wpisanego pytania.';
+  }
+
+  /* ---------------------------------------------------------------- dźwięk */
+  let ac = null, dzwiekWl = !!ust.dzwieki;
+  function kontekst() {
+    try {
+      if (!ac) ac = new (window.AudioContext || window.webkitAudioContext)();
+      if (ac.state === 'suspended') ac.resume();
+      return ac;
+    } catch (e) { return null; }
+  }
+  function ton(f, start, dur, typ, vol) {
+    const t = ac.currentTime + start, o = ac.createOscillator(), g = ac.createGain();
+    o.type = typ || 'sine'; o.frequency.value = f;
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.linearRampToValueAtTime(vol || 0.12, t + 0.02);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + dur + 0.05);
+  }
+  function dzwiek(nazwa) {
+    if (!dzwiekWl || !kontekst()) return;
+    switch (nazwa) {
+      case 'klik': ton(620, 0, 0.12, 'triangle', 0.1); break;
+      case 'tik': ton(1250, 0, 0.06, 'square', 0.04); break;
+      case 'napiecie': [196, 207.7, 196, 207.7].forEach((f, i) => ton(f, i * 0.42, 0.4, 'sawtooth', 0.04)); break;
+      case 'dobrze': [523, 659, 784, 1047].forEach((f, i) => ton(f, i * 0.09, 0.4, 'triangle', 0.13)); break;
+      case 'zle': ton(220, 0, 0.45, 'sawtooth', 0.1); ton(155, 0.28, 0.9, 'sawtooth', 0.1); break;
+      case 'kolo': ton(880, 0, 0.12, 'sine', 0.12); ton(1320, 0.08, 0.25, 'sine', 0.1); break;
+      case 'start': [392, 523, 659].forEach((f, i) => ton(f, i * 0.12, 0.35, 'triangle', 0.12)); break;
+      case 'wygrana':
+        [523, 659, 784, 1047, 784, 1047, 1319].forEach((f, i) => ton(f, i * 0.16, 0.5, 'triangle', 0.14));
+        [262, 330, 392].forEach(f => ton(f, 1.1, 1.6, 'sine', 0.08));
+        break;
+    }
+  }
+
+  /* ---------------------------------------------------------------- muzyka */
+  // Własne melodie składane na bieżąco z syntezatora przeglądarki – bez plików dźwiękowych.
+  // Każdy styl ma swoje instrumenty, skalę, akordy i rytm; melodia jest losowana na każdą grę
+  // w formie A A' B A', a na kolejnych poziomach muzyka przyspiesza i gęstnieje.
+  const Muzyka = (() => {
+    let cx = null, bus = null, echo = null, szum = null;
+    let timer = null, styl = null, utwor = null, krok = 0, czasKroku = 0, poziom = 1, mnoznik = 1;
+    let wlaczona = ust.muzyka !== false && pamiec.czytaj(KLUCZ_MUZYKA) !== '0';
+    const glosnosc = Math.min(1, Math.max(0, Number(ust.glosnoscMuzyki ?? 0.6)));
+    const mf = m => 440 * Math.pow(2, (m - 69) / 12);
+
+    function przygotuj(c) {
+      cx = c;
+      bus = c.createGain(); bus.gain.value = 0.0001; bus.connect(c.destination);
+      const d = c.createDelay(1.5); d.delayTime.value = 0.36;
+      const fb = c.createGain(); fb.gain.value = 0.35;
+      const lp = c.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2600;
+      echo = c.createGain(); echo.gain.value = 0.4;
+      echo.connect(d); d.connect(lp); lp.connect(fb); fb.connect(d); lp.connect(bus);
+      szum = c.createBuffer(1, c.sampleRate, c.sampleRate);
+      const probki = szum.getChannelData(0);
+      for (let i = 0; i < probki.length; i++) probki[i] = Math.random() * 2 - 1;
+    }
+
+    /* --- instrumenty --- */
+    function obwiednia(t, atak, zanik, szczyt, wyjscie) {
+      const g = cx.createGain();
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(szczyt, t + atak);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + atak + zanik);
+      g.connect(wyjscie || bus);
+      return g;
+    }
+    function osc(typ, f, t, koniec, cel, detune) {
+      const o = cx.createOscillator();
+      o.type = typ; o.frequency.value = f;
+      if (detune) o.detune.value = detune;
+      o.connect(cel); o.start(t); o.stop(koniec);
+      return o;
+    }
+    function szumek(t, dl, filtr, czest, g) {
+      const s = cx.createBufferSource(); s.buffer = szum;
+      const f = cx.createBiquadFilter(); f.type = filtr; f.frequency.value = czest;
+      s.connect(f); f.connect(obwiednia(t, 0.001, dl, g));
+      s.start(t); s.stop(t + dl + 0.05);
+    }
+    const I = {
+      // struna szarpana (harfa, a z „jasny” – cymbały)
+      szarpnij(t, m, dl, g, zEchem, jasny) {
+        const v = obwiednia(t, 0.004, dl, g);
+        const lp = cx.createBiquadFilter(); lp.type = 'lowpass';
+        lp.frequency.setValueAtTime(jasny ? 5000 : 3200, t);
+        lp.frequency.exponentialRampToValueAtTime(700, t + dl);
+        lp.connect(v);
+        osc('triangle', mf(m), t, t + dl + 0.1, lp);
+        if (jasny) { const j = cx.createGain(); j.gain.value = 0.3; j.connect(lp); osc('sawtooth', mf(m), t, t + dl + 0.1, j, 5); }
+        if (zEchem) v.connect(echo);
+      },
+      // dzwonek / czelesta
+      dzwon(t, m, dl, g, zEchem) {
+        const v = obwiednia(t, 0.003, dl, g);
+        osc('sine', mf(m), t, t + dl + 0.1, v);
+        osc('sine', mf(m) * 3.01, t, t + dl * 0.35 + 0.1, obwiednia(t, 0.002, dl * 0.35, g * 0.3));
+        if (zEchem) v.connect(echo);
+      },
+      // miękki akord w tle
+      plama(t, nuty, dl, g) {
+        const v = cx.createGain();
+        v.gain.setValueAtTime(0.0001, t);
+        v.gain.linearRampToValueAtTime(g, t + Math.min(1.2, dl * 0.4));
+        v.gain.setValueAtTime(g, t + dl * 0.75);
+        v.gain.linearRampToValueAtTime(0.0001, t + dl + 0.4);
+        const lp = cx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 850;
+        lp.connect(v); v.connect(bus);
+        nuty.forEach(m => { osc('sawtooth', mf(m), t, t + dl + 0.5, lp, -7); osc('sawtooth', mf(m), t, t + dl + 0.5, lp, 7); });
+      },
+      bas(t, m, dl, g) { osc('triangle', mf(m), t, t + dl + 0.1, obwiednia(t, 0.01, dl, g)); },
+      stopa(t, g) {
+        const o = osc('sine', 140, t, t + 0.4, obwiednia(t, 0.002, 0.32, g));
+        o.frequency.setValueAtTime(140, t); o.frequency.exponentialRampToValueAtTime(42, t + 0.28);
+      },
+      kotly(t, m, g) {
+        const o = osc('sine', mf(m) * 1.05, t, t + 1, obwiednia(t, 0.004, 0.9, g));
+        o.frequency.setValueAtTime(mf(m) * 1.05, t); o.frequency.exponentialRampToValueAtTime(mf(m), t + 0.12);
+      },
+      beben(t, g) {
+        const o = osc('sine', 170, t, t + 0.45, obwiednia(t, 0.002, 0.35, g));
+        o.frequency.setValueAtTime(170, t); o.frequency.exponentialRampToValueAtTime(90, t + 0.2);
+        szumek(t, 0.08, 'lowpass', 1000, g * 0.5);
+      },
+      werbel(t, g) { szumek(t, 0.18, 'bandpass', 1700, g); osc('triangle', 185, t, t + 0.12, obwiednia(t, 0.002, 0.08, g * 0.6)); },
+      talerzyk(t, g) { szumek(t, 0.06, 'highpass', 7000, g); },
+      // dzwoneczki sań: szelest i kilka wysokich, lekko rozstrojonych dzwonków
+      dzwoneczki(t, g) {
+        szumek(t, 0.09, 'highpass', 6000, g);
+        [2637, 3136, 3520].forEach((f, i) => osc('sine', f * (1 + Math.random() * 0.02), t + i * 0.012, t + 0.25, obwiednia(t + i * 0.012, 0.001, 0.12, g * 0.25)));
+      },
+      // ksylofon: krótki, drewniany dźwięk z wysokim alikwotem
+      ksylofon(t, m, g) {
+        osc('sine', mf(m), t, t + 0.45, obwiednia(t, 0.002, 0.35, g));
+        osc('sine', mf(m) * 3.93, t, t + 0.12, obwiednia(t, 0.001, 0.06, g * 0.35));
+        osc('triangle', mf(m) * 2, t, t + 0.1, obwiednia(t, 0.001, 0.05, g * 0.15));
+      },
+      // klaśnięcie: trzy szybkie, przefiltrowane impulsy szumu
+      klask(t, g) { [0, 0.011, 0.023].forEach(d => szumek(t + d, d === 0.023 ? 0.1 : 0.012, 'bandpass', 1250, g)); }
+    };
+
+    /* --- style muzyczne --- */
+    const STYLE = {
+      // napięcie jak w studiu teleturnieju: a-moll, pulsujący bas, perkusja
+      teleturniej: {
+        tempo: 100, takt: 16, tonika: 45, skala: [0, 2, 3, 5, 7, 8, 11], akordy: [0, 5, 3, 4],
+        oktawa: 24, zakres: [0, 9], start: 4, mocne: [0, 8],
+        rytmy: [[[0, 8], [8, 8]], [[0, 12], [12, 4]], [[0, 6], [6, 2], [8, 8]], [[0, 16]]],
+        melodia: (t, m, dl) => I.dzwon(t, m, Math.max(0.6, dl * 1.2), 0.05, true),
+        graj(t, k, tony, lvl, dl) {
+          if (k === 0) I.plama(t, tony.map(x => x + 12), dl * 16, 0.035);
+          if (k % 2 === 0) I.bas(t, tony[0] + (k % 8 === 6 ? 12 : 0), dl * 1.6, 0.09);
+          if (k === 0 || k === 8 || (lvl >= 3 && k === 10)) I.stopa(t, 0.16);
+          if (lvl >= 2 && (k === 4 || k === 12)) I.werbel(t, 0.05);
+          if (lvl >= 3 || k % 2 === 0) I.talerzyk(t, k % 4 === 2 ? 0.035 : 0.018);
+        }
+      },
+      // tajemnicza baśń: d-moll harmoniczna, harfa, czelesta, kotły, iskierki
+      magia: {
+        tempo: 76, takt: 16, tonika: 50, skala: [0, 2, 3, 5, 7, 8, 11], akordy: [0, 5, 3, 4],
+        oktawa: 24, zakres: [-2, 9], start: 2, mocne: [0, 8],
+        rytmy: [[[0, 4], [4, 4], [8, 8]], [[0, 8], [8, 4], [12, 4]], [[0, 12], [12, 4]], [[0, 6], [6, 2], [8, 6], [14, 2]]],
+        melodia: (t, m, dl) => I.dzwon(t, m, Math.max(0.8, dl * 1.5), 0.055, true),
+        graj(t, k, tony, lvl, dl) {
+          if (k === 0) { I.plama(t, tony.map(x => x + 12), dl * 16, 0.03); I.bas(t, tony[0], dl * 14, 0.07); }
+          if (lvl >= 2 && k === 0) I.kotly(t, tony[0] - 12, 0.14);
+          if (lvl >= 3 && k === 8) I.kotly(t, tony[0] - 12, 0.08);
+          const co = lvl >= 3 ? 1 : 2;
+          if (k % co === 0) {
+            const arp = [tony[0], tony[1], tony[2], tony[0] + 12, tony[1] + 12];
+            const wzor = [0, 1, 2, 3, 4, 3, 2, 1];
+            I.szarpnij(t, arp[wzor[(k / co) % 8]] + 12, dl * 4, 0.045, true);
+          }
+          if (k % 4 === 2 && Math.random() < 0.15) I.dzwon(t, losuj(tony) + 36, 1.4, 0.02, true);
+        }
+      },
+      // mazurek: D-dur, takt 3/4 z akcentem na „dwa”, cymbały i bęben
+      polska: {
+        tempo: 138, takt: 12, tonika: 50, skala: [0, 2, 4, 5, 7, 9, 11], akordy: [0, 3, 4, 0],
+        oktawa: 24, zakres: [-3, 9], start: 2, mocne: [0],
+        rytmy: [[[0, 3], [3, 1], [4, 4], [8, 4]], [[0, 4], [4, 2], [6, 2], [8, 4]], [[0, 2], [2, 2], [4, 4], [8, 4]],
+                [[0, 3], [3, 1], [4, 2], [6, 2], [8, 4]], [[0, 8], [8, 4]]],
+        melodia: (t, m, dl) => I.szarpnij(t, m, Math.max(0.25, dl * 1.1), 0.085, false, true),
+        graj(t, k, tony, lvl, dl) {
+          if (k === 0) I.bas(t, tony[0], dl * 3, 0.1);
+          if (k === 4 || k === 8) { I.szarpnij(t, tony[1] + 12, dl * 2.5, 0.035); I.szarpnij(t, tony[2] + 12, dl * 2.5, 0.03); }
+          if (k === 4) I.beben(t, 0.14); else if (k === 0) I.beben(t, 0.07);
+          if (lvl >= 2 && k % 2 === 0) I.talerzyk(t, 0.015);
+          if (lvl >= 3 && k === 10) I.beben(t, 0.06);
+          if (lvl >= 3 && k === 0) I.plama(t, tony.map(x => x + 12), dl * 12, 0.02);
+        }
+      },
+      // święta: G-dur, dzwoneczki sań, czelesta, ciepłe akordy i szarpany bas
+      swieta: {
+        tempo: 112, takt: 16, tonika: 55, skala: [0, 2, 4, 5, 7, 9, 11], akordy: [0, 5, 3, 4],
+        oktawa: 24, zakres: [-2, 9], start: 4, mocne: [0, 8],
+        rytmy: [[[0, 4], [4, 4], [8, 8]], [[0, 2], [2, 2], [4, 4], [8, 4], [12, 4]], [[0, 6], [6, 2], [8, 8]], [[0, 4], [4, 4], [8, 4], [12, 4]]],
+        melodia: (t, m, dl) => I.dzwon(t, m, Math.max(0.5, dl * 1.3), 0.05, true),
+        graj(t, k, tony, lvl, dl) {
+          if (k === 0) I.plama(t, tony.map(x => x + 12), dl * 16, 0.03);
+          if (k % 4 === 0) I.szarpnij(t, (k % 8 === 0 ? tony[0] : tony[2]) - 12, dl * 3, 0.09);
+          if (k === 4 || k === 12) { I.szarpnij(t, tony[1] + 12, dl * 2, 0.03); I.szarpnij(t, tony[2] + 12, dl * 2, 0.025); }
+          if (k % 2 === 0) I.dzwoneczki(t, k % 4 === 0 ? 0.05 : 0.03);
+          if (lvl >= 2 && (k === 4 || k === 12)) I.werbel(t, 0.035);
+          if (lvl >= 3 && k % 2 === 1) I.dzwoneczki(t, 0.02);
+        }
+      },
+      // szkoła: wesoła C-dur, ksylofon, podskakujący bas, klaskanie
+      szkola: {
+        tempo: 120, takt: 16, tonika: 60, skala: [0, 2, 4, 5, 7, 9, 11], akordy: [0, 3, 4, 0],
+        oktawa: 12, zakres: [0, 9], start: 2, mocne: [0, 8],
+        rytmy: [[[0, 2], [2, 2], [4, 4], [8, 2], [10, 2], [12, 4]], [[0, 4], [4, 2], [6, 2], [8, 8]], [[0, 2], [2, 2], [4, 2], [6, 2], [8, 4], [12, 4]], [[0, 6], [6, 2], [8, 4], [12, 4]]],
+        melodia: (t, m, dl) => I.ksylofon(t, m, 0.075),
+        graj(t, k, tony, lvl, dl) {
+          if (k % 8 === 0) I.bas(t, tony[0] - 12, dl * 2.5, 0.12);
+          if (k % 8 === 4) I.bas(t, tony[2] - 24, dl * 2.5, 0.12);
+          if (k % 4 === 2) { I.szarpnij(t, tony[1], dl * 1.5, 0.03); I.szarpnij(t, tony[2], dl * 1.5, 0.025); }
+          if (k === 0 || k === 8) I.stopa(t, 0.1);
+          if (k === 4 || k === 12) I.klask(t, 0.06);
+          if (lvl >= 2 && k % 2 === 0) I.talerzyk(t, 0.018);
+          if (lvl >= 3 && k % 4 === 3) I.ksylofon(t, tony[(k >> 2) % 3] + 24, 0.025);
+        }
+      },
+      // przestrzeń: C-lidyjska, długie plamy, dzwonki z echem, bicie serca
+      kosmos: {
+        tempo: 64, takt: 16, tonika: 48, skala: [0, 2, 4, 6, 7, 9, 11], akordy: [0, 1, 5, 1],
+        oktawa: 24, zakres: [0, 10], start: 4, mocne: [0, 8],
+        rytmy: [[[0, 16]], [[0, 8], [8, 8]], [[0, 12], [12, 4]], [[4, 12]]],
+        melodia: (t, m, dl) => I.dzwon(t, m, Math.max(1.5, dl * 1.3), 0.04, true),
+        graj(t, k, tony, lvl, dl) {
+          if (k === 0) { I.plama(t, tony.map(x => x + 12), dl * 16, 0.04); I.bas(t, tony[0], dl * 15, 0.07); }
+          if (k % 4 === 0) I.dzwon(t, losuj(tony) + 24 + (Math.random() < 0.5 ? 12 : 0), 1.6, 0.025, true);
+          if (lvl >= 2 && (k === 0 || k === 6)) I.stopa(t, 0.08);
+          if (lvl >= 3 && k % 2 === 0) I.talerzyk(t, 0.012);
+        }
+      }
+    };
+
+    /* --- układanie melodii --- */
+    function rng(ziarno) {
+      let a = ziarno >>> 0;
+      return () => {
+        a = (a + 0x6D2B79F5) >>> 0;
+        let t = a;
+        t = Math.imul(t ^ (t >>> 15), t | 1);
+        t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+    const stopien = (s, n) => s.tonika + 12 * Math.floor(n / 7) + s.skala[((n % 7) + 7) % 7];
+    const akord = (s, d) => [d, d + 2, d + 4].map(n => stopien(s, n));
+
+    function fraza(s, ziarno, startN, naTonice) {
+      const r = rng(ziarno), wybierz = a => a[Math.floor(r() * a.length)];
+      const [lo, hi] = s.zakres;
+      const najblizszy = (x, cele) => {
+        let best = x, bd = 1e9;
+        cele.forEach(c => { for (let o = -21; o <= 21; o += 7) { const y = c + o; if (y >= lo && y <= hi && Math.abs(y - x) < bd) { bd = Math.abs(y - x); best = y; } } });
+        return best;
+      };
+      let n = startN;
+      const takty = [];
+      for (let b = 0; b < 4; b++) {
+        const d = s.akordy[b % s.akordy.length];
+        const rytm = wybierz(s.rytmy);
+        takty.push(rytm.map(([k, dl], j) => {
+          if (naTonice && b === 3 && j === rytm.length - 1) n = najblizszy(n, [0]);
+          else if (s.mocne.includes(k)) n = najblizszy(n, [d, d + 2, d + 4]);
+          else n = Math.min(hi, Math.max(lo, n + wybierz([-2, -1, -1, 0, 1, 1, 2, -3, 3])));
+          return { k, dl, m: stopien(s, n) + s.oktawa };
+        }));
+      }
+      return takty;
+    }
+    function generuj(s) {
+      const zA = Math.floor(Math.random() * 1e9), zB = Math.floor(Math.random() * 1e9);
+      // A i A' mają to samo ziarno, więc brzmią tak samo – A' tylko kończy się na tonice
+      return [fraza(s, zA, s.start, false), fraza(s, zA, s.start, true), fraza(s, zB, s.start + 3, true)];
+    }
+
+    /* --- odtwarzanie --- */
+    const dlugoscKroku = () => 60 / (styl.tempo * (1 + (poziom - 1) * 0.07)) / 4;
+    function zagrajKrok(t) {
+      const k = krok % styl.takt, b = Math.floor(krok / styl.takt), dl = dlugoscKroku();
+      styl.graj(t, k, akord(styl, styl.akordy[b % styl.akordy.length]), poziom, dl);
+      utwor[[0, 1, 2, 1][Math.floor(b / 4) % 4]][b % 4].forEach(n => { if (n.k === k) styl.melodia(t, n.m, n.dl * dl); });
+    }
+    function planuj() {
+      if (!styl || !cx) return;
+      if (czasKroku < cx.currentTime) czasKroku = cx.currentTime + 0.05;   // np. po uśpieniu karty
+      while (czasKroku < cx.currentTime + 0.2) { zagrajKrok(czasKroku); czasKroku += dlugoscKroku(); krok++; }
+    }
+    function ustawGlosnosc(czas) {
+      if (!bus) return;
+      const t = cx.currentTime, cel = wlaczona && styl ? Math.max(0.0001, 1.0 * glosnosc * mnoznik) : 0.0001;
+      bus.gain.cancelScheduledValues(t);
+      bus.gain.setValueAtTime(Math.max(0.0001, bus.gain.value), t);
+      bus.gain.linearRampToValueAtTime(cel, t + Math.max(0.01, czas));
+    }
+    function zatrzymaj(czas) {
+      if (timer) { clearInterval(timer); timer = null; }
+      styl = null;
+      ustawGlosnosc(czas == null ? 1.2 : czas);
+    }
+
+    return {
+      STYLE,
+      start(nazwa) {
+        zatrzymaj(0.05);
+        if (!wlaczona || !STYLE[nazwa]) return;
+        const c = kontekst();
+        if (!c) return;
+        if (cx !== c) przygotuj(c);
+        styl = STYLE[nazwa]; utwor = generuj(styl);
+        krok = 0; poziom = 1; mnoznik = 1; czasKroku = c.currentTime + 0.15;
+        ustawGlosnosc(2);
+        timer = setInterval(planuj, 40);
+        planuj();
+      },
+      zatrzymaj,
+      poziom(l) { poziom = l; },
+      przycisz(x) { mnoznik = x; ustawGlosnosc(0.5); },
+      wlaczona: () => wlaczona,
+      przelacz() { wlaczona = !wlaczona; pamiec.zapisz(KLUCZ_MUZYKA, wlaczona ? '1' : '0'); return wlaczona; },
+      // diagnostyka: renderuje kilka sekund stylu „po cichu” i zwraca poziom głośności
+      async sprawdz(nazwa, lvl, sek) {
+        const zapas = [cx, bus, echo, szum, styl, utwor, krok, poziom];
+        const off = new OfflineAudioContext(1, 44100 * sek, 44100);
+        przygotuj(off); bus.gain.value = 1.0 * glosnosc;
+        styl = STYLE[nazwa]; utwor = generuj(styl); krok = 0; poziom = lvl;
+        for (let t = 0.05; t < sek - 0.5; t += dlugoscKroku()) { zagrajKrok(t); krok++; }
+        [cx, bus, echo, szum, styl, utwor, krok, poziom] = zapas;
+        const d = (await off.startRendering()).getChannelData(0);
+        let szczyt = 0, suma = 0;
+        for (let i = 0; i < d.length; i++) { szczyt = Math.max(szczyt, Math.abs(d[i])); suma += d[i] * d[i]; }
+        return { szczyt: +szczyt.toFixed(3), rms: +Math.sqrt(suma / d.length).toFixed(4) };
+      }
+    };
+  })();
+  window.__muzyka = Muzyka;   // dostęp do diagnostyki z konsoli przeglądarki
+
+  function stylTematu(t) {
+    if (t.muzyka) return t.muzyka;
+    const n = t.nazwa.toLowerCase();
+    if (/święt|swiet|boże narodz|bożego narodz|wigili|kolęd|gwiazdk|mikołaj/.test(n)) return 'swieta';
+    if (/szkoł|szkol|przedszkol|edukacj|klas[ay]?\s*\d/.test(n)) return 'szkola';
+    if (/harry|potter|magi|czar|fantasy|baśń|baśni|wiedź|smok/.test(n)) return 'magia';
+    if (/polsk|histor|ludow|folk|tradycj/.test(n)) return 'polska';
+    if (/kosmos|kosmicz|astronom|planet|gwiazd|wszechświat/.test(n)) return 'kosmos';
+    return 'teleturniej';
+  }
+
+  /* -------------------------------------------------------- ekran startowy */
+  function pokazEkran(id) {
+    document.querySelectorAll('.ekran').forEach(e => e.classList.toggle('aktywny', e.id === id));
+    window.scrollTo(0, 0);
+  }
+
+  function initStart() {
+    document.title = ust.tytul;
+    $('tytul').textContent = ust.tytul;
+    $('imie').value = pamiec.czytaj(KLUCZ_IMIE) || '';
+    $('imie').addEventListener('input', () => { $('imie').classList.remove('blad'); $('imie-podpowiedz').hidden = true; });
+    $('imie').addEventListener('keydown', e => { if (e.key === 'Enter') startGry(); });
+    renderTop('top-start');
+
+    if (bladKrytyczny) {
+      $('blok-tematu').hidden = true;
+      $('btn-start').disabled = true;
+      $('bledy').innerHTML = '<div class="blad-krytyczny">' + bladKrytyczny + '</div>';
+      return;
+    }
+
+    const sel = $('wybor-tematu');
+    dane.tematy.forEach((t, i) => {
+      const o = document.createElement('option');
+      o.value = i; o.textContent = t.nazwa + ' (' + t.pytania.length + ' pyt.)';
+      sel.appendChild(o);
+    });
+    if (dane.tematy.length === 1) {
+      sel.hidden = true;
+      $('temat-jeden').hidden = false;
+      $('temat-jeden').textContent = dane.tematy[0].nazwa;
+    }
+    sel.addEventListener('change', aktualizujInfo);
+    aktualizujInfo();
+
+    if (dane.bledy.length) {
+      $('bledy').innerHTML = '<details><summary>Uwagi do pliku pytania.js (' + dane.bledy.length + ')</summary><ul>' +
+        dane.bledy.map(b => '<li>' + esc(b) + '</li>').join('') + '</ul></details>';
+    }
+  }
+
+  function aktualnyTemat() { return dane.tematy[parseInt($('wybor-tematu').value, 10) || 0]; }
+
+  function aktualizujInfo() {
+    const t = aktualnyTemat();
+    const ile = [0, 0, 0, 0];
+    t.pytania.forEach(p => ile[p.poziom]++);
+    let html = 'Pytań w temacie: <b>' + t.pytania.length + '</b><br>' +
+      [1, 2, 3].map(l => 'poziom ' + l + ': ' + ile[l]).join(' · ') +
+      '<br>Muzyka: <b>' + MUZYKA_NAZWY[stylTematu(t)] + '</b>';
+    const ok = t.pytania.length >= 15;
+    if (!ok) html += '<br><span class="ostrz">Potrzeba co najmniej 15 pytań, aby rozpocząć grę.</span>';
+    else if ([1, 2, 3].some(l => ile[l] < NA_POZIOM)) html += '<br><span class="ostrz">Na niektórych poziomach jest mniej niż 5 pytań – zostaną uzupełnione pytaniami z sąsiednich poziomów.</span>';
+    $('info-tematu').innerHTML = html;
+    $('btn-start').disabled = !ok;
+  }
+
+  /* ---------------------------------------------------------------- gra */
+  const odpBtns = Array.from(document.querySelectorAll('.odp'));
+  let gra = null;
+  let modalAkcja = null;
+
+  function przygotujPytania(temat) {
+    const pule = [[], [], [], []];
+    temat.pytania.forEach(p => pule[p.poziom].push(p));
+    pule.forEach(tasuj);
+    const wybrane = [];
+    for (let i = 0; i < 15; i++) {
+      const lvl = Math.floor(i / NA_POZIOM) + 1;
+      for (const d of [0, -1, 1, -2, 2]) {
+        const l = lvl + d;
+        if (l >= 1 && l <= POZIOMY && pule[l].length) { wybrane.push(pule[l].pop()); break; }
+      }
+    }
+    wybrane.sort((a, b) => a.poziom - b.poziom);
+    return wybrane.map(p => {
+      const odp = p.odp.map((t, i) => ({ tekst: t, ok: i === p.poprawna }));
+      if (ust.mieszajOdpowiedzi) tasuj(odp);
+      return { tresc: p.pytanie, poziom: p.poziom, odp, pop: odp.findIndex(o => o.ok), wyj: p.wyjasnienie || '' };
+    });
+  }
+
+  function startGry() {
+    if (bladKrytyczny) return;
+    const temat = aktualnyTemat();
+    if (!temat || temat.pytania.length < 15) return;
+    const imie = $('imie').value.trim().replace(/\s+/g, ' ');
+    if (!imie) {
+      pokazEkran('ekran-start');
+      $('imie').classList.add('blad');
+      $('imie-podpowiedz').hidden = false;
+      $('imie').focus();
+      return;
+    }
+    pamiec.zapisz(KLUCZ_IMIE, imie);
+    gra = {
+      imie, temat, pytania: przygotujPytania(temat), nr: 0, wybrana: -1, blokada: false,
+      kola: { p5050: false, telefon: false, publ: false }, usuniete: new Set(),
+      czasLaczny: 0, czasStart: 0, ostatniaSek: -1, styl: stylTematu(temat)
+    };
+    $('temat-nazwa').textContent = imie + ' · ' + temat.nazwa;
+    $('zegar').hidden = !LIMIT;
+    pokazEkran('ekran-gra');
+    dzwiek('start');
+    Muzyka.start(gra.styl);
+    pokazPytanie();
+  }
+
+  const biezace = () => gra.pytania[gra.nr];
+  function gwarantowana(nr) { let g = 0; PROGI.forEach(p => { if (p < nr) g = KWOTY[p]; }); return g; }
+
+  function renderDrabinka() {
+    $('drabinka').innerHTML = KWOTY.map((k, i) => {
+      const kl = [];
+      if (PROGI.includes(i)) kl.push('prog');
+      if (gra && i < gra.nr) kl.push('zaliczona');
+      if (gra && i === gra.nr) kl.push('aktualna');
+      return '<li class="' + kl.join(' ') + '"><span class="nr">' + (i + 1) + '</span><span>' + zl(k) + '</span></li>';
+    }).join('');
+  }
+
+  function pokazPytanie() {
+    const q = biezace();
+    gra.wybrana = -1; gra.blokada = false; gra.usuniete.clear(); gra.dalej = null;
+    Muzyka.poziom(q.poziom);
+    Muzyka.przycisz(1);
+    $('nr-pytania').textContent = gra.nr + 1;
+    $('kwota-pytania').textContent = zl(KWOTY[gra.nr]);
+    $('gwarantowana').textContent = zl(gwarantowana(gra.nr));
+    $('pytanie-tekst').textContent = q.tresc;
+    odpBtns.forEach((b, i) => {
+      b.className = 'odp ksztalt';
+      b.disabled = false;
+      b.querySelector('.tekst').textContent = q.odp[i].tekst;
+    });
+    const pyt = $('pytanie');
+    pyt.classList.remove('wejscie'); void pyt.offsetWidth; pyt.classList.add('wejscie');
+    $('btn-zatwierdz').hidden = true;
+    $('panel-pomocy').innerHTML = '';
+    odswiezKola();
+    renderDrabinka();
+    startZegar();
+  }
+
+  /* ----------------------------------------------------------------- zegar */
+  let zegarId = null;
+  function startZegar() {
+    stopZegar(false);
+    gra.czasStart = performance.now();
+    gra.ostatniaSek = -1;
+    $('zegar').classList.remove('uwaga', 'krytyczny', 'stop');
+    tik();
+    zegarId = setInterval(tik, 100);
+  }
+  function stopZegar(dolicz) {
+    if (zegarId) { clearInterval(zegarId); zegarId = null; }
+    if (gra && gra.czasStart) {
+      if (dolicz) gra.czasLaczny += (performance.now() - gra.czasStart) / 1000;
+      gra.czasStart = 0;
+      $('zegar').classList.add('stop');
+    }
+  }
+  function tik() {
+    if (!gra || !gra.czasStart) return;
+    if (!LIMIT) return;
+    const zostalo = Math.max(0, LIMIT - (performance.now() - gra.czasStart) / 1000);
+    const sek = Math.ceil(zostalo);
+    $('zegar-luk').style.strokeDashoffset = (OBWOD * (1 - zostalo / LIMIT)).toFixed(2);
+    if (sek !== gra.ostatniaSek) {
+      gra.ostatniaSek = sek;
+      $('zegar-liczba').textContent = sek;
+      $('zegar').classList.toggle('uwaga', sek <= 20 && sek > 10);
+      $('zegar').classList.toggle('krytyczny', sek <= 10);
+      if (sek <= 10 && sek > 0) dzwiek('tik');
+    }
+    if (zostalo <= 0) czasMinal();
+  }
+  function czasMinal() {
+    if (!gra || gra.blokada) return;
+    stopZegar(true);
+    const g = gra, q = biezace();
+    gra.blokada = true;
+    if (!$('modal').hidden) { modalAkcja = null; $('modal').hidden = true; }
+    odswiezKola();
+    $('btn-zatwierdz').hidden = true;
+    odpBtns.forEach(b => b.disabled = true);
+    if (gra.wybrana >= 0 && gra.wybrana !== q.pop) odpBtns[gra.wybrana].classList.add('bledna');
+    odpBtns[q.pop].classList.add('poprawna');
+    dzwiek('zle');
+    Muzyka.przycisz(0.25);
+    pokazToast('Czas minął!', 'Brak odpowiedzi oznacza błędną odpowiedź.');
+    const dalej = () => { if (g === gra) koniec('czas', gwarantowana(gra.nr), q); };
+    if (ust.wyjasnienia) setTimeout(() => { if (g === gra) pokazWyjasnienie('czas', q, dalej); }, 1600);
+    else setTimeout(dalej, 2800);
+  }
+
+  function odswiezKola() {
+    const map = { 'kolo-5050': 'p5050', 'kolo-telefon': 'telefon', 'kolo-publicznosc': 'publ' };
+    Object.keys(map).forEach(id => {
+      const uz = gra.kola[map[id]];
+      $(id).classList.toggle('uzyte', uz);
+      $(id).disabled = uz || gra.blokada;
+    });
+    $('btn-rezygnuj').disabled = gra.blokada;
+  }
+
+  function wybierz(i) {
+    if (!gra || gra.blokada || gra.usuniete.has(i)) return;
+    gra.wybrana = i;
+    odpBtns.forEach((b, j) => b.classList.toggle('wybrana', j === i));
+    $('btn-zatwierdz').hidden = false;
+    dzwiek('klik');
+  }
+
+  function zatwierdz() {
+    if (!gra || gra.blokada || gra.wybrana < 0) return;
+    const g = gra, q = biezace(), wyb = gra.wybrana;
+    stopZegar(true);
+    gra.blokada = true;
+    odswiezKola();
+    $('btn-zatwierdz').hidden = true;
+    odpBtns.forEach(b => b.disabled = true);
+    odpBtns[wyb].classList.add('zatwierdzona');
+    dzwiek('napiecie');
+    Muzyka.przycisz(0.3);
+
+    setTimeout(() => {
+      if (g !== gra) return;
+      const ok = wyb === q.pop;
+      odpBtns[wyb].classList.remove('zatwierdzona');
+      odpBtns[q.pop].classList.add('poprawna');
+      if (!ok) odpBtns[wyb].classList.add('bledna');
+      dzwiek(ok ? 'dobrze' : 'zle');
+
+      const dalej = () => {
+        if (g !== gra) return;
+        if (!ok) return koniec('blad', gwarantowana(gra.nr), q);
+        if (gra.nr === KWOTY.length - 1) return koniec('wygrana', KWOTY[gra.nr]);
+        const wygrana = KWOTY[gra.nr];
+        const prog = PROGI.includes(gra.nr);
+        pokazToast(zl(wygrana), prog ? 'To kwota gwarantowana – nie stracisz jej!' : 'Brawo! Grasz dalej.');
+        setTimeout(() => {
+          if (g !== gra) return;
+          gra.nr++;
+          pokazPytanie();
+        }, 1700);
+      };
+      if (ust.wyjasnienia) setTimeout(() => { if (g === gra) pokazWyjasnienie(ok ? 'dobrze' : 'blad', q, dalej); }, ok ? 900 : 1300);
+      else setTimeout(dalej, ok ? 1500 : 2600);
+    }, 1900);
+  }
+
+  /* ------------------------------------- wyjaśnienie po udzielonej odpowiedzi */
+  function pokazWyjasnienie(typ, q, dalej) {
+    const naglowek = {
+      dobrze: '✅ Dobrze! To poprawna odpowiedź.',
+      blad: '❌ Niestety, to nie jest poprawna odpowiedź.',
+      czas: '⏰ Czas minął – zobacz, jaka była odpowiedź.',
+      rezygnacja: '🏳️ Rezygnacja – zobacz, jaka była odpowiedź.'
+    }[typ];
+    const koniecGry = typ !== 'dobrze' || gra.nr === KWOTY.length - 1;
+    const karta = document.createElement('div');
+    karta.className = 'pomoc-karta wyjasnienie ' + (typ === 'dobrze' ? 'dobrze' : 'zle');
+    karta.innerHTML = '<h3>' + naglowek + '</h3>' +
+      '<p class="pop">Poprawna odpowiedź: <b>' + LITERY[q.pop] + ': ' + esc(q.odp[q.pop].tekst) + '</b></p>' +
+      (q.wyj ? '<p class="tresc">' + esc(q.wyj) + '</p>' : '') +
+      '<div class="dol"><small>lub naciśnij Enter</small><button class="btn-glowny">' + (koniecGry ? 'Zobacz wynik ▶' : 'Dalej ▶') + '</button></div>';
+    $('panel-pomocy').innerHTML = '';
+    $('panel-pomocy').appendChild(karta);
+    let uzyte = false;
+    gra.dalej = () => {
+      if (uzyte) return; uzyte = true;
+      gra.dalej = null;
+      karta.remove();
+      dalej();
+    };
+    const btn = karta.querySelector('button');
+    btn.addEventListener('click', () => gra && gra.dalej && gra.dalej());
+    btn.focus({ preventScroll: true });
+    karta.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+
+  function pokazToast(duza, mala) {
+    $('toast-duza').textContent = duza;
+    $('toast-mala').textContent = mala;
+    $('toast').classList.add('widoczny');
+    setTimeout(() => $('toast').classList.remove('widoczny'), 1500);
+  }
+
+  /* ------------------------------------------------------- koła ratunkowe */
+  function aktywne() { return [0, 1, 2, 3].filter(i => !gra.usuniete.has(i)); }
+
+  function kolo5050() {
+    if (gra.kola.p5050 || gra.blokada) return;
+    gra.kola.p5050 = true;
+    const q = biezace();
+    const doUsuniecia = tasuj(aktywne().filter(i => i !== q.pop)).slice(0, 2);
+    doUsuniecia.forEach(i => {
+      gra.usuniete.add(i);
+      odpBtns[i].classList.add('usunieta');
+      odpBtns[i].classList.remove('wybrana');
+      odpBtns[i].disabled = true;
+      if (gra.wybrana === i) { gra.wybrana = -1; $('btn-zatwierdz').hidden = true; }
+    });
+    dzwiek('kolo');
+    odswiezKola();
+  }
+
+  function koloTelefon() {
+    if (gra.kola.telefon || gra.blokada) return;
+    gra.kola.telefon = true;
+    dzwiek('kolo');
+    odswiezKola();
+    const g = gra, q = biezace(), lvl = q.poziom;
+    const trafnosc = [0, 0.93, 0.72, 0.5][lvl];
+    const zle = aktywne().filter(i => i !== q.pop);
+    const trafi = !zle.length || Math.random() < trafnosc;
+    const odp = trafi ? q.pop : losuj(zle);
+    let pewnosc = trafi ? 100 - (lvl - 1) * 15 - Math.random() * 22 : 30 + Math.random() * 35;
+    pewnosc = Math.max(20, Math.min(100, Math.round(pewnosc / 5) * 5));
+    const L = LITERY[odp];
+    let wypowiedz;
+    if (pewnosc >= 90) wypowiedz = 'Znam to! To na pewno odpowiedź ' + L + '.';
+    else if (pewnosc >= 65) wypowiedz = 'Myślę, że to ' + L + '. Pewność – jakieś ' + pewnosc + '%.';
+    else wypowiedz = 'Trudne pytanie… Najbardziej pasuje mi ' + L + ', ale pewność to najwyżej ' + pewnosc + '%.';
+
+    const karta = document.createElement('div');
+    karta.className = 'pomoc-karta';
+    karta.innerHTML = '<h3>📞 Telefon do przyjaciela – dzwonisz do: <b>' + esc(losuj(PRZYJACIELE)) + '</b></h3>' +
+      '<div class="dymek"><span class="kropki"><span></span><span></span><span></span></span></div>';
+    $('panel-pomocy').appendChild(karta);
+    setTimeout(() => {
+      if (g !== gra) return;
+      karta.querySelector('.dymek').textContent = '„' + wypowiedz + '”';
+    }, 2600);
+  }
+
+  function koloPubl() {
+    if (gra.kola.publ || gra.blokada) return;
+    gra.kola.publ = true;
+    dzwiek('kolo');
+    odswiezKola();
+    const q = biezace(), lvl = q.poziom, akt = aktywne();
+    const trafnosc = [0, 0.92, 0.7, 0.48][lvl];
+    const zle = akt.filter(i => i !== q.pop);
+    const faworyt = (!zle.length || Math.random() < trafnosc) ? q.pop : losuj(zle);
+    const sila = [0, 60, 32, 20][lvl];
+    const wagi = [0, 0, 0, 0];
+    akt.forEach(i => { wagi[i] = 4 + Math.random() * 18 + (i === faworyt ? sila + Math.random() * 18 : 0); });
+    const suma = wagi.reduce((a, b) => a + b, 0);
+    const proc = wagi.map(w => Math.round(w / suma * 100));
+    proc[faworyt] += 100 - proc.reduce((a, b) => a + b, 0);   // suma = 100%
+
+    const karta = document.createElement('div');
+    karta.className = 'pomoc-karta';
+    karta.innerHTML = '<h3>👥 Pytanie do publiczności</h3><div class="slupki">' +
+      proc.map((p, i) => '<div class="slupek"><div class="wartosc">' + p + '%</div><div class="belka" data-h="' + p + '"></div><div class="lit">' + LITERY[i] + '</div></div>').join('') +
+      '</div>';
+    $('panel-pomocy').appendChild(karta);
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      karta.querySelectorAll('.belka').forEach(b => { b.style.height = Math.max(1, b.dataset.h * 0.85) + '%'; });
+    }));
+  }
+
+  /* --------------------------------------------------- rezygnacja i koniec */
+  function pytaj(tekst, akcja, tak, nie) {
+    $('modal-tekst').innerHTML = tekst;
+    $('modal-tak').textContent = tak || 'Tak';
+    $('modal-nie').textContent = nie || 'Nie, gram dalej';
+    modalAkcja = akcja;
+    $('modal').hidden = false;
+    $('modal-tak').focus();
+  }
+  function zamknijModal(potwierdz) {
+    $('modal').hidden = true;
+    const a = modalAkcja; modalAkcja = null;
+    if (potwierdz && a) a();
+  }
+
+  function rezygnuj() {
+    if (!gra || gra.blokada) return;
+    const kwota = gra.nr > 0 ? KWOTY[gra.nr - 1] : 0;
+    pytaj('Czy na pewno chcesz zakończyć grę i zabrać <b>' + zl(kwota) + '</b>?', () => {
+      if (!gra || gra.blokada) return;
+      const g = gra, q = biezace();
+      stopZegar(true);
+      gra.blokada = true;
+      odswiezKola();
+      $('btn-zatwierdz').hidden = true;
+      odpBtns.forEach(b => { b.disabled = true; b.classList.remove('wybrana'); });
+      odpBtns[q.pop].classList.add('poprawna');
+      Muzyka.przycisz(0.3);
+      const dalej = () => { if (g === gra) koniec('rezygnacja', kwota, q); };
+      if (ust.wyjasnienia) setTimeout(() => { if (g === gra) pokazWyjasnienie('rezygnacja', q, dalej); }, 900);
+      else setTimeout(dalej, 2200);
+    });
+  }
+
+  function koniec(typ, kwota, q) {
+    stopZegar(false);
+    Muzyka.zatrzymaj(typ === 'wygrana' ? 0.4 : 2.5);
+    const nag = {
+      wygrana: '🏆 MILIONER! Gratulacje, ' + gra.imie + '!',
+      blad: 'Niestety, to błędna odpowiedź',
+      czas: '⏰ Czas minął – odpowiedź uznana za błędną',
+      rezygnacja: 'Koniec gry – decyzja o rezygnacji'
+    }[typ];
+    $('wynik-naglowek').textContent = nag;
+    $('wynik-kwota').textContent = zl(kwota);
+    let opis = '';
+    if (typ === 'wygrana') opis = 'Odpowiedziałeś(-aś) poprawnie na wszystkie 15 pytań z tematu <b>' + esc(gra.temat.nazwa) + '</b>!';
+    else {
+      opis = 'Poprawna odpowiedź na pytanie <b>„' + esc(q.tresc) + '”</b> to <b>' + LITERY[q.pop] + ': ' + esc(q.odp[q.pop].tekst) + '</b>.';
+      if (q.wyj && ust.wyjasnienia) opis += '<br>💡 ' + esc(q.wyj);
+      if (typ === 'blad' || typ === 'czas') opis += '<br>Gra zakończyła się na pytaniu nr ' + (gra.nr + 1) + '.';
+    }
+    $('wynik-opis').innerHTML = opis;
+
+    const wynik = {
+      id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7),
+      imie: gra.imie, kwota, temat: gra.temat.nazwa,
+      czas: Math.round(gra.czasLaczny), data: new Date().toISOString()
+    };
+    const miejsce = dodajWynik(wynik);
+    $('wynik-miejsce').textContent = miejsce >= 0
+      ? (miejsce === 0 && kwota > 0 ? '🥇 Nowy rekord! 1. miejsce w TOP 10!' : 'Wynik zajął ' + (miejsce + 1) + '. miejsce w TOP 10!')
+      : 'Tym razem wynik nie zmieścił się w TOP 10.';
+    renderTop('top-koniec', wynik.id);
+    renderTop('top-start');
+    pokazEkran('ekran-koniec');
+    if (typ === 'wygrana') { dzwiek('wygrana'); konfetti(); }
+  }
+
+  function konfetti() {
+    const kolory = ['#f6c445', '#ff9a1f', '#ffffff', '#6f7fd6', '#2fbf5b', '#e24a4a'];
+    for (let i = 0; i < 140; i++) {
+      const d = document.createElement('div');
+      d.className = 'konf';
+      d.style.left = Math.random() * 100 + 'vw';
+      d.style.background = losuj(kolory);
+      d.style.animationDuration = (3 + Math.random() * 3) + 's';
+      d.style.animationDelay = (Math.random() * 1.5) + 's';
+      d.style.transform = 'rotate(' + Math.random() * 360 + 'deg)';
+      document.body.appendChild(d);
+      setTimeout(() => d.remove(), 8000);
+    }
+  }
+
+  /* -------------------------------------------------------------- zdarzenia */
+  $('btn-start').addEventListener('click', startGry);
+  $('btn-ponownie').addEventListener('click', startGry);
+  $('btn-menu').addEventListener('click', () => { stopZegar(false); Muzyka.zatrzymaj(0.5); gra = null; pokazEkran('ekran-start'); });
+  $('btn-wyczysc').addEventListener('click', () => {
+    pytaj('Czy na pewno usunąć wszystkie wyniki z listy TOP 10? Tej operacji nie można cofnąć.', () => {
+      pamiec.usun(KLUCZ_WYNIKI);
+      renderTop('top-start');
+    }, 'Tak, usuń', 'Anuluj');
+  });
+  odpBtns.forEach((b, i) => b.addEventListener('click', () => wybierz(i)));
+  $('btn-zatwierdz').addEventListener('click', zatwierdz);
+  $('kolo-5050').addEventListener('click', kolo5050);
+  $('kolo-telefon').addEventListener('click', koloTelefon);
+  $('kolo-publicznosc').addEventListener('click', koloPubl);
+  $('btn-rezygnuj').addEventListener('click', rezygnuj);
+  $('modal-tak').addEventListener('click', () => zamknijModal(true));
+  $('modal-nie').addEventListener('click', () => zamknijModal(false));
+  $('btn-dzwiek').addEventListener('click', () => {
+    dzwiekWl = !dzwiekWl;
+    $('btn-dzwiek').textContent = dzwiekWl ? '🔊' : '🔇';
+    if (dzwiekWl) dzwiek('klik');
+  });
+  $('btn-dzwiek').textContent = dzwiekWl ? '🔊' : '🔇';
+  $('btn-muzyka').addEventListener('click', () => {
+    const wl = Muzyka.przelacz();
+    $('btn-muzyka').classList.toggle('wyl', !wl);
+    if (!wl) Muzyka.zatrzymaj(0.4);
+    else if (gra && $('ekran-gra').classList.contains('aktywny')) {
+      Muzyka.start(gra.styl);
+      Muzyka.poziom(biezace().poziom);
+    }
+  });
+  $('btn-muzyka').classList.toggle('wyl', !Muzyka.wlaczona());
+
+  document.addEventListener('keydown', e => {
+    if (!$('modal').hidden) {
+      if (e.key === 'Escape') zamknijModal(false);
+      return;
+    }
+    if (!$('ekran-gra').classList.contains('aktywny') || !gra) return;
+    const k = e.key.toUpperCase();
+    const i = LITERY.indexOf(k);
+    if (i >= 0 && e.key.length === 1) { wybierz(i); e.preventDefault(); }
+    else if (e.key === 'Enter') { if (gra.dalej) gra.dalej(); else zatwierdz(); e.preventDefault(); }
+  });
+
+  initStart();
+})();
+</script>
+</body>
+</html>
