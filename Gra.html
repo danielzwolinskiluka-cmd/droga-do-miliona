@@ -279,6 +279,36 @@
     .odpowiedzi { grid-template-columns: 1fr; }
     .scena { min-height: 120px; }
   }
+
+  /* ---------- Telefony: cała plansza mieści się na ekranie bez przewijania ---------- */
+  @media (max-width: 600px) {
+    #ekran-gra { padding: .6rem .5rem; }
+    .gra-glowna { gap: .55rem; }
+    .pasek { gap: .5rem; justify-content: space-between; }
+    .kola { gap: .45rem; }
+    .kolo { width: 62px; height: 42px; font-size: .9rem; }
+    .kolo svg { width: 22px; height: 22px; }
+    .zegar { width: 50px; height: 50px; }
+    .zegar span { font-size: 1.1rem; }
+    .pasek-prawo { width: 100%; justify-content: space-between; gap: .4rem; }
+    .temat-plakietka { display: none; }
+    .btn-ikona { width: 36px; height: 36px; font-size: 1rem; }
+    #btn-rezygnuj { margin-left: auto; font-size: .82rem; padding: .5em 1em; }
+    .scena { min-height: 0; flex: none; }
+    #panel-pomocy { gap: .6rem; }
+    .pomoc-karta { min-width: 0; width: 100%; padding: .7rem .9rem; }
+    .slupki { height: 110px; justify-content: center; }
+    .pytanie-info { font-size: .85rem; }
+    .ksztalt { clip-path: polygon(16px 0, calc(100% - 16px) 0, 100% 50%, calc(100% - 16px) 100%, 16px 100%, 0 50%); }
+    .pytanie > div { min-height: 76px; padding: .6rem 1.6rem; font-size: 1.05rem; }
+    .odpowiedzi { gap: .45rem; }
+    .odp > div { min-height: 48px; padding: .4rem 1.5rem; font-size: 1rem; }
+    #btn-zatwierdz { font-size: 1rem; padding: .7em 1.6em; }
+  }
+  /* ekrany dotykowe (telefon, tablet): bez podpowiedzi o klawiaturze */
+  @media (hover: none) and (pointer: coarse) {
+    .skroty, .wyjasnienie .dol small { display: none; }
+  }
 </style>
 </head>
 <body>
