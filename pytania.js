@@ -1723,139 +1723,11 @@ W: Dewiza Hogwartu znaczy „Nie łaskocz śpiącego smoka”. To żartobliwa ra
 TEMAT: Harry Potter – filmy (wersja polska)
 MUZYKA: magia
 
-# Pytania o osiem filmów o Harrym Potterze: aktorzy, twórcy, sceny z filmów,
-# miejsca zdjęć oraz polskie tytuły i nazwy z polskiej wersji filmów.
+# Pytania o to, co dzieje się w ośmiu filmach o Harrym Potterze: sceny, postacie,
+# zaklęcia i stworzenia, z nazwami z polskiej wersji filmów. Bez pytań o aktorów.
 
 # ================================== POZIOM 1 – pytania 1–5 (do 1 000 zł)
 POZIOM: 1
-
-P: Który aktor zagrał Harry'ego Pottera we wszystkich filmach?
-A: Elijah Wood
-B: Rupert Grint
-C: Daniel Radcliffe
-D: Tom Holland
-POPRAWNA: C
-W: Daniel Radcliffe grał Harry'ego od pierwszego do ostatniego filmu, czyli przez dziesięć lat. Gdy dostał rolę, miał 11 lat.
-
-P: Która aktorka zagrała Hermionę Granger?
-A: Bonnie Wright
-B: Emma Stone
-C: Keira Knightley
-D: Emma Watson
-POPRAWNA: D
-W: Hermionę zagrała Emma Watson. Bonnie Wright to filmowa Ginny Weasley.
-
-P: Który aktor zagrał Rona Weasleya?
-A: Tom Felton
-B: Rupert Grint
-C: Matthew Lewis
-D: James Phelps
-POPRAWNA: B
-W: Rona zagrał rudowłosy Rupert Grint. Tom Felton grał Draco Malfoya, a Matthew Lewis – Neville'a.
-
-P: Ile filmów liczy główna seria o Harrym Potterze?
-A: Osiem
-B: Sześć
-C: Dziewięć
-D: Siedem
-POPRAWNA: A
-W: Książek jest siedem, ale filmów osiem. Ostatni tom, „Insygnia Śmierci”, podzielono na dwie części.
-
-P: Jak brzmi polski tytuł pierwszego filmu o Harrym Potterze?
-A: Harry Potter i Kamień Filozoficzny
-B: Harry Potter i Komnata Tajemnic
-C: Harry Potter i Czara Ognia
-D: Harry Potter i początek magii
-POPRAWNA: A
-W: Pierwszy film to „Harry Potter i Kamień Filozoficzny”. Tak samo jak pierwsza książka.
-
-P: W którym roku miał premierę pierwszy film o Harrym Potterze?
-A: 1997
-B: 1999
-C: 2005
-D: 2001
-POPRAWNA: D
-W: „Kamień Filozoficzny” trafił do kin w 2001 roku. Książka ukazała się wcześniej, w 1997 roku.
-
-P: Jak brzmi tytuł ostatniego filmu z serii?
-A: Harry Potter i Zakon Feniksa
-B: Harry Potter i Książę Półkrwi
-C: Harry Potter i Insygnia Śmierci: część II
-D: Harry Potter i Przeklęte Dziecko
-POPRAWNA: C
-W: Seria kończy się filmem „Harry Potter i Insygnia Śmierci: część II” z 2011 roku. Pokazuje bitwę o Hogwart.
-
-P: Którą książkę podzielono na dwa filmy?
-A: Czarę Ognia
-B: Insygnia Śmierci
-C: Zakon Feniksa
-D: Kamień Filozoficzny
-POPRAWNA: B
-W: „Insygnia Śmierci” były tak bogate w wydarzenia, że nakręcono z nich dwa filmy. Część I weszła w 2010 roku, a część II w 2011.
-
-P: Która wytwórnia filmowa wyprodukowała filmy o Harrym Potterze?
-A: Warner Bros.
-B: Universal
-C: Disney
-D: Paramount
-POPRAWNA: A
-W: Wszystkie filmy wyprodukowała wytwórnia Warner Bros. Pod Londynem działa jej studio, w którym można zwiedzać plany filmowe.
-
-P: Który aktor zagrał Draco Malfoya?
-A: Robert Pattinson
-B: Tom Felton
-C: Daniel Radcliffe
-D: Harry Melling
-POPRAWNA: B
-W: Draco Malfoya zagrał Tom Felton. Do roli farbował włosy na platynowy blond.
-
-P: Który aktor zagrał olbrzymiego gajowego Hagrida?
-A: Brendan Gleeson
-B: Michael Gambon
-C: Robbie Coltrane
-D: Richard Griffiths
-POPRAWNA: C
-W: Hagrida zagrał szkocki aktor Robbie Coltrane. Żeby wyglądał na olbrzyma, używano dublera, specjalnych kostiumów i sztuczek z perspektywą.
-
-P: Który aktor zagrał profesora Severusa Snape'a?
-A: Gary Oldman
-B: Ralph Fiennes
-C: Jason Isaacs
-D: Alan Rickman
-POPRAWNA: D
-W: Snape'a zagrał Alan Rickman. Jako jeden z nielicznych wcześniej od J.K. Rowling poznał tajemnicę tej postaci.
-
-P: Który aktor zagrał Lorda Voldemorta po jego odrodzeniu?
-A: David Thewlis
-B: Alan Rickman
-C: Jason Isaacs
-D: Ralph Fiennes
-POPRAWNA: D
-W: Od „Czary Ognia” Voldemorta grał Ralph Fiennes. Do roli usunięto mu cyfrowo nos i ucharakteryzowano go na bladego jak trup.
-
-P: Która aktorka zagrała profesor Minerwę McGonagall?
-A: Emma Thompson
-B: Julie Walters
-C: Maggie Smith
-D: Imelda Staunton
-POPRAWNA: C
-W: Profesor McGonagall zagrała Maggie Smith, jedna z najbardziej znanych brytyjskich aktorek. Emma Thompson grała profesor Trelawney.
-
-P: Która aktorka zagrała Bellatriks Lestrange?
-A: Helena Bonham Carter
-B: Emma Thompson
-C: Fiona Shaw
-D: Miranda Richardson
-POPRAWNA: A
-W: Szaloną Bellatriks zagrała Helena Bonham Carter. Pierwszy raz pojawiła się w „Zakonie Feniksa”.
-
-P: Jak nazywa się słynny motyw muzyczny, który rozbrzmiewa we wszystkich filmach o Harrym Potterze?
-A: Marsz Gryffindoru
-B: Motyw Hedwigi
-C: Walc Hogwartu
-D: Pieśń Feniksa
-POPRAWNA: B
-W: Najbardziej znana melodia serii to „Hedwig's Theme”, czyli Motyw Hedwigi. Skomponował go John Williams do pierwszego filmu.
 
 P: Jaki kolor ma lokomotywa Ekspresu Hogwart w filmach?
 A: Czarny
@@ -1865,100 +1737,84 @@ D: Niebieski
 POPRAWNA: C
 W: Ekspres Hogwart to czerwona lokomotywa parowa z czerwonymi wagonami. Na planie grała ją prawdziwa, odrestaurowana lokomotywa.
 
-P: Który aktor zagrał Syriusza Blacka?
-A: David Thewlis
-B: Timothy Spall
-C: Jason Isaacs
-D: Gary Oldman
-POPRAWNA: D
-W: Syriusza Blacka zagrał Gary Oldman. Pojawia się od filmu „Harry Potter i więzień Azkabanu”.
-
-P: Który aktor, później gwiazda „Zmierzchu”, zagrał Cedrika Diggory'ego?
-A: Daniel Radcliffe
-B: Robert Pattinson
-C: Eddie Redmayne
-D: Tom Felton
-POPRAWNA: B
-W: Cedrika Diggory'ego w „Czarze Ognia” zagrał Robert Pattinson. Kilka lat później zasłynął rolą wampira Edwarda w „Zmierzchu”.
-
 P: Z jakim zwierzęciem rozmawia Harry w zoo na początku pierwszego filmu?
-A: Z wężem
+A: Z gorylem
 B: Z sową
 C: Z lwem
-D: Z gorylem
-POPRAWNA: A
+D: Z wężem
+POPRAWNA: D
 W: W zoo Harry rozmawia z wielkim wężem. To pierwszy znak, że zna mowę węży, choć jeszcze o tym nie wie.
 
 P: Kto zostaje uwięziony w terrarium węża w zoo, gdy znika szyba?
 A: Wuj Vernon
-B: Ciotka Petunia
-C: Dudley
+B: Dudley
+C: Ciotka Petunia
 D: Piers, kolega Dudleya
-POPRAWNA: C
+POPRAWNA: B
 W: Szyba znika, gdy Dudley opiera się o terrarium. Dudley wpada do wody, wąż ucieka, a szyba pojawia się z powrotem i zamyka go w środku.
 
 P: Którędy w pierwszym filmie wpadają do domu Dursleyów setki listów z Hogwartu?
-A: Przez komin w dachu
-B: Przez kominek
+A: Przez kominek
+B: Przez komin w dachu
 C: Przez okno w piwnicy
 D: Przez skrzynkę na mleko
-POPRAWNA: B
+POPRAWNA: A
 W: Wuj Vernon zabija deskami skrzynkę na listy. Wtedy listy z Hogwartu wlatują przez kominek i zasypują cały salon.
 
 P: Kto wyważa drzwi chatki na skale i mówi Harry'emu: „Jesteś czarodziejem”?
-A: Hagrid
+A: Syriusz Black
 B: Profesor McGonagall
 C: Profesor Dumbledore
-D: Syriusz Black
-POPRAWNA: A
+D: Hagrid
+POPRAWNA: D
 W: Hagrid odnajduje Harry'ego w chatce na skale, w której ukrył się wuj Vernon. Wyjawia mu, że jest czarodziejem i zaprasza go do Hogwartu.
 
 P: Co wyrasta Dudleyowi po zaklęciu Hagrida w chatce na skale?
 A: Ośle uszy
-B: Kocie wąsy
+B: Świński ogonek
 C: Rogi
-D: Świński ogonek
-POPRAWNA: D
+D: Kocie wąsy
+POPRAWNA: B
 W: Dudley zjada urodzinowy tort Harry'ego, a zdenerwowany Hagrid wyczarowuje mu świński ogonek. Dudley ucieka z krzykiem, trzymając się za spodnie.
 
 P: Jak Harry dostaje się na peron dziewięć i trzy czwarte?
 A: Wsiada do windy w dworcowej kawiarni
 B: Teleportuje się z Hagridem
-C: Stuka różdżką w automat z biletami
-D: Przebiega przez ścianę między peronami 9 i 10
-POPRAWNA: D
+C: Przebiega przez ścianę między peronami 9 i 10
+D: Stuka różdżką w automat z biletami
+POPRAWNA: C
 W: Pani Weasley tłumaczy Harry'emu, żeby śmiało przebiegł przez barierkę między peronami 9 i 10. Za ścianą czeka Ekspres Hogwart.
 
 P: Co ucieka Harry'emu przez okno pociągu, gdy otwiera słodycze kupione w Ekspresie Hogwart?
-A: Fasolka Wszystkich Smaków
-B: Czekoladowa Żaba
+A: Czekoladowa Żaba
+B: Fasolka Wszystkich Smaków
 C: Lukrecjowa różdżka
 D: Kociołkowy biszkopt
-POPRAWNA: B
+POPRAWNA: A
 W: Czekoladowa Żaba wyskakuje z pudełka i odskakuje przez okno pociągu. Harry'emu zostaje karta z Dumbledore'em.
 
 P: Czym pierwszoroczni po raz pierwszy przypływają do zamku Hogwart?
-A: Łódkami przez jezioro
-B: Statkiem
+A: Statkiem
+B: Łódkami przez jezioro
 C: Promem
 D: Tratwą
-POPRAWNA: A
+POPRAWNA: B
 W: Pierwszoroczni płyną z Hagridem łódkami przez jezioro. Wtedy po raz pierwszy widzą oświetlony zamek.
 
 P: O co prosi Harry Tiarę Przydziału podczas ceremonii?
-A: Żeby trafił do Ravenclawu
+A: Żeby nie trafił do Slytherinu
 B: Żeby trafił do tego samego domu co Malfoy
-C: Żeby nie trafił do Slytherinu
+C: Żeby trafił do Ravenclawu
 D: Żeby mógł wrócić do domu
-POPRAWNA: C
+POPRAWNA: A
 W: Harry powtarza w myślach: „Byle nie Slytherin”. Tiara słucha i przydziela go do Gryffindoru.
 
 P: Kto poprawia Rona, mówiąc: „To jest Levi-o-sa, a nie Levio-sa”?
-A: Hermiona
+A: Harry
 B: Profesor Flitwick
-C: Harry
+C: Hermiona
 D: Neville
-POPRAWNA: A
+POPRAWNA: C
 W: Na lekcji zaklęć Hermiona poprawia wymowę Rona i sama unosi piórko. Ron obraża się, mówiąc, że nikt jej nie lubi.
 
 P: Z jakim potworem walczą Harry i Ron w łazience w noc Halloween w pierwszym filmie?
@@ -1971,50 +1827,50 @@ W: Do szkoły wdziera się górski troll i trafia do łazienki, w której jest H
 
 P: Co Malfoy zabiera Neville'owi na pierwszej lekcji latania?
 A: Ropuchę
-B: Przypominajkę
-C: Różdżkę
+B: Różdżkę
+C: Przypominajkę
 D: Pamiętnik
-POPRAWNA: B
+POPRAWNA: C
 W: Malfoy zabiera Przypominajkę, szklaną kulkę od babci Neville'a. Harry goni go na miotle i łapie kulkę w locie, a McGonagall widzi jego talent.
 
 P: W jaki sposób Harry łapie znicz w swoim pierwszym meczu quidditcha w filmie?
 A: Ręką w rękawicy
-B: W siatkę
-C: Ustami – prawie go połyka
+B: Ustami – prawie go połyka
+C: W siatkę
 D: Różdżką
-POPRAWNA: C
+POPRAWNA: B
 W: Harry spada z miotły i prawie połyka znicz. Wyjmuje go z ust i Gryffindor wygrywa mecz.
 
 P: Czym Hagrid przywozi małego Harry'ego na Privet Drive na samym początku pierwszego filmu?
-A: Latającym samochodem
-B: Latającym motocyklem
+A: Latającym motocyklem
+B: Latającym samochodem
 C: Na hipogryfie
 D: Błędnym Rycerzem
-POPRAWNA: B
+POPRAWNA: A
 W: Hagrid przylatuje motocyklem, który pożyczył od Syriusza Blacka. Dumbledore i McGonagall zostawiają niemowlę pod drzwiami Dursleyów.
 
 P: Który dom zdobywa Puchar Domów na końcu pierwszego filmu?
-A: Gryffindor
+A: Slytherin
 B: Ravenclaw
 C: Hufflepuff
-D: Slytherin
-POPRAWNA: A
+D: Gryffindor
+POPRAWNA: D
 W: Dumbledore przyznaje w ostatniej chwili dodatkowe punkty Harry'emu, Ronowi, Hermionie i Neville'owi. Dzięki temu Gryffindor wyprzedza Slytherin.
 
 P: Jakie barwy ma dom Gryffindor?
-A: Zielono-srebrne
+A: Czerwono-złote
 B: Żółto-czarne
-C: Czerwono-złote
+C: Zielono-srebrne
 D: Niebiesko-białe
-POPRAWNA: C
+POPRAWNA: A
 W: Gryfoni noszą szaliki i krawaty w kolorach czerwieni i złota. Te barwy pasują do lwa, symbolu odwagi.
 
 P: Jakie barwy ma dom Slytherin?
 A: Żółto-czarne
 B: Czerwono-złote
-C: Fioletowo-czarne
-D: Zielono-srebrne
-POPRAWNA: D
+C: Zielono-srebrne
+D: Fioletowo-czarne
+POPRAWNA: C
 W: Ślizgoni noszą barwy zieleni i srebra. Ich symbolem jest wąż.
 
 P: W którym filmie po raz pierwszy pojawia się skrzat Zgredek?
@@ -2034,27 +1890,27 @@ POPRAWNA: B
 W: Wyjec to list, który sam wykrzykuje swoją treść. Pani Weasley krzyczy w nim na Rona za zabranie latającego samochodu.
 
 P: Co dzieje się z Ronem, gdy jego złamana różdżka odbija zaklęcie wymierzone w Malfoya?
-A: Zaczyna wymiotować ślimakami
+A: Rosną mu długie włosy
 B: Zamienia się w szczura
 C: Zasypia na trzy dni
-D: Rosną mu długie włosy
-POPRAWNA: A
+D: Zaczyna wymiotować ślimakami
+POPRAWNA: D
 W: Różdżka Rona jest sklejona taśmą po wypadku samochodu. Zaklęcie trafia więc w niego, a nie w Malfoya, i Ron wymiotuje ślimakami.
 
 P: Czego najbardziej boi się Ron Weasley?
 A: Węży
-B: Ciemności
-C: Pająków
+B: Pająków
+C: Ciemności
 D: Wysokości
-POPRAWNA: C
+POPRAWNA: B
 W: Ron panicznie boi się pająków. W „Komnacie Tajemnic” musi iść z Harrym za pająkami do Zakazanego Lasu.
 
 P: Co profesor Lockhart przez przypadek robi z ręką Harry'ego po meczu quidditcha?
 A: Zamienia ją w łapę
 B: Pokrywa ją piórami
-C: Wydłuża ją dwa razy
-D: Usuwa z niej wszystkie kości
-POPRAWNA: D
+C: Usuwa z niej wszystkie kości
+D: Wydłuża ją dwa razy
+POPRAWNA: C
 W: Lockhart chce wyleczyć złamaną rękę, ale zamiast tego usuwa z niej wszystkie kości. Pani Pomfrey musi je odbudować eliksirem Szkiele-Wzro.
 
 P: Jakie krzyczące rośliny przesadzają uczniowie w nausznikach w drugim filmie?
@@ -2067,122 +1923,122 @@ W: Krzyk mandragory może ogłuszyć, dlatego uczniowie noszą nauszniki. Z dojr
 
 P: W kogo zmieniają się Harry i Ron po wypiciu eliksiru wielosokowego w drugim filmie?
 A: W Freda i George'a
-B: W Crabbe'a i Goyle'a
+B: W Lockharta i Filcha
 C: W Percy'ego i Olivera
-D: W Lockharta i Filcha
-POPRAWNA: B
+D: W Crabbe'a i Goyle'a
+POPRAWNA: D
 W: Harry i Ron zmieniają się w Crabbe'a i Goyle'a. Chcą wypytać Malfoya o dziedzica Slytherina.
 
 P: Co ratuje Harry'ego i Rona przed pająkami w Zakazanym Lesie w drugim filmie?
 A: Hardodziob
-B: Fawkes
-C: Latający samochód Weasleyów
+B: Latający samochód Weasleyów
+C: Fawkes
 D: Hagrid na motocyklu
-POPRAWNA: C
+POPRAWNA: B
 W: Samochód, który zdziczał w Zakazanym Lesie, nagle przyjeżdża i zabiera chłopców spośród pająków Aragoga.
 
 P: Jaki przedmiot Harry znajduje zalany wodą w łazience Jęczącej Marty?
-A: Złote jajo
+A: Pamiętnik Toma Riddle'a
 B: Mapę Huncwotów
 C: Różdżkę Ginny
-D: Pamiętnik Toma Riddle'a
-POPRAWNA: D
+D: Złote jajo
+POPRAWNA: A
 W: Harry znajduje czarny pamiętnik Toma Riddle'a. Pamiętnik pokazuje mu wspomnienie sprzed 50 lat.
 
 P: Kogo z przyjaciół Harry'ego bazyliszek petryfikuje w drugim filmie?
 A: Rona
-B: Hermionę
-C: Neville'a
+B: Neville'a
+C: Hermionę
 D: Lunę
-POPRAWNA: B
+POPRAWNA: C
 W: Hermiona zostaje spetryfikowana. W dłoni ściska kartkę o bazyliszku i dzięki niej Harry i Ron rozwiązują zagadkę.
 
 P: Co Harry przez przypadek robi ciotce Marge na początku trzeciego filmu?
-A: Nadmuchuje ją jak balon
+A: Sprawia, że znika
 B: Zamienia ją w psa
 C: Zamyka ją w szafie
-D: Sprawia, że znika
-POPRAWNA: A
+D: Nadmuchuje ją jak balon
+POPRAWNA: D
 W: Ciotka Marge obraża rodziców Harry'ego, a jego złość wywołuje magię. Ciotka nadyma się jak balon i odlatuje nad domami.
 
 P: Jak nazywa się fioletowy piętrowy autobus dla czarodziejów w potrzebie?
-A: Szalony Kierowca
+A: Błędny Rycerz
 B: Nocny Lotnik
-C: Błędny Rycerz
+C: Szalony Kierowca
 D: Ekspres Pokątny
-POPRAWNA: C
+POPRAWNA: A
 W: Błędny Rycerz zabiera zagubionych czarodziejów i pędzi przez Londyn, a samochody i latarnie same mu ustępują.
 
 P: Co robi Hermiona Malfoyowi w trzecim filmie, gdy ten szydzi z Hardodzioba?
-A: Uderza go pięścią w twarz
-B: Zamienia go w ropuchę
+A: Zamienia go w ropuchę
+B: Uderza go pięścią w twarz
 C: Wylewa na niego eliksir
 D: Zgłasza go do dyrektora
-POPRAWNA: A
+POPRAWNA: B
 W: Hermiona wymierza Malfoyowi cios pięścią w nos. W książce dawała mu policzek, więc w filmie jest mocniej.
 
 P: Co Lupin daje Harry'emu po spotkaniu z dementorem w pociągu?
 A: Eliksir pieprzowy
 B: Kremowe piwo
-C: Herbatę z miodem
-D: Czekoladę
-POPRAWNA: D
+C: Czekoladę
+D: Herbatę z miodem
+POPRAWNA: C
 W: Profesor Lupin radzi zjeść czekoladę, bo pomaga dojść do siebie po spotkaniu z dementorem.
 
 P: Na jakim stworzeniu Harry lata nad jeziorem w trzecim filmie?
-A: Na smoku
-B: Na hipogryfie Hardodziobie
+A: Na hipogryfie Hardodziobie
+B: Na smoku
 C: Na testralu
 D: Na feniksie
-POPRAWNA: B
+POPRAWNA: A
 W: Harry leci na hipogryfie Hardodziobie, ślizgając się dłonią po tafli jeziora. To jedna z najpiękniejszych scen trzeciego filmu.
 
 P: Jakim zaklęciem ośmiesza się bogina?
 A: Expelliarmus
 B: Lumos
-C: Riddikulus
-D: Obliviate
-POPRAWNA: C
+C: Obliviate
+D: Riddikulus
+POPRAWNA: D
 W: Riddikulus zamienia bogina w coś śmiesznego, a śmiech go pokonuje. Bogin przybiera postać tego, czego najbardziej się boimy.
 
 P: Kto jest tytułowym więźniem Azkabanu w trzecim filmie?
 A: Peter Pettigrew
 B: Lucjusz Malfoy
-C: Rubeus Hagrid
-D: Syriusz Black
-POPRAWNA: D
+C: Syriusz Black
+D: Rubeus Hagrid
+POPRAWNA: C
 W: Syriusz Black ucieka z Azkabanu jako pierwszy w historii. Wszyscy myślą, że chce zabić Harry'ego, a naprawdę jest jego ojcem chrzestnym.
 
 P: Jaką miotłę dostaje Harry od Syriusza na końcu trzeciego filmu?
 A: Nimbus 2001
-B: Kometę 260
-C: Błyskawicę
+B: Błyskawicę
+C: Kometę 260
 D: Zmiatacz 7
-POPRAWNA: C
+POPRAWNA: B
 W: Pod koniec filmu Harry dostaje Błyskawicę, najszybszą miotłę na świecie. Tak brzmi polska nazwa miotły Firebolt.
 
 P: Dzięki czemu Harry i Hermiona cofają się w czasie, by ocalić Hardodzioba i Syriusza?
 A: Dzięki Myślodsiewni
-B: Dzięki Zmieniaczowi Czasu
+B: Dzięki Kamieniowi Wskrzeszenia
 C: Dzięki zaklęciu Dumbledore'a
-D: Dzięki Kamieniowi Wskrzeszenia
-POPRAWNA: B
+D: Dzięki Zmieniaczowi Czasu
+POPRAWNA: D
 W: Hermiona dostała Zmieniacz Czasu, żeby chodzić na więcej lekcji. Gdy obrócą klepsydrę, cofają się o trzy godziny.
 
 P: Czym przypływają do Hogwartu uczniowie Durmstrangu w czwartym filmie?
-A: Statkiem wynurzającym się z jeziora
-B: Łodziami podwodnymi
+A: Łodziami podwodnymi
+B: Statkiem wynurzającym się z jeziora
 C: Latającym powozem
 D: Ekspresem
-POPRAWNA: A
+POPRAWNA: B
 W: Uczniowie Durmstrangu przypływają statkiem, który wynurza się spod wody. Beauxbatons przylatują powozem ciągniętym przez skrzydlate konie.
 
 P: Jaki znak pojawia się na niebie po finale Mistrzostw Świata w Quidditchu?
-A: Złoty znicz
+A: Mroczny Znak – czaszka z wężem
 B: Błyskawica
 C: Feniks
-D: Mroczny Znak – czaszka z wężem
-POPRAWNA: D
+D: Złoty znicz
+POPRAWNA: A
 W: Śmierciożercy wyczarowują na niebie Mroczny Znak, czaszkę z wężem wychodzącym z ust. To znak Voldemorta.
 
 P: W jakie zwierzę Szalonooki Moody zamienia Draco Malfoya?
@@ -2195,10 +2051,10 @@ W: Moody zamienia Malfoya w białą fretkę i podrzuca ją w powietrzu, a McGona
 
 P: Kto oprócz Harry'ego jest reprezentantem Hogwartu w Turnieju Trójmagicznym?
 A: Ron Weasley
-B: Cedrik Diggory
-C: Draco Malfoy
+B: Draco Malfoy
+C: Cedrik Diggory
 D: Oliver Wood
-POPRAWNA: B
+POPRAWNA: C
 W: Czara Ognia wybiera Cedrika Diggory'ego z Hufflepuffu. Imię Harry'ego wypada z niej później jako czwarte.
 
 P: Na jakie wydarzenie uczniowie uczą się tańczyć z profesor McGonagall w czwartym filmie?
@@ -2210,107 +2066,107 @@ POPRAWNA: A
 W: Bal Bożonarodzeniowy to tradycja Turnieju Trójmagicznego. McGonagall uczy tańca, a jej partnerem do pokazu jest Ron.
 
 P: Co jest trzecim zadaniem Turnieju Trójmagicznego?
-A: Labirynt
-B: Nurkowanie w jeziorze
+A: Nurkowanie w jeziorze
+B: Labirynt
 C: Walka ze smokiem
 D: Pojedynek na różdżki
-POPRAWNA: A
+POPRAWNA: B
 W: Ostatnie zadanie to labirynt pełen pułapek. Kto pierwszy dotknie pucharu w środku, wygrywa turniej.
 
 P: Kto atakuje Harry'ego i Dudleya na początku piątego filmu?
 A: Śmierciożercy
-B: Dementorzy
+B: Inferiusy
 C: Wilkołaki
-D: Inferiusy
-POPRAWNA: B
+D: Dementorzy
+POPRAWNA: D
 W: W przejściu podziemnym atakują ich dementorzy. Harry wyczarowuje patronusa, ale za czary poza szkołą wezwano go na rozprawę.
 
 P: Kto zostaje dyrektorką Hogwartu w piątym filmie?
-A: Profesor McGonagall
+A: Dolores Umbridge
 B: Profesor Trelawney
-C: Dolores Umbridge
+C: Profesor McGonagall
 D: Profesor Sprout
-POPRAWNA: C
+POPRAWNA: A
 W: Ministerstwo Magii odsuwa Dumbledore'a, a dyrektorką zostaje Dolores Umbridge. Jej rządy pełne są zakazów.
 
 P: Czym ozdobione są różowe ściany gabinetu Umbridge?
 A: Portretami ministrów
 B: Mapami Hogwartu
-C: Głowami skrzatów
-D: Talerzykami z miauczącymi kotkami
-POPRAWNA: D
+C: Talerzykami z miauczącymi kotkami
+D: Głowami skrzatów
+POPRAWNA: C
 W: Na ścianach gabinetu Umbridge wiszą talerzyki z ruchomymi, miauczącymi kotkami. Słodki wygląd kontrastuje z jej okrucieństwem.
 
 P: Jak bliźniacy Weasleyowie żegnają się z Hogwartem w piątym filmie?
-A: Odlatują na miotłach wśród fajerwerków
-B: Wygłaszają mowę w Wielkiej Sali
+A: Wygłaszają mowę w Wielkiej Sali
+B: Odlatują na miotłach wśród fajerwerków
 C: Wyjeżdżają Ekspresem
 D: Teleportują się z biblioteki
-POPRAWNA: A
+POPRAWNA: B
 W: Fred i George psują Umbridge egzamin fajerwerkami i odlatują na miotłach. Cała szkoła wiwatuje.
 
 P: Z kim Harry całuje się pod jemiołą w piątym filmie?
 A: Z Ginny Weasley
-B: Z Cho Chang
+B: Z Hermioną
 C: Z Luną Lovegood
-D: Z Hermioną
-POPRAWNA: B
+D: Z Cho Chang
+POPRAWNA: D
 W: Po spotkaniu Gwardii Dumbledore'a Harry całuje się z Cho Chang pod jemiołą. To jego pierwszy pocałunek.
 
 P: Z kim chodzi Ron w szóstym filmie, co bardzo złości Hermionę?
 A: Z Parvati Patil
-B: Z Cho Chang
-C: Z Lavender Brown
+B: Z Lavender Brown
+C: Z Cho Chang
 D: Z Luną Lovegood
-POPRAWNA: C
+POPRAWNA: B
 W: Ron chodzi z Lavender Brown, która nazywa go „Won-Won”. Hermiona jest zazdrosna.
 
 P: Na jakiej pozycji gra Ron w drużynie quidditcha w szóstym filmie?
 A: Szukającego
 B: Ścigającego
-C: Pałkarza
-D: Obrońcy
-POPRAWNA: D
+C: Obrońcy
+D: Pałkarza
+POPRAWNA: C
 W: Ron jest obrońcą, czyli broni trzech obręczy przed kaflem. Harry udaje, że dał mu Felix Felicis, i to dodaje Ronowi pewności siebie.
 
 P: Kto w szóstym filmie dostaje od Voldemorta zadanie zabicia Dumbledore'a?
 A: Severus Snape
-B: Draco Malfoy
+B: Lucjusz Malfoy
 C: Bellatriks Lestrange
-D: Lucjusz Malfoy
-POPRAWNA: B
+D: Draco Malfoy
+POPRAWNA: D
 W: Voldemort powierza to zadanie Draco Malfoyowi, żeby ukarać jego rodzinę. Draco przez cały rok szykuje plan.
 
 P: Ilu „Harrych” leci z Privet Drive na początku siódmego filmu?
-A: Trzech
+A: Siedmiu
 B: Pięciu
 C: Dziesięciu
-D: Siedmiu
-POPRAWNA: D
+D: Trzech
+POPRAWNA: A
 W: Sześcioro przyjaciół pije eliksir wielosokowy z włosem Harry'ego. W powietrze wzbija się siedmiu jednakowych Harrych.
 
 P: Które zwierzę ginie podczas ucieczki z Privet Drive w siódmym filmie?
-A: Krzywołap
+A: Hedwiga
 B: Świstoświnka
-C: Hedwiga
+C: Krzywołap
 D: Hardodziob
-POPRAWNA: C
+POPRAWNA: A
 W: Sowa Hedwiga ginie, broniąc Harry'ego przed śmierciożercą. Tak kończy się dzieciństwo Harry'ego.
 
 P: Czyj ślub odbywa się w Norze w siódmym filmie?
-A: Billa i Fleur
+A: Charliego i Hermiony
 B: Percy'ego i Penelopy
 C: Lupina i Tonks
-D: Charliego i Hermiony
-POPRAWNA: A
+D: Billa i Fleur
+POPRAWNA: D
 W: Bill Weasley żeni się z Fleur Delacour. Wesele przerywa wiadomość, że Ministerstwo Magii upadło.
 
 P: Który horkruks Harry, Ron i Hermiona noszą na zmianę na szyi?
 A: Diadem Ravenclaw
-B: Pierścień Gaunta
+B: Medalion Slytherina
 C: Czarkę Hufflepuff
-D: Medalion Slytherina
-POPRAWNA: D
+D: Pierścień Gaunta
+POPRAWNA: B
 W: Medalion Slytherina noszą na szyi, aż uda się go zniszczyć. Medalion psuje humor i podsyca kłótnie, a Ron odchodzi przez niego na jakiś czas.
 
 P: W czym mieszkają Harry, Ron i Hermiona podczas poszukiwania horkruksów?
@@ -2322,27 +2178,27 @@ POPRAWNA: C
 W: Namiot jest w środku dużo większy niż z zewnątrz. Rozstawiają go w lasach w całej Wielkiej Brytanii.
 
 P: Kto zabija Zgredka rzuconym nożem w siódmym filmie?
-A: Bellatriks Lestrange
+A: Peter Pettigrew
 B: Lucjusz Malfoy
 C: Fenrir Greyback
-D: Peter Pettigrew
-POPRAWNA: A
+D: Bellatriks Lestrange
+POPRAWNA: D
 W: Bellatriks rzuca nożem, gdy Zgredek teleportuje bohaterów z dworu Malfoyów. Zgredek umiera na plaży przy Muszelce jako wolny skrzat.
 
 P: Kto wyciąga miecz Gryffindora z Tiary Przydziału w ostatniej bitwie?
 A: Ron
-B: Neville Longbottom
-C: Ginny
+B: Ginny
+C: Neville Longbottom
 D: Seamus
-POPRAWNA: B
+POPRAWNA: C
 W: Neville sprzeciwia się Voldemortowi, a z płonącej Tiary wyciąga miecz Gryffindora. Ścina nim Nagini, ostatniego horkruksa.
 
 P: Jakim słowem Snape odpowiada Dumbledore'owi na pytanie, czy po tylu latach wciąż kocha Lily?
 A: Nigdy
-B: Może
-C: Zawsze
+B: Zawsze
+C: Może
 D: Dawniej
-POPRAWNA: C
+POPRAWNA: B
 W: „Zawsze” to jedno z najsłynniejszych słów serii. Pokazuje, że Snape całe życie kochał matkę Harry'ego.
 
 P: Ile lat po bitwie o Hogwart rozgrywa się epilog ostatniego filmu?
@@ -2353,312 +2209,328 @@ D: 25 lat
 POPRAWNA: A
 W: Epilog nosi napis „19 lat później”. Harry, Ginny, Ron i Hermiona odprowadzają swoje dzieci na peron 9 i 3/4.
 
-P: Co można zobaczyć dla fanów na prawdziwym dworcu King's Cross w Londynie?
-A: Pomnik Hagrida
-B: Wózek z bagażami wjeżdżający w ścianę peronu 9 i 3/4
-C: Model Ekspresu Hogwart w skali 1:1
-D: Kopię Tiary Przydziału
-POPRAWNA: B
-W: Na dworcu King's Cross jest tablica „Peron 9 i 3/4” i wózek do połowy wjeżdżający w ścianę. Fani robią tam zdjęcia z szalikiem swojego domu.
-
 P: Jak w polskiej wersji nazywa się ulubiony napój uczniów w Hogsmeade, w oryginale „Butterbeer”?
 A: Miodowy napój
-B: Złoty eliksir
+B: Kremowe piwo
 C: Słodki sok dyniowy
-D: Kremowe piwo
-POPRAWNA: D
+D: Złoty eliksir
+POPRAWNA: B
 W: „Butterbeer” to w polskim przekładzie kremowe piwo. Ten słodki napój czarodziejów podaje się w gospodzie Pod Trzema Miotłami.
 
 P: Jak nazywają się dwie ciężkie piłki w quidditchu, które same atakują zawodników?
-A: Kafle
-B: Tłuczki
+A: Tłuczki
+B: Kafle
 C: Znicze
 D: Pałki
-POPRAWNA: B
+POPRAWNA: A
 W: Tłuczki to dwie piłki, które latają po boisku i próbują strącić zawodników z mioteł. Odbijają je pałkarze.
 
-P: Kto we wszystkich filmach zagrał Ginny Weasley?
-A: Katie Leung
-B: Evanna Lynch
-C: Bonnie Wright
-D: Emma Watson
-POPRAWNA: C
-W: Ginny zagrała Bonnie Wright. W pierwszym filmie ma tylko krótką scenę na peronie, a w ostatnich zostaje dziewczyną Harry'ego.
-
-P: Który aktor zagrał Neville'a Longbottoma?
-A: Matthew Lewis
-B: Harry Melling
-C: Devon Murray
-D: Alfred Enoch
-POPRAWNA: A
-W: Neville'a grał Matthew Lewis. Do roli zakładał sztuczne zęby i nosił grubszy kostium, bo szybko wyrósł na przystojnego chłopaka.
-
-P: Która aktorka zagrała Dolores Umbridge?
-A: Maggie Smith
-B: Miriam Margolyes
-C: Julie Walters
-D: Imelda Staunton
-POPRAWNA: D
-W: Różową, złowrogą Umbridge zagrała Imelda Staunton. Widzowie uznali Umbridge za jedną z najbardziej irytujących postaci całej serii.
-
-P: Który aktor zagrał profesora Remusa Lupina?
-A: David Thewlis
-B: Gary Oldman
-C: Kenneth Branagh
-D: Jim Broadbent
-POPRAWNA: A
-W: Lupina zagrał David Thewlis. Pierwszy raz pojawia się w trzecim filmie jako nauczyciel obrony przed czarną magią.
-
-P: Który aktor zagrał próżnego profesora Gilderoya Lockharta?
-A: Hugh Grant
-B: Kenneth Branagh
-C: Jason Isaacs
-D: Ralph Fiennes
-POPRAWNA: B
-W: Lockharta zagrał Kenneth Branagh, znany też jako reżyser filmów według Szekspira. Lockhart pojawia się w „Komnacie Tajemnic”.
-
-P: Kto zagrał Lucjusza Malfoya, ojca Draco?
-A: Tom Felton
-B: Alan Rickman
-C: Jason Isaacs
-D: David Thewlis
-POPRAWNA: C
-W: Lucjusza zagrał Jason Isaacs. Długie jasne włosy i laska z ukrytą różdżką to był jego własny pomysł na tę postać.
-
-P: Kto zagrał panią Molly Weasley?
-A: Helena Bonham Carter
-B: Emma Thompson
-C: Fiona Shaw
-D: Julie Walters
-POPRAWNA: D
-W: Molly Weasley zagrała Julie Walters. W ostatnim filmie wypowiada słynne słowa do Bellatriks: „Nie moją córkę!”.
-
-P: Która aktorka zagrała profesor Sybillę Trelawney?
-A: Emma Thompson
-B: Maggie Smith
-C: Imelda Staunton
-D: Kelly Macdonald
-POPRAWNA: A
-W: Nauczycielkę wróżbiarstwa zagrała Emma Thompson. Grube okulary bardzo powiększają jej oczy, co dodaje roli komizmu.
-
-P: Który aktor zagrał Alastora „Szalonookiego” Moody'ego?
-A: Michael Gambon
-B: Brendan Gleeson
-C: Robbie Coltrane
-D: Gary Oldman
-POPRAWNA: B
-W: Moody'ego zagrał irlandzki aktor Brendan Gleeson. Jego magiczne, wirujące oko zrobiono efektami specjalnymi.
-
-P: Kto zagrał profesora Horacego Slughorna w szóstym filmie?
-A: Michael Gambon
-B: Richard Griffiths
-C: Timothy Spall
-D: Jim Broadbent
-POPRAWNA: D
-W: Slughorna zagrał Jim Broadbent. Slughorn kolekcjonuje sławnych uczniów, a przed laty uczył młodego Toma Riddle'a.
-
-P: Z jakiego kraju pochodzi niemal cała główna obsada filmów?
-A: Ze Stanów Zjednoczonych
-B: Z Australii
-C: Z Wielkiej Brytanii i Irlandii
-D: Z Kanady
-POPRAWNA: C
-W: J.K. Rowling chciała, żeby bohaterów grali Brytyjczycy. Dlatego obsadę tworzą prawie wyłącznie aktorzy z Wielkiej Brytanii i Irlandii.
-
 P: Kto w pierwszym filmie tłumaczy Harry'emu zasady quidditcha jako kapitan drużyny Gryffindoru?
-A: Oliver Wood
+A: Cedrik Diggory
 B: Fred Weasley
-C: Cedrik Diggory
+C: Oliver Wood
 D: Percy Weasley
-POPRAWNA: A
+POPRAWNA: C
 W: Kapitan Oliver Wood pokazuje Harry'emu kafel, tłuczki i znicz. Mówi mu, że szukający ma złapać znicz.
 
 P: Jak ma na imię mała siostra Fleur, którą Harry ratuje z jeziora w czwartym filmie?
 A: Apolline
-B: Gabrielle
+B: Marie
 C: Victoire
-D: Marie
-POPRAWNA: B
+D: Gabrielle
+POPRAWNA: D
 W: Harry ratuje Rona i małą Gabrielle Delacour, choć nie musiał. Sędziowie nagradzają go za szlachetność.
 
 P: Co Harry robi przed hipogryfem, zanim go dotknie?
 A: Gwiżdże
 B: Głaszcze go po skrzydle
-C: Daje mu marchewkę
-D: Kłania się
-POPRAWNA: D
+C: Kłania się
+D: Daje mu marchewkę
+POPRAWNA: C
 W: Hagrid uczy, że hipogryf jest dumny. Trzeba się ukłonić i poczekać, aż odpowie ukłonem, a dopiero wtedy wolno podejść.
 
 P: W co zmienia się Ron w szachach czarodziejów w pierwszym filmie, by poprowadzić grę?
-A: W króla
+A: Zajmuje miejsce skoczka, czyli konia
 B: W wieżę
-C: Zajmuje miejsce skoczka, czyli konia
+C: W króla
 D: W pionka
-POPRAWNA: C
+POPRAWNA: A
 W: Ron dosiada kamiennego konia i prowadzi partię jak szachowy mistrz. Na koniec poświęca się, by Harry mógł dać mata.
 
 P: Czym okazuje się w filmie stara kobieta Bathilda Bagshot z Doliny Godryka?
 A: Przebraną Bellatriks
 B: Duchem Lily Potter
-C: Wężem Nagini ukrytym w jej ciele
-D: Zjawą Dumbledore'a
-POPRAWNA: C
+C: Zjawą Dumbledore'a
+D: Wężem Nagini ukrytym w jej ciele
+POPRAWNA: D
 W: W ciele Bathildy ukrywa się wąż Nagini. Atakuje Harry'ego w jej domu, a Harry i Hermiona ledwo uciekają.
 
 P: Kogo profesor Lupin wybiera do zademonstrowania walki z boginem w trzecim filmie?
-A: Neville'a
-B: Harry'ego
+A: Harry'ego
+B: Neville'a
 C: Hermionę
 D: Malfoya
-POPRAWNA: A
+POPRAWNA: B
 W: Pierwszy staje Neville, któremu bogin przybiera postać Snape'a. Zaklęcie Riddikulus ubiera Snape'a w strój babci Neville'a.
 
 P: W jaki sposób Harry niszczy pamiętnik Toma Riddle'a w Komnacie Tajemnic?
 A: Pali go ogniem
-B: Przebija go kłem bazyliszka
+B: Tnie go mieczem
 C: Rzuca go do jeziora
-D: Tnie go mieczem
-POPRAWNA: B
+D: Przebija go kłem bazyliszka
+POPRAWNA: D
 W: Harry wbija w pamiętnik jadowity kieł bazyliszka. Wtedy Tom Riddle znika, a Ginny się budzi. Dopiero później wychodzi na jaw, że pamiętnik był horkruksem.
 
 P: Co Harry, Ron i Hermiona robią w siódmym filmie, żeby wejść do Ministerstwa Magii?
 A: Wchodzą pod peleryną przez okno
-B: Przechodzą przez kominek jako goście
+B: Piją eliksir wielosokowy i udają pracowników
 C: Kopią podziemny tunel
-D: Piją eliksir wielosokowy i udają pracowników
-POPRAWNA: D
+D: Przechodzą przez kominek jako goście
+POPRAWNA: B
 W: Cała trójka zmienia się w pracowników ministerstwa. Chcą odebrać Umbridge medalion Slytherina.
+
+P: Jaki stwór pilnuje klapy w podłodze na zakazanym korytarzu w pierwszym filmie?
+A: Bazyliszek
+B: Smok Norbert
+C: Trójgłowy pies Puszek
+D: Hipogryf Hardodziob
+POPRAWNA: C
+W: Puszek należy do Hagrida. Pod klapą, której pilnuje, ukryto Kamień Filozoficzny.
+
+P: Jak Hagrid nazywa smoka, który wykluwa się w jego chatce w pierwszym filmie?
+A: Norbert
+B: Puszek
+C: Hardodziob
+D: Aragog
+POPRAWNA: A
+W: Hagrid zawsze marzył o smoku i zdobył jego jajo. Mały Norbert wykluł się w chatce, choć hodowanie smoków było zakazane.
+
+P: Jaki prezent na Boże Narodzenie od nieznanej osoby dostaje Harry w pierwszym filmie?
+A: Mapę Huncwotów
+B: Miotłę Nimbus 2000
+C: Pelerynę-niewidkę
+D: Nową różdżkę
+POPRAWNA: C
+W: Peleryna należała kiedyś do ojca Harry'ego. Dzięki niej Harry mógł nocą niewidzialny chodzić po zamku.
+
+P: Jak ma na imię śnieżnobiała sowa Harry'ego?
+A: Hermes
+B: Errol
+C: Świstoświnka
+D: Hedwiga
+POPRAWNA: D
+W: Hedwigę Harry dostał od Hagrida na jedenaste urodziny. Errol to stara, niezdarna sowa rodziny Weasleyów.
+
+P: Kim naprawdę okazuje się szczur Rona, Parszywek?
+A: Syriuszem Blackiem
+B: Peterem Pettigrew
+C: Remusem Lupinem
+D: Barty'm Crouchem juniorem
+POPRAWNA: B
+W: Peter Pettigrew przez lata ukrywał się w postaci szczura. To on zdradził rodziców Harry'ego Voldemortowi.
+
+P: Kto prowadzi czarodziejski bank Gringotta?
+A: Gobliny
+B: Skrzaty domowe
+C: Centaury
+D: Olbrzymy
+POPRAWNA: A
+W: Gobliny pilnują skarbców ukrytych głęboko pod ziemią. Harry pierwszy raz odwiedza bank razem z Hagridem.
+
+P: Czym Harry i Ron lecą do Hogwartu w drugim filmie, gdy nie mogą przejść na peron?
+A: Na hipogryfie
+B: Na miotłach
+C: Błędnym Rycerzem
+D: Latającym samochodem
+POPRAWNA: D
+W: Przejście na peron się zamknęło, więc chłopcy polecieli zaczarowanym samochodem pana Weasleya i rozbili się o Bijącą Wierzbę.
+
+P: Co Zgredek robi z tortem w domu Dursleyów w drugim filmie?
+A: Zamienia go w ropuchę
+B: Zjada go w całości
+C: Zrzuca go na głowę gościa
+D: Chowa go w szafie
+POPRAWNA: C
+W: Zgredek chciał, żeby Harry miał kłopoty i nie wrócił do Hogwartu. Wuj Vernon wściekł się, bo goście przyszli w ważnej sprawie.
+
+P: Jak Harry uwalnia Zgredka spod władzy Malfoyów?
+A: Sprawia, że Lucjusz daje skrzatowi skarpetkę
+B: Kupuje go za galeony
+C: Rzuca zaklęcie uwolnienia
+D: Prosi o to Ministerstwo Magii
+POPRAWNA: A
+W: Skrzat staje się wolny, gdy pan podaruje mu ubranie. Harry ukrył skarpetkę w pamiętniku, a Lucjusz rzucił go Zgredkowi.
+
+P: Kogo Tom Riddle zabiera do Komnaty Tajemnic w drugim filmie?
+A: Hermionę Granger
+B: Ginny Weasley
+C: Lunę Lovegood
+D: Cho Chang
+POPRAWNA: B
+W: Ginny pisała w zaczarowanym pamiętniku Toma Riddle'a. Wspomnienie zamknięte w pamiętniku przejęło nad nią kontrolę.
+
+P: Jaką magiczną mapę dają Harry'emu Fred i George w trzecim filmie?
+A: Mapę Zakazanego Lasu
+B: Mapę Huncwotów
+C: Mapę Ministerstwa Magii
+D: Mapę skarbców Gringotta
+POPRAWNA: B
+W: Mapa pokazuje cały Hogwart i każdego, kto się po nim porusza. Stworzyli ją Lunatyk, Glizdogon, Łapa i Rogacz.
+
+P: Co wybiera reprezentantów szkół w Turnieju Trójmagicznym?
+A: Czara Ognia
+B: Tiara Przydziału
+C: Dyrektorzy szkół
+D: Ministerstwo Magii
+POPRAWNA: A
+W: Chętni uczniowie wrzucali do Czary kartki ze swoim imieniem. Czara niespodziewanie wyrzuciła też imię Harry'ego.
+
+P: Z czym mierzą się reprezentanci w pierwszym zadaniu Turnieju Trójmagicznego?
+A: Z olbrzymami
+B: Z trytonami
+C: Z dementorami
+D: Ze smokami
+POPRAWNA: D
+W: Każdy reprezentant musiał zdobyć złote jajo, którego pilnował smok. Harry przywołał swoją miotłę i uciekł smokowi w powietrzu.
+
+P: Z kim Hermiona idzie na bal w czwartym filmie?
+A: Z Harrym
+B: Z Ronem
+C: Z Wiktorem Krumem
+D: Z Cedrikiem Diggorym
+POPRAWNA: C
+W: Hermiona zaskoczyła wszystkich, gdy pojawiła się na balu z Krumem, gwiazdą quidditcha. Ron był o to bardzo zazdrosny.
+
+P: Jak nazywa się tajna grupa, w której Harry uczy uczniów obrony w piątym filmie?
+A: Zakon Feniksa
+B: Gwardia Dumbledore'a
+C: Huncwoci
+D: Klub Ślimaka
+POPRAWNA: B
+W: Uczniowie ćwiczyli w ukryciu, bo Umbridge nie pozwalała uczyć zaklęć w praktyce. Zakon Feniksa to grupa dorosłych czarodziejów.
+
+P: Czym Umbridge każe Harry'emu pisać karne zdania w piątym filmie?
+A: Piórem z niewidzialnym atramentem
+B: Zwykłym ołówkiem
+C: Kredą na tablicy
+D: Piórem, które wycina słowa na jego dłoni
+POPRAWNA: D
+W: Pióro pisało krwią Harry'ego, a słowa pojawiały się na jego ręce. Tak Umbridge karała go za mówienie o powrocie Voldemorta.
+
+P: Jaki eliksir szczęścia wygrywa Harry na lekcji Slughorna w szóstym filmie?
+A: Amortencję
+B: Eliksir wielosokowy
+C: Felix Felicis
+D: Veritaserum
+POPRAWNA: C
+W: Felix Felicis, czyli płynne szczęście, sprawia, że wszystko się udaje. Harry dostał go za najlepiej przyrządzony eliksir.
+
+P: Dlaczego Ron nagle zakochuje się w Romildzie Vane w szóstym filmie?
+A: Zjadł czekoladki z eliksirem miłosnym
+B: Trafiło go zaklęcie
+C: Wypił Felix Felicis
+D: Przegrał zakład
+POPRAWNA: A
+W: Czekoladki były przeznaczone dla Harry'ego. Ron zjadł je przez przypadek, a Harry zabrał go do Slughorna po odtrutkę.
+
+P: Kim okazuje się tytułowy Książę Półkrwi z szóstego filmu?
+A: Severus Snape
+B: Tom Riddle
+C: Remus Lupin
+D: Horacy Slughorn
+POPRAWNA: A
+W: Podręcznik z notatkami Księcia należał kiedyś do Snape'a. Snape sam mówi o tym Harry'emu, uciekając z Hogwartu.
+
+P: Co Hermiona robi swoim rodzicom na początku siódmego filmu?
+A: Zabiera ich do Nory
+B: Zamienia ich w ptaki
+C: Wymazuje im wspomnienia o sobie
+D: Wysyła ich do Hogwartu
+POPRAWNA: C
+W: Hermiona chciała ochronić rodziców przed śmierciożercami. Po jej zaklęciu zniknęła ze wszystkich rodzinnych zdjęć.
+
+P: Kto zmusza Snape'a do ucieczki z Wielkiej Sali w ostatnim filmie?
+A: Harry Potter
+B: Neville Longbottom
+C: Profesor Slughorn
+D: Profesor McGonagall
+POPRAWNA: D
+W: McGonagall stanęła w obronie Harry'ego i zaatakowała Snape'a. Snape odbił zaklęcia i uciekł przez okno.
+
+P: Na czym Harry, Ron i Hermiona uciekają z banku Gringotta w ostatnim filmie?
+A: Na hipogryfie
+B: Na smoku
+C: Na miotłach
+D: Na testralach
+POPRAWNA: B
+W: W podziemiach banku skarbców pilnował uwięziony smok. Przyjaciele uwolnili go i wylecieli na nim przez dach.
+
+P: Kogo profesor Quirrell ukrywa pod swoim turbanem?
+A: Zgredka
+B: Lorda Voldemorta
+C: Glizdogona
+D: Węża Nagini
+POPRAWNA: B
+W: Voldemort bez własnego ciała żył z tyłu głowy Quirrella. Chciał zdobyć Kamień Filozoficzny, by odzyskać siły.
+
+P: Kim Syriusz Black jest dla Harry'ego?
+A: Dziadkiem
+B: Wujem
+C: Ojcem chrzestnym
+D: Starszym bratem
+POPRAWNA: C
+W: Syriusz był najlepszym przyjacielem ojca Harry'ego. Na końcu trzeciego filmu proponuje Harry'emu, żeby z nim zamieszkał.
+
+P: Kogo Harry widzi w Zwierciadle Ain Eingarp w pierwszym filmie?
+A: Voldemorta
+B: Samego siebie z Pucharem Domów
+C: Hagrida
+D: Swoich rodziców
+POPRAWNA: D
+W: Zwierciadło pokazuje najgłębsze pragnienie patrzącego. Harry zobaczył w nim mamę i tatę, a Ron siebie jako kapitana drużyny.
+
+P: Co dzieje się z Fredem i George'em, gdy przekraczają linię wieku wokół Czary Ognia?
+A: Wyrastają im długie siwe brody
+B: Zamieniają się w kanarki
+C: Zasypiają na tydzień
+D: Stają się niewidzialni
+POPRAWNA: A
+W: Bliźniacy wypili eliksir postarzający, ale magiczna linia Dumbledore'a i tak ich odrzuciła. Po chwili wyglądali jak starcy.
+
+P: Czego Snape uczy Harry'ego na prywatnych lekcjach w piątym filmie?
+A: Warzenia eliksiru wielosokowego
+B: Latania bez miotły
+C: Przemiany w zwierzę
+D: Obrony umysłu przed wtargnięciem
+POPRAWNA: D
+W: Lekcje oklumencji miały chronić Harry'ego przed wizjami, które podsyłał mu Voldemort. Harry i Snape bardzo źle się przy nich dogadywali.
+
+P: Co Lockhart wypuszcza z klatki na swojej pierwszej lekcji w drugim filmie?
+A: Gnomy ogrodowe
+B: Kornwalijskie chochliki
+C: Pająki
+D: Ropuchy
+POPRAWNA: B
+W: Niebieskie chochliki zdemolowały salę, a Lockhart uciekł i zostawił porządki uczniom. Hermiona unieruchomiła je zaklęciem.
+
+P: Co dzieje się z Lockhartem, gdy rzuca zaklęcie zapomnienia złamaną różdżką Rona?
+A: Znika na zawsze
+B: Zamienia się w posąg
+C: Sam traci pamięć
+D: Zaczyna mówić językiem węży
+POPRAWNA: C
+W: Zaklęcie odbiło się od złamanej różdżki i trafiło Lockharta. Nie pamiętał nawet, kim jest.
+
+P: Co daje Kamień Filozoficzny?
+A: Eliksir życia, który zapewnia nieśmiertelność
+B: Umiejętność latania bez miotły
+C: Niewidzialność
+D: Umiejętność rozmowy z wężami
+POPRAWNA: A
+W: Kamień stworzył czarodziej Nicolas Flamel. Voldemort chciał go zdobyć, by znów żyć we własnym ciele.
 
 # ================================== POZIOM 2 – pytania 6–10 (do 32 000 zł)
 POZIOM: 2
-
-P: Który aktor zagrał Albusa Dumbledore'a od „Więźnia Azkabanu” do końca serii?
-A: Jim Broadbent
-B: Ian McKellen
-C: Christopher Lee
-D: Michael Gambon
-POPRAWNA: D
-W: Michael Gambon zastąpił zmarłego Richarda Harrisa. Jego Dumbledore jest bardziej energiczny i porywczy.
-
-P: Kto skomponował muzykę do trzech pierwszych filmów, w tym słynny Motyw Hedwigi?
-A: John Williams
-B: Hans Zimmer
-C: Howard Shore
-D: Ennio Morricone
-POPRAWNA: A
-W: John Williams napisał muzykę do trzech pierwszych filmów. Jest też autorem muzyki do „Gwiezdnych wojen”, „Szczęk” i „Parku Jurajskiego”.
-
-P: Kto wyreżyserował dwa pierwsze filmy o Harrym Potterze?
-A: Steven Spielberg
-B: Chris Columbus
-C: David Yates
-D: Peter Jackson
-POPRAWNA: B
-W: Chris Columbus, reżyser „Kevina samego w domu”, nakręcił „Kamień Filozoficzny” i „Komnatę Tajemnic”. Później był producentem trzeciego filmu.
-
-P: Który meksykański reżyser nakręcił „Harry'ego Pottera i więźnia Azkabanu”?
-A: Guillermo del Toro
-B: Alejandro González Iñárritu
-C: Alfonso Cuarón
-D: Robert Rodríguez
-POPRAWNA: C
-W: Alfonso Cuarón nadał trzeciemu filmowi mroczniejszy klimat. Uczniowie częściej chodzą w nim w zwykłych ubraniach zamiast w szatach.
-
-P: Który reżyser nakręcił cztery ostatnie filmy z serii?
-A: Mike Newell
-B: Chris Columbus
-C: David Yates
-D: Alfonso Cuarón
-POPRAWNA: C
-W: David Yates wyreżyserował „Zakon Feniksa”, „Księcia Półkrwi” i obie części „Insygniów Śmierci”. Potem nakręcił też filmy z serii „Fantastyczne zwierzęta”.
-
-P: Który film o Harrym Potterze zarobił w kinach najwięcej pieniędzy?
-A: Kamień Filozoficzny
-B: Insygnia Śmierci: część II
-C: Czara Ognia
-D: Zakon Feniksa
-POPRAWNA: B
-W: „Insygnia Śmierci: część II” zarobiły na świecie ponad 1,3 miliarda dolarów. To najbardziej kasowy film serii.
-
-P: Przez jaki słynny szkocki wiadukt przejeżdża Ekspres Hogwart w filmach?
-A: Tower Bridge
-B: Forth Bridge
-C: Ribblehead
-D: Glenfinnan
-POPRAWNA: D
-W: Kamienny wiadukt Glenfinnan w Szkocji ma 21 łuków. Przejeżdża przez niego pociąg w „Komnacie Tajemnic” i w innych filmach.
-
-P: Gdzie znajduje się studio, w którym nakręcono większość scen i można dziś zwiedzać plany filmowe?
-A: W Leavesden pod Londynem
-B: W Hollywood
-C: W Edynburgu
-D: W Dublinie
-POPRAWNA: A
-W: Filmy powstawały w studiu Leavesden pod Londynem. Dziś działa tam Warner Bros. Studio Tour z Wielką Salą, ulicą Pokątną i makietą Hogwartu.
-
-P: Kto zagrał bliźniaków Freda i George'a Weasleyów?
-A: Rupert Grint i jego brat
-B: Jeden aktor grający dwie role
-C: Bracia Phelpsowie, prawdziwi bliźniacy
-D: Bracia Gleesonowie
-POPRAWNA: C
-W: Freda i George'a grali James i Oliver Phelpsowie, którzy są bliźniakami. Naturalnie mają ciemniejsze włosy, więc do roli farbowali je na rudo.
-
-P: Który aktor zagrał w filmach dwie różne postacie: profesora Flitwicka i goblina Gryfka?
-A: Warwick Davis
-B: Toby Jones
-C: Timothy Spall
-D: Mark Williams
-POPRAWNA: A
-W: Warwick Davis zagrał malutkiego profesora Flitwicka i goblina Gryfka z banku Gringotta. Pod charakteryzacją trudno go rozpoznać.
-
-P: Który aktor grający Moody'ego jest ojcem aktora grającego Billa Weasleya?
-A: Michael Gambon
-B: Brendan Gleeson
-C: Jason Isaacs
-D: Gary Oldman
-POPRAWNA: B
-W: Moody'ego grał Brendan Gleeson, a Billa jego syn Domhnall Gleeson. Obaj zagrali w „Insygniach Śmierci”.
-
-P: Kto zagrał wuja Vernona Dursleya?
-A: Timothy Spall
-B: Robbie Coltrane
-C: Jim Broadbent
-D: Richard Griffiths
-POPRAWNA: D
-W: Wuja Vernona zagrał Richard Griffiths. Jego czerwona z gniewu twarz i krzyki należą do najzabawniejszych scen pierwszych filmów.
-
-P: Która aktorka zagrała rozmarzoną Lunę Lovegood?
-A: Evanna Lynch
-B: Bonnie Wright
-C: Katie Leung
-D: Jessie Cave
-POPRAWNA: A
-W: Lunę zagrała Irlandka Evanna Lynch, fanka książek, która przyszła na otwarty casting. Dzięki niej Luna jest jedną z najbardziej lubianych postaci.
-
-P: Który aktor znany z serialu „Doktor Who” zagrał Barty'ego Croucha juniora?
-A: Matt Smith
-B: David Tennant
-C: Peter Capaldi
-D: Benedict Cumberbatch
-POPRAWNA: B
-W: David Tennant zagrał Barty'ego Croucha juniora w „Czarze Ognia”. Przez cały rok udaje on Szalonookiego Moody'ego.
-
-P: Który aktor z grupy Monty Pythona zagrał ducha Prawie Bezgłowego Nicka?
-A: Terry Jones
-B: Michael Palin
-C: Eric Idle
-D: John Cleese
-POPRAWNA: D
-W: Prawie Bezgłowego Nicka, ducha Gryffindoru, zagrał John Cleese. Nick pokazuje, że jego głowa trzyma się szyi tylko na skrawku skóry.
-
-P: Pod jakim tytułem wyświetlano pierwszy film w Stanach Zjednoczonych?
-A: Harry Potter and the Philosopher's Stone
-B: Harry Potter and the Magic Stone
-C: Harry Potter and the Sorcerer's Stone
-D: Harry Potter and the Wizard's Stone
-POPRAWNA: C
-W: Amerykański wydawca uznał, że słowo „philosopher” brzmi zbyt poważnie. Dlatego w USA książka i film nazywały się „Sorcerer's Stone”.
 
 P: Co dzieje się w czwartym filmie podczas pierwszego zadania turnieju, czego nie ma w książce?
 A: Smok zrywa łańcuch i goni Harry'ego po dachach zamku
@@ -2679,41 +2551,41 @@ W: Harry i Hermiona są smutni po odejściu Rona. Harry prosi ją do tańca przy
 P: Co jedzie z kierowcą Błędnego Rycerza w trzecim filmie i komentuje jazdę?
 A: Duch woźnicy
 B: Papuga czarodzieja
-C: Gadająca, zasuszona głowa
-D: Zaczarowane lusterko
-POPRAWNA: C
+C: Zaczarowane lusterko
+D: Gadająca, zasuszona głowa
+POPRAWNA: D
 W: Przy lusterku wisi zasuszona, gadająca głowa z jamajskim akcentem. Tę zabawną postać wymyślono tylko do filmu.
 
 P: Za co Neville dostaje 10 punktów, które dają Gryffindorowi zwycięstwo w pierwszym filmie?
 A: Za złapanie znicza
 B: Za uratowanie ropuchy
-C: Za najlepszy wynik z eliksirów
-D: Za odwagę, bo przeciwstawił się przyjaciołom
-POPRAWNA: D
+C: Za odwagę, bo przeciwstawił się przyjaciołom
+D: Za najlepszy wynik z eliksirów
+POPRAWNA: C
 W: Dumbledore mówi, że trzeba odwagi, by stawić czoła wrogom, ale jeszcze więcej, by przeciwstawić się przyjaciołom. Neville próbował zatrzymać trójkę przyjaciół.
 
 P: Jak nazywa się roślina, która oplata Harry'ego, Rona i Hermionę pod klapą w pierwszym filmie?
-A: Wierzba Bijąca
-B: Diabelskie sidła
+A: Diabelskie sidła
+B: Wierzba Bijąca
 C: Jadowita tentakula
 D: Skrzeloziele
-POPRAWNA: B
+POPRAWNA: A
 W: Diabelskie sidła boją się światła i ciepła. Hermiona przypomina sobie o tym i odpędza je zaklęciem dającym jasne światło.
 
 P: Gdzie w drugim filmie cała szkoła odkrywa, że Harry mówi językiem węży?
-A: W Klubie Pojedynków
+A: Na lekcji eliksirów
 B: Na meczu quidditcha
-C: Na lekcji eliksirów
+C: W Klubie Pojedynków
 D: W Wielkiej Sali
-POPRAWNA: A
+POPRAWNA: C
 W: W Klubie Pojedynków Malfoy wyczarowuje węża, a Harry mówi do niego wężomową. Uczniowie zaczynają podejrzewać, że Harry jest dziedzicem Slytherina.
 
 P: Skąd Harry wyciąga miecz Gryffindora w Komnacie Tajemnic?
 A: Z kamiennego posągu
-B: Z jeziora
-C: Z Tiary Przydziału
+B: Z Tiary Przydziału
+C: Z jeziora
 D: Z pyska bazyliszka
-POPRAWNA: C
+POPRAWNA: B
 W: Feniks Fawkes przynosi Tiarę Przydziału, a z niej wypada miecz. Miecz pojawia się tylko dla prawdziwego Gryfona.
 
 P: W co zmienia się bogin przed profesorem Lupinem w trzecim filmie?
@@ -2735,33 +2607,33 @@ W: Gruba Dama nie wpuszcza Syriusza bez hasła, więc ten tnie jej obraz nożem.
 P: Jaki zły omen widzi profesor Trelawney w filiżance Harry'ego?
 A: Kruka
 B: Czarnego kota
-C: Złamaną różdżkę
-D: Ponuraka – wielkiego czarnego psa
-POPRAWNA: D
+C: Ponuraka – wielkiego czarnego psa
+D: Złamaną różdżkę
+POPRAWNA: C
 W: Ponurak to wielki, czarny pies, który według przesądów zwiastuje śmierć. Naprawdę Harry co chwilę widzi Syriusza w psiej postaci.
 
 P: Kto wyczarowuje potężnego patronusa nad jeziorem i odpędza setki dementorów w trzecim filmie?
 A: Dumbledore
-B: Harry z przyszłości
+B: James Potter
 C: Lupin
-D: James Potter
-POPRAWNA: B
+D: Harry z przyszłości
+POPRAWNA: D
 W: Harry myślał, że widział swojego tatę. Po cofnięciu się w czasie odkrywa, że patronusa wyczarował on sam.
 
 P: Które drużyny grają w finale Mistrzostw Świata w Quidditchu w czwartym filmie?
 A: Anglia i Francja
-B: Szkocja i Walia
-C: Irlandia i Bułgaria
+B: Irlandia i Bułgaria
+C: Szkocja i Walia
 D: Polska i Niemcy
-POPRAWNA: C
+POPRAWNA: B
 W: W finale Irlandia gra z Bułgarią. Szukającym Bułgarów jest Wiktor Krum, który potem przyjeżdża do Hogwartu.
 
 P: Czym okazuje się Puchar Turnieju Trójmagicznego w labiryncie?
-A: Pułapką z trucizną
+A: Świstoklikiem, który przenosi na cmentarz
 B: Fałszywą podróbką
 C: Horkruksem
-D: Świstoklikiem, który przenosi na cmentarz
-POPRAWNA: D
+D: Pułapką z trucizną
+POPRAWNA: A
 W: Fałszywy Moody zamienił puchar w świstoklik. Gdy Harry i Cedrik dotykają go razem, przenoszą się na cmentarz w Little Hangleton.
 
 P: Kto zabija Cedrika Diggory'ego na cmentarzu w czwartym filmie?
@@ -2774,58 +2646,58 @@ W: Voldemort mówi „Zabij zbędnego”, a Glizdogon, czyli Peter Pettigrew, rz
 
 P: Gdzie Harry odkrywa w czwartym filmie, co mówi złote jajo?
 A: W bibliotece
-B: W łazience prefektów, zanurzając jajo w wodzie
+B: W chatce Hagrida
 C: Na Wieży Astronomicznej
-D: W chatce Hagrida
-POPRAWNA: B
+D: W łazience prefektów, zanurzając jajo w wodzie
+POPRAWNA: D
 W: Za radą Cedrika Harry zanurza jajo w wannie w łazience prefektów. Pod wodą słychać pieśń trytonów, a Jęcząca Marta podpowiada mu resztę.
 
 P: Co dzieje się z Syriuszem po trafieniu zaklęciem Bellatriks w piątym filmie?
-A: Wpada za tajemniczą zasłonę w kamiennym łuku
-B: Zamienia się w kamień
+A: Zamienia się w kamień
+B: Wpada za tajemniczą zasłonę w kamiennym łuku
 C: Teleportuje się do Azkabanu
 D: Zostaje porwany przez dementora
-POPRAWNA: A
+POPRAWNA: B
 W: W Departamencie Tajemnic Syriusz wpada za zasłonę w kamiennym łuku i znika na zawsze. Harry bezskutecznie próbuje biec za nim.
 
 P: Gdzie Dumbledore i Voldemort pojedynkują się w piątym filmie?
 A: W Wielkiej Sali Hogwartu
 B: W Dolinie Godryka
-C: W atrium Ministerstwa Magii
-D: Na cmentarzu
-POPRAWNA: C
+C: Na cmentarzu
+D: W atrium Ministerstwa Magii
+POPRAWNA: D
 W: Pojedynek odbywa się w atrium ministerstwa pełnym kominków. Na końcu widzi go Korneliusz Knot i musi przyznać, że Voldemort wrócił.
 
 P: Który londyński most niszczą śmierciożercy na początku szóstego filmu?
-A: Tower Bridge
-B: Most Milenijny
+A: Most Milenijny
+B: Tower Bridge
 C: Most Westminsterski
 D: London Bridge
-POPRAWNA: B
+POPRAWNA: A
 W: Na początku „Księcia Półkrwi” śmierciożercy niszczą Most Milenijny, czyli nowoczesną kładkę dla pieszych nad Tamizą. Tak pokazano, że wojna dotyka też mugoli.
 
 P: Jakiego zaklęcia z podręcznika Księcia Półkrwi Harry używa przeciwko Malfoyowi w łazience?
-A: Sectumsempra
+A: Levicorpus
 B: Expelliarmus
-C: Levicorpus
+C: Sectumsempra
 D: Crucio
-POPRAWNA: A
+POPRAWNA: C
 W: Harry nie wie, co robi Sectumsempra, i rani Malfoya jak niewidzialnym ostrzem. Snape ratuje Draco, a Harry chowa potem podręcznik w Pokoju Życzeń.
 
 P: Jakie stwory wychodzą z jeziora w jaskini, w której ukryto medalion?
 A: Dementorzy
-B: Trytony
+B: Inferiusy, czyli ożywione zwłoki
 C: Druzgotki
-D: Inferiusy, czyli ożywione zwłoki
-POPRAWNA: D
+D: Trytony
+POPRAWNA: B
 W: Inferiusy to martwe ciała ożywione czarną magią. Boją się ognia, więc Dumbledore odpędza je ognistym wirem.
 
 P: Co robią uczniowie i nauczyciele w filmie po śmierci Dumbledore'a?
-A: Śpiewają hymn Hogwartu
+A: Unoszą zapalone różdżki, by rozproszyć Mroczny Znak
 B: Wypuszczają feniksy
-C: Unoszą zapalone różdżki, by rozproszyć Mroczny Znak
+C: Śpiewają hymn Hogwartu
 D: Biją w dzwony
-POPRAWNA: C
+POPRAWNA: A
 W: Wszyscy po kolei unoszą świecące różdżki. Światło rozprasza Mroczny Znak nad zamkiem. Tej sceny nie ma w książce.
 
 P: Jak w siódmym filmie pokazano opowieść o trzech braciach?
@@ -2837,11 +2709,11 @@ POPRAWNA: B
 W: Hermiona czyta baśń, a na ekranie widać mroczną animację podobną do teatru cieni. Tak poznajemy historię Insygniów Śmierci.
 
 P: Kto niszczy medalion Slytherina mieczem Gryffindora w siódmym filmie?
-A: Ron
+A: Harry
 B: Hermiona
-C: Harry
+C: Ron
 D: Neville
-POPRAWNA: A
+POPRAWNA: C
 W: Ron wraca do przyjaciół, ratuje Harry'ego z przerębli i niszczy medalion mieczem. Najpierw musi pokonać swoje największe lęki, które medalion mu pokazuje.
 
 P: Co dzieje się z ciałem Voldemorta po jego pokonaniu w ostatnim filmie?
@@ -2861,51 +2733,51 @@ POPRAWNA: C
 W: McGonagall rzuca Piertotum Locomotor, a kamienni rycerze ruszają bronić Hogwartu. Mówi przy tym, że zawsze chciała użyć tego zaklęcia.
 
 P: Co Harry robi z Czarną Różdżką na końcu ostatniego filmu?
-A: Łamie ją na pół i wyrzuca z mostu
+A: Kładzie ją do grobowca Dumbledore'a
 B: Zatrzymuje ją dla siebie
 C: Oddaje ją Hermionie
-D: Kładzie ją do grobowca Dumbledore'a
-POPRAWNA: A
+D: Łamie ją na pół i wyrzuca z mostu
+POPRAWNA: D
 W: W filmie Harry łamie Czarną Różdżkę i wyrzuca ją w przepaść. W książce odkłada ją z powrotem do grobowca Dumbledore'a.
 
 P: Gdzie w ostatnim filmie Ron i Hermiona po raz pierwszy się całują?
-A: W Wielkiej Sali
-B: W Komnacie Tajemnic, po zniszczeniu czarki
+A: W Komnacie Tajemnic, po zniszczeniu czarki
+B: W Wielkiej Sali
 C: W Norze
 D: Na peronie 9 i 3/4
-POPRAWNA: B
+POPRAWNA: A
 W: Hermiona niszczy czarkę Hufflepuff kłem bazyliszka. Gdy fala wody opada, Ron i Hermiona się całują.
 
 P: Gdzie trafia Harry, gdy w drugim filmie źle wymawia nazwę miejsca w podróży proszkiem Fiuu?
 A: Do Dziurawego Kotła
-B: Do Ministerstwa Magii
+B: Na ulicę Śmiertelnego Nokturnu
 C: Do Hogsmeade
-D: Na ulicę Śmiertelnego Nokturnu
-POPRAWNA: D
+D: Do Ministerstwa Magii
+POPRAWNA: B
 W: Harry krztusi się popiołem i trafia na ulicę Śmiertelnego Nokturnu, do sklepu Borgina i Burkesa. Tak w polskiej wersji nazywa się Knockturn Alley.
 
 P: Jak w polskiej wersji nazywa się sklep z żartami prowadzony przez Freda i George'a?
-A: Magiczne Dowcipy Weasleyów
+A: Psotne Psikusy
 B: Miodowe Królestwo
 C: Zonko
-D: Psotne Psikusy
-POPRAWNA: A
+D: Magiczne Dowcipy Weasleyów
+POPRAWNA: D
 W: Sklep bliźniaków na ulicy Pokątnej to Magiczne Dowcipy Weasleyów, w oryginale „Weasleys' Wizard Wheezes”. Sklep pełen jest kolorowych magicznych żartów.
 
 P: Jak w polskiej wersji nazywa się Pensieve, misa do oglądania wspomnień?
 A: Pamiętnik
 B: Wspominka
-C: Kamienna Czara
-D: Myślodsiewnia
-POPRAWNA: D
+C: Myślodsiewnia
+D: Kamienna Czara
+POPRAWNA: C
 W: Myślodsiewnia to kamienna misa, do której wlewa się srebrzyste wspomnienia. W ostatnim filmie Harry ogląda w niej wspomnienia Snape'a.
 
 P: Jak w polskiej wersji nazywa się Elder Wand, najpotężniejsza różdżka świata?
-A: Różdżka Śmierci
+A: Czarna Różdżka
 B: Starsza Różdżka
-C: Czarna Różdżka
+C: Różdżka Śmierci
 D: Bzowa Różdżka
-POPRAWNA: C
+POPRAWNA: A
 W: Polski tłumacz Andrzej Polkowski nazwał ją Czarną Różdżką. To jedno z trzech Insygniów Śmierci.
 
 P: Jak w polskiej wersji nazywają się uczniowie z domu Hufflepuff?
@@ -2917,143 +2789,151 @@ POPRAWNA: B
 W: Uczniowie Hufflepuffu to Puchoni, a ich symbolem jest borsuk. Z tego domu pochodzi Cedrik Diggory.
 
 P: Jaki przydomek nosił James Potter wśród Huncwotów?
-A: Łapa
+A: Rogacz
 B: Lunatyk
-C: Rogacz
+C: Łapa
 D: Glizdogon
-POPRAWNA: C
+POPRAWNA: A
 W: James był animagiem i zmieniał się w jelenia, dlatego nazywano go Rogaczem. Patronus Harry'ego też jest jeleniem, jak pamiątka po tacie.
 
-P: Kto zagrał Newta Skamandra w filmach „Fantastyczne zwierzęta”?
-A: Eddie Redmayne
-B: Daniel Radcliffe
-C: Benedict Cumberbatch
-D: Tom Hiddleston
+P: Czego dotyka Katie Bell, gdy zostaje przeklęta w szóstym filmie?
+A: Pierścienia
+B: Starej miotły
+C: Podręcznika do eliksirów
+D: Naszyjnika z opalem
+POPRAWNA: D
+W: Naszyjnik miał trafić do Dumbledore'a jako część planu Draco. Katie dotknęła go przez dziurę w paczce i uniosła się w powietrze.
+
+P: Co je Harry, aby oddychać pod wodą w drugim zadaniu turnieju?
+A: Mandragorę
+B: Skrzeloziele
+C: Bezoar
+D: Diabelskie sidła
+POPRAWNA: B
+W: Po zjedzeniu skrzeloziela Harry'emu wyrosły skrzela i błony między palcami. W filmie dał mu je Neville.
+
+P: Kogo Hagrid ukrywa w Zakazanym Lesie w piątym filmie?
+A: Trójgłowego psa Puszka
+B: Smoka Norberta
+C: Swojego przyrodniego brata, olbrzyma Graupa
+D: Stado jednorożców
+POPRAWNA: C
+W: Graup jest olbrzymem i przyrodnim bratem Hagrida. Hagrid przedstawia go Harry'emu i Hermionie w głębi lasu.
+
+P: Jakie stworzenia ciągną powozy do Hogwartu, choć widzą je tylko niektórzy?
+A: Testrale
+B: Hipogryfy
+C: Centaury
+D: Jednorożce
 POPRAWNA: A
-W: Eddie Redmayne zagrał magizoologa Newta Skamandra. Akcja „Fantastycznych zwierząt” rozgrywa się kilkadziesiąt lat przed narodzinami Harry'ego.
+W: Testrale widzą tylko ci, którzy byli świadkami czyjejś śmierci. Harry zobaczył je dopiero po śmierci Cedrika.
+
+P: Co leczy Harry'ego z jadu bazyliszka w Komnacie Tajemnic?
+A: Eliksir pieprzowy
+B: Bezoar
+C: Sok z mandragory
+D: Łzy feniksa
+POPRAWNA: D
+W: Feniks Dumbledore'a wypłakał łzy na ranę Harry'ego. Łzy feniksa mają moc leczenia nawet śmiertelnych ran.
+
+P: Czego szukają śmierciożercy w Departamencie Tajemnic w piątym filmie?
+A: Miecza Gryffindora
+B: Kamienia Filozoficznego
+C: Przepowiedni o Harrym i Voldemorcie
+D: Zmieniacza czasu
+POPRAWNA: C
+W: Przepowiednię przechowywano w szklanej kuli na wysokich półkach. Zdjąć ją mógł tylko ten, kogo dotyczyła.
+
+P: Co Draco Malfoy naprawia w Pokoju Życzeń w szóstym filmie?
+A: Zwierciadło Ain Eingarp
+B: Szafkę Zniknięć
+C: Starą miotłę
+D: Myślodsiewnię
+POPRAWNA: B
+W: Szafka Zniknięć łączyła Hogwart ze sklepem Borgina i Burkesa. Dzięki niej śmierciożercy dostali się do zamku.
+
+P: Jak nazywa się nadmorski domek, do którego Zgredek przenosi przyjaciół z dworu Malfoyów?
+A: Nora
+B: Muszelka
+C: Wrzeszcząca Chata
+D: Dolina Godryka
+POPRAWNA: B
+W: W Muszelce mieszkali Bill i Fleur. Harry pochował tam Zgredka.
+
+P: Jakim przedmiotem jest horkruks ukryty w Pokoju Życzeń?
+A: Diademem Roweny Ravenclaw
+B: Czarą Helgi Hufflepuff
+C: Medalionem Slytherina
+D: Pierścieniem Gaunta
+POPRAWNA: A
+W: Diadem założycielki Ravenclawu leżał wśród tysięcy rzeczy schowanych tam przez uczniów. Zniszczył go magiczny ogień.
+
+P: Co dzieje się ze skarbami w skarbcu Lestrange'ów, gdy się ich dotknie?
+A: Zamieniają się w kamień
+B: Znikają
+C: Mnożą się
+D: Zaczynają śpiewać
+POPRAWNA: C
+W: Na skarbiec rzucono klątwę, przez którą każdy dotknięty przedmiot się powielał. Przyjaciół prawie zasypały złote kielichy.
+
+P: Jak wygląda miejsce, w którym Harry rozmawia z Dumbledore'em po trafieniu zaklęciem Voldemorta?
+A: Jak gabinet dyrektora
+B: Jak Wielka Sala
+C: Jak cmentarz z czwartego filmu
+D: Jak jasny, biały dworzec King's Cross
+POPRAWNA: D
+W: Harry trafia na świetlisty, pusty dworzec King's Cross. Tam Dumbledore wyjaśnia mu, że może wybrać powrót.
+
+P: Kto okłamuje Voldemorta, że Harry nie żyje?
+A: Narcyza Malfoy
+B: Bellatriks Lestrange
+C: Severus Snape
+D: Lucjusz Malfoy
+POPRAWNA: A
+W: Narcyza szeptem spytała Harry'ego, czy Draco żyje. Chciała dostać się do zamku po syna, więc skłamała.
+
+P: Jak ma na imię młodszy syn Harry'ego z epilogu ostatniego filmu?
+A: Remus Artur
+B: Albus Severus
+C: Fred Ronald
+D: Syriusz Albus
+POPRAWNA: B
+W: Harry nazwał syna po dwóch dyrektorach Hogwartu. Mówi mu, że Severus był jednym z najodważniejszych ludzi, jakich znał.
+
+P: Pod jakim adresem znajduje się kwatera główna Zakonu Feniksa?
+A: Dolina Godryka 7
+B: Privet Drive 4
+C: Ulica Pokątna 93
+D: Grimmauld Place 12
+POPRAWNA: D
+W: Dom należał do rodziny Blacków i pojawia się nagle między dwoma mugolskimi domami. Privet Drive 4 to dom Dursleyów.
+
+P: Kto porywa Umbridge w Zakazanym Lesie w piątym filmie?
+A: Dementorzy
+B: Olbrzymie pająki
+C: Centaury
+D: Śmierciożercy
+POPRAWNA: C
+W: Umbridge obraziła centaury, a te zabrały ją w głąb lasu. Hermiona celowo zaprowadziła ją w ich pobliże.
+
+P: Czym Harry ratuje otrutego Rona w gabinecie Slughorna?
+A: Felix Felicis
+B: Łzami feniksa
+C: Skrzelozielem
+D: Bezoarem
+POPRAWNA: D
+W: Bezoar to kamień z żołądka kozy, który chroni przed większością trucizn. Ron napił się zatrutego miodu pitnego.
+
+P: Co jest ukryte w zniczu, który Harry dostaje w spadku po Dumbledorze?
+A: Kamień Wskrzeszenia
+B: Medalion Slytherina
+C: Klucz do skarbca
+D: Zmieniacz czasu
+POPRAWNA: A
+W: Znicz otwiera się, gdy Harry jest gotów oddać życie. Dzięki kamieniowi Harry widzi rodziców, Syriusza i Lupina.
 
 # ================================== POZIOM 3 – pytania 11–15 (do 1 000 000 zł)
 POZIOM: 3
-
-P: Który brytyjski reżyser nakręcił „Harry'ego Pottera i Czarę Ognia”?
-A: Danny Boyle
-B: Kenneth Branagh
-C: Sam Mendes
-D: Mike Newell
-POPRAWNA: D
-W: „Czarę Ognia” wyreżyserował Mike Newell, autor „Czterech wesel i pogrzebu”. Był pierwszym Brytyjczykiem w fotelu reżysera serii.
-
-P: Kto napisał scenariusze do siedmiu z ośmiu filmów o Harrym Potterze?
-A: J.K. Rowling
-B: Steve Kloves
-C: Michael Goldenberg
-D: David Heyman
-POPRAWNA: B
-W: Scenariusze pisał Steve Kloves. Jedynym wyjątkiem jest „Zakon Feniksa”, do którego scenariusz napisał Michael Goldenberg.
-
-P: Który kompozytor napisał muzykę do obu części „Insygniów Śmierci”?
-A: John Williams
-B: Patrick Doyle
-C: Alexandre Desplat
-D: Nicholas Hooper
-POPRAWNA: C
-W: Francuz Alexandre Desplat napisał muzykę do obu części „Insygniów Śmierci”. W ostatnim filmie wykorzystał też dawny Motyw Hedwigi Johna Williamsa.
-
-P: Który kompozytor napisał muzykę do „Czary Ognia”?
-A: Howard Shore
-B: Patrick Doyle
-C: Nicholas Hooper
-D: James Horner
-POPRAWNA: B
-W: Patrick Doyle, stały współpracownik Kennetha Branagha, napisał muzykę do czwartego filmu, w tym walca na Bal Bożonarodzeniowy.
-
-P: Kto był głównym producentem wszystkich ośmiu filmów o Harrym Potterze?
-A: Chris Columbus
-B: Steven Spielberg
-C: George Lucas
-D: David Heyman
-POPRAWNA: D
-W: David Heyman pierwszy dostrzegł książkę o Harrym, zanim ta stała się sławna. Wyprodukował wszystkie filmy z serii.
-
-P: Na dziedzińcu którego angielskiego zamku nakręcono pierwszą lekcję latania na miotłach?
-A: Zamku Alnwick
-B: Zamku Windsor
-C: Zamku Edynburskiego
-D: Zamku Warwick
-POPRAWNA: A
-W: Zamek Alnwick w północnej Anglii zagrał Hogwart w dwóch pierwszych filmach. Na jego dziedzińcu pani Hooch uczy pierwszoroczniaków latać.
-
-P: Która słynna oksfordzka biblioteka zagrała bibliotekę Hogwartu i skrzydło szpitalne?
-A: Biblioteka Brytyjska
-B: Biblioteka Bodlejańska
-C: Biblioteka Johna Rylandsa
-D: Biblioteka Trinity College
-POPRAWNA: B
-W: Średniowieczna czytelnia Duke Humfrey's Library w Bibliotece Bodlejańskiej w Oksfordzie zagrała bibliotekę Hogwartu. Tam Harry szuka pod peleryną informacji o Flamelu.
-
-P: Który londyński kryty targ z XIX wieku zagrał okolice Dziurawego Kotła w pierwszym filmie?
-A: Borough Market
-B: Covent Garden
-C: Camden Market
-D: Leadenhall Market
-POPRAWNA: D
-W: Hagrid prowadzi Harry'ego przez wiktoriański targ Leadenhall Market. Tam znajdują się drzwi do Dziurawego Kotła.
-
-P: Który aktor zagrał 16-letniego Toma Riddle'a ze wspomnień w „Komnacie Tajemnic”?
-A: Hero Fiennes-Tiffin
-B: Frank Dillane
-C: Christian Coulson
-D: Jamie Campbell Bower
-POPRAWNA: C
-W: W drugim filmie Toma Riddle'a z pamiętnika zagrał Christian Coulson. W szóstym filmie młodego Riddle'a grali Hero Fiennes-Tiffin i Frank Dillane.
-
-P: Kim w prawdziwym życiu jest dla Ralpha Fiennesa chłopiec, który zagrał 11-letniego Toma Riddle'a w „Księciu Półkrwi”?
-A: Siostrzeńcem
-B: Synem
-C: Kuzynem
-D: Nie są spokrewnieni
-POPRAWNA: A
-W: Hero Fiennes-Tiffin jest synem siostry Ralpha Fiennesa, czyli jego siostrzeńcem. Wujek gra dorosłego Voldemorta, a siostrzeniec młodego Toma Riddle'a.
-
-P: Który aktor użyczył głosu skrzatowi Zgredkowi?
-A: Simon Pegg
-B: Warwick Davis
-C: Andy Serkis
-D: Toby Jones
-POPRAWNA: D
-W: Zgredek powstał w komputerze, a głosu użyczył mu Toby Jones. Był pierwszą tak ważną postacią w serii stworzoną w całości w komputerze.
-
-P: Który aktor zagrał wytwórcę różdżek Ollivandera?
-A: Jim Broadbent
-B: Michael Gambon
-C: John Hurt
-D: Bill Nighy
-POPRAWNA: C
-W: Ollivandera zagrał John Hurt. W pierwszym filmie mówi Harry'emu, że to różdżka wybiera czarodzieja.
-
-P: Który aktor zagrał Petera Pettigrew, czyli Glizdogona?
-A: Timothy Spall
-B: Toby Jones
-C: David Bradley
-D: Mark Williams
-POPRAWNA: A
-W: Glizdogona zagrał Timothy Spall. Zagrał go jako nerwowego sługę Voldemorta, który przypomina szczura.
-
-P: Z jakiego kraju pochodzi Stanislav Ianevski, który zagrał Wiktora Kruma?
-A: Z Rosji
-B: Z Bułgarii
-C: Z Rumunii
-D: Z Serbii
-POPRAWNA: B
-W: Ianevski jest Bułgarem, tak jak grana przez niego postać. Krum był szukającym reprezentacji Bułgarii w Mistrzostwach Świata w Quidditchu.
-
-P: Która aktorka przejęła rolę Lavender Brown w „Księciu Półkrwi”?
-A: Jessie Cave
-B: Katie Leung
-C: Natalia Tena
-D: Clémence Poésy
-POPRAWNA: A
-W: W szóstym filmie Lavender stała się ważną postacią, dziewczyną Rona. Wcześniej grały ją inne aktorki, a od tego filmu Jessie Cave.
 
 P: Który Ślizgon w ostatnim filmie wywołuje Szatańską Pożogę w Pokoju Życzeń, choć w książce robi to Crabbe?
 A: Draco Malfoy
@@ -3061,39 +2941,23 @@ B: Gregory Goyle
 C: Blaise Zabini
 D: Teodor Nott
 POPRAWNA: B
-W: Aktor grający Crabbe'a nie zagrał w ostatnim filmie, więc jego rolę w tej scenie przejął Goyle. Goyle sam ginie w ogniu Szatańskiej Pożogi.
+W: W filmie Crabbe'a nie ma w tej scenie, a ogień wywołuje Goyle. Sam ginie w płomieniach Szatańskiej Pożogi.
 
 P: Gdzie w filmie Nagini zabija Snape'a, choć w książce dzieje się to we Wrzeszczącej Chacie?
 A: W Wielkiej Sali
 B: W gabinecie dyrektora
-C: Na Wieży Astronomicznej
-D: W hangarze dla łodzi nad jeziorem
-POPRAWNA: D
+C: W hangarze dla łodzi nad jeziorem
+D: Na Wieży Astronomicznej
+POPRAWNA: C
 W: W ostatnim filmie Snape ginie w drewnianym hangarze dla łodzi z oknami na jezioro. Przed śmiercią daje Harry'emu swoje wspomnienia.
 
 P: Którą stronę podręcznika o wilkołakach każe otworzyć Snape na zastępstwie w trzecim filmie?
 A: 194
-B: 294
-C: 394
+B: 394
+C: 294
 D: 494
-POPRAWNA: C
+POPRAWNA: B
 W: Snape zastępuje Lupina i każe uczniom otworzyć książkę na stronie 394, gdzie jest rozdział o wilkołakach. W ten sposób chce zdradzić tajemnicę Lupina.
-
-P: Z którego dramatu Szekspira pochodzą słowa piosenki „Double Trouble” śpiewanej przez chór w trzecim filmie?
-A: Z „Hamleta”
-B: Z „Burzy”
-C: Z „Makbeta”
-D: Z „Romea i Julii”
-POPRAWNA: C
-W: Chór z wielkimi ropuchami śpiewa piosenkę opartą na zaklęciu trzech czarownic z „Makbeta”. Jej słowa to „Double, double, toil and trouble”.
-
-P: Który wokalista brytyjskiego zespołu Pulp wystąpił w „Czarze Ognia” jako śpiewak zespołu na balu?
-A: Chris Martin
-B: Thom Yorke
-C: Damon Albarn
-D: Jarvis Cocker
-POPRAWNA: D
-W: Jarvis Cocker śpiewał w czarodziejskim zespole na Balu Bożonarodzeniowym. Grali z nim też muzycy Radiohead.
 
 P: Gdzie w filmie Harry i Ginny całują się po raz pierwszy?
 A: W Pokoju Życzeń
@@ -3105,35 +2969,171 @@ W: W szóstym filmie Ginny pomaga Harry'emu ukryć podręcznik Księcia Półkrw
 
 P: Jak w polskiej wersji nazywają się łowcy nagród, którzy w siódmym filmie chwytają Harry'ego, Rona i Hermionę?
 A: Łapacze
-B: Szmalcownicy
-C: Tropiciele
+B: Tropiciele
+C: Szmalcownicy
 D: Siepacze
-POPRAWNA: B
+POPRAWNA: C
 W: Polski tłumacz nazwał „Snatchers” szmalcownikami. To nawiązanie do ludzi, którzy w czasie II wojny światowej wydawali ukrywających się Żydów dla pieniędzy.
 
-P: Ile Oscarów zdobyło osiem filmów z głównej serii o Harrym Potterze?
-A: Jednego
-B: Żadnego
-C: Trzy
-D: Pięć
-POPRAWNA: B
-W: Filmy dostały kilkanaście nominacji, m.in. za scenografię, efekty specjalne i muzykę, ale żadnej nagrody. Oscara zdobyły dopiero „Fantastyczne zwierzęta” za kostiumy.
+P: Kto niszczy czarę Helgi Hufflepuff w ostatnim filmie?
+A: Harry
+B: Ron
+C: Neville
+D: Hermiona
+POPRAWNA: D
+W: Hermiona przebiła czarę kłem bazyliszka w Komnacie Tajemnic. Ron otworzył przejście, naśladując język węży.
 
-P: Który z ośmiu filmów jest najdłuższy?
-A: Komnata Tajemnic
-B: Czara Ognia
-C: Zakon Feniksa
-D: Insygnia Śmierci: część II
-POPRAWNA: A
-W: „Komnata Tajemnic” trwa około 161 minut i jest najdłuższa w serii. Najkrótsza jest ostatnia część „Insygniów Śmierci”, która trwa około 130 minut.
-
-P: Jak nazywa się lokomotywa, która grała Ekspres Hogwart?
-A: Mallard
-B: Flying Scotsman
-C: Olton Hall
-D: Tornado
+P: Co według wspomnień Snape'a spowodowało poczernienie dłoni Dumbledore'a?
+A: Oddech smoka
+B: Ugryzienie węża Nagini
+C: Klątwa na pierścieniu, który był horkruksem
+D: Zaklęcie Bellatriks
 POPRAWNA: C
-W: Ekspres Hogwart grała parowa lokomotywa Olton Hall z 1937 roku. Do filmów przemalowano ją na czerwono i nazwano „Hogwarts Castle”.
+W: Dumbledore założył pierścień, który był horkruksem Voldemorta. Snape zatrzymał klątwę w dłoni, ale nie mógł jej cofnąć.
+
+P: Co śmierciożercy robią z Norą w szóstym filmie, choć w książce tego nie ma?
+A: Podpalają ją
+B: Zamieniają ją w kamień
+C: Kradną z niej zegar
+D: Zalewają ją wodą
+POPRAWNA: A
+W: W filmie śmierciożercy atakują Norę w święta i otaczają ją ogniem. Ta scena nie występuje w książce.
+
+P: Kto z portretu w gospodzie Aberfortha przyprowadza Neville'a tunelem z Hogwartu?
+A: Gruba Dama
+B: Lily Potter
+C: Rowena Ravenclaw
+D: Ariana, siostra Dumbledore'ów
+POPRAWNA: D
+W: Ariana była młodszą siostrą Albusa i Aberfortha. Za jej portretem ukryto przejście prowadzące do Pokoju Życzeń.
+
+P: Jak nazywa się gospoda w Hogsmeade prowadzona przez Aberfortha Dumbledore'a?
+A: Trzy Miotły
+B: Pod Świńskim Łbem
+C: Dziurawy Kocioł
+D: Pod Złotym Zniczem
+POPRAWNA: B
+W: Pod Świńskim Łbem to ponura gospoda na skraju Hogsmeade. Trzy Miotły to gospoda pani Rosmerty, a Dziurawy Kocioł stoi w Londynie.
+
+P: Jaki przedmiot ze spadku po Dumbledorze pomaga Ronowi wrócić do przyjaciół w siódmym filmie?
+A: Złoty znicz
+B: Wygaszacz
+C: Kompas
+D: Zmieniacz czasu
+POPRAWNA: B
+W: Wygaszacz potrafi zabierać i oddawać światło. Ron usłyszał z niego głos Hermiony, a światełko poprowadziło go do przyjaciół.
+
+P: Jaką książkę Dumbledore zapisuje w testamencie Hermionie?
+A: „Fantastyczne zwierzęta i jak je znaleźć”
+B: „Historię Hogwartu”
+C: „Eliksiry dla zaawansowanych”
+D: „Baśnie barda Beedle'a”
+POPRAWNA: D
+W: W tej książce Hermiona znalazła opowieść o trzech braciach. Tak przyjaciele dowiedzieli się o Insygniach Śmierci.
+
+P: Czym gobliny odpędzają smoka pilnującego skarbców pod bankiem Gringotta?
+A: Brzęczącymi metalowymi grzechotkami
+B: Ogniem z pochodni
+C: Zaklęciem usypiającym
+D: Gwizdkami
+POPRAWNA: A
+W: Smok nauczył się, że ten dźwięk oznacza ból, więc cofał się, gdy go słyszał. Przyjaciele też użyli grzechotek.
+
+P: Gdzie przez cały rok jest więziony prawdziwy Szalonooki Moody w czwartym filmie?
+A: W Komnacie Tajemnic
+B: W Azkabanie
+C: W magicznym kufrze
+D: We Wrzeszczącej Chacie
+POPRAWNA: C
+W: Fałszywy Moody trzymał prawdziwego w głębokim kufrze i brał od niego włosy do eliksiru wielosokowego.
+
+P: Jaki nawyk łączy w czwartym filmie Barty'ego Croucha juniora i fałszywego Moody'ego?
+A: Szybkie oblizywanie warg językiem
+B: Gwizdanie przez zęby
+C: Mruganie jednym okiem
+D: Pocieranie nosa
+POPRAWNA: A
+W: Ten sam ruch języka widać u Croucha juniora we wspomnieniu z myślodsiewni i u Moody'ego. To wskazówka, że chodzi o tę samą osobę.
+
+P: Kto w piątym filmie odkrywa Pokój Życzeń, w którym ćwiczy Gwardia Dumbledore'a?
+A: Hermiona Granger
+B: Neville Longbottom
+C: Luna Lovegood
+D: Zgredek
+POPRAWNA: B
+W: W filmie pokój znalazł Neville, a w książce powiedział o nim Zgredek. Pokój pojawia się temu, kto naprawdę go potrzebuje.
+
+P: Kto w filmie zdradza Gwardię Dumbledore'a, gdy Umbridge poda mu veritaserum?
+A: Lavender Brown
+B: Marietta Edgecombe
+C: Cho Chang
+D: Ginny Weasley
+POPRAWNA: C
+W: W książce zdrajczynią była Marietta. W filmie Umbridge podała eliksir prawdy Cho, przez co Harry odsunął się od niej.
+
+P: Ile punktów dostaje Harry od Dumbledore'a na uczcie kończącej pierwszy film?
+A: 100
+B: 50
+C: 10
+D: 60
+POPRAWNA: D
+W: Ron i Hermiona dostali po 50 punktów, Harry 60, a Neville 10. Dzięki temu Gryffindor wyprzedził Slytherin.
+
+P: Co robi feniks Dumbledore'a bazyliszkowi w Komnacie Tajemnic?
+A: Wydziobuje mu oczy
+B: Podpala go
+C: Usypia go śpiewem
+D: Zamienia go w kamień
+POPRAWNA: A
+W: Bez oczu bazyliszek nie mógł już zabijać spojrzeniem. Wtedy Harry mógł stanąć z nim do walki.
+
+P: W jakiej księgarni na ulicy Pokątnej Lucjusz Malfoy podrzuca Ginny pamiętnik Toma Riddle'a?
+A: U Madame Malkin
+B: U Borgina i Burkesa
+C: W Esach i Floresach
+D: U Ollivandera
+POPRAWNA: C
+W: W Esach i Floresach Lockhart podpisywał swoje książki. Lucjusz wsunął pamiętnik do kociołka Ginny między jej podręczniki.
+
+P: Na czyj pogrzeb idzie Harry pod wpływem Felix Felicis w szóstym filmie?
+A: Profesora Dumbledore'a
+B: Hipogryfa Hardodzioba
+C: Skrzata Zgredka
+D: Olbrzymiego pająka Aragoga
+POPRAWNA: D
+W: Na pogrzebie u Hagrida był też Slughorn. Dzięki temu Harry zdobył od niego prawdziwe wspomnienie o horkruksach.
+
+P: Jaki patronus prowadzi Harry'ego do miecza Gryffindora w zamarzniętym jeziorze?
+A: Srebrny jeleń
+B: Srebrna łania
+C: Srebrna wydra
+D: Srebrny feniks
+POPRAWNA: B
+W: Łanię wyczarował Snape, a taki sam patronus miała Lily. Harry dowiaduje się o tym z jego wspomnień.
+
+P: Który duch zdradza Harry'emu, gdzie szukać diademu Ravenclaw?
+A: Szara Dama
+B: Prawie Bezgłowy Nick
+C: Gruby Mnich
+D: Krwawy Baron
+POPRAWNA: A
+W: Szara Dama to Helena, córka Roweny Ravenclaw. Przed laty zdradziła miejsce ukrycia diademu Tomowi Riddle'owi.
+
+P: Kto nosi na szyi prawdziwy medalion Slytherina, gdy przyjaciele wchodzą do Ministerstwa w siódmym filmie?
+A: Mundungus Fletcher
+B: Rufus Scrimgeour
+C: Pius Thicknesse
+D: Dolores Umbridge
+POPRAWNA: D
+W: Medalion ukradł z domu Blacków Mundungus Fletcher, a Umbridge mu go odebrała. Przyjaciele zdobyli go podczas rozprawy w Ministerstwie.
+
+P: Ile razy Hermiona obraca zmieniacz czasu, gdy cofa się z Harrym w trzecim filmie?
+A: Pięć razy
+B: Raz
+C: Trzy razy
+D: Dziesięć razy
+POPRAWNA: C
+W: Dumbledore podpowiedział, że trzy obroty wystarczą. Przyjaciele cofnęli się do chwili sprzed egzekucji Hardodzioba.
 
 TEMAT: Boże Narodzenie w Polsce
 MUZYKA: swieta
