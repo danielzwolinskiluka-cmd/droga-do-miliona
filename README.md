@@ -2,7 +2,7 @@
 
 Teleturniej w przeglądarce: 15 pytań do miliona, koła ratunkowe, 60 sekund na odpowiedź, TOP 10 wyników, muzyka dopasowana do tematu i wyjaśnienia po każdej odpowiedzi.
 
-Tematy: Polska, Harry Potter – książki, Boże Narodzenie w Polsce, Szkoła podstawowa – klasy 1–3.
+Tematy: Polska, Harry Potter – książki, Harry Potter – filmy (wersja polska), Boże Narodzenie w Polsce, Szkoła podstawowa – klasy 1–3.
 
 ## Jak grać
 

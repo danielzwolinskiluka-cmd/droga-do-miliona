@@ -990,8 +990,8 @@
       o.value = i; o.textContent = t.nazwa + ' (' + t.pytania.length + ' pyt.)';
       sel.appendChild(o);
     });
-    const zapamietany = parseInt(pamiec.czytaj(KLUCZ_TEMAT), 10);
-    if (zapamietany >= 0 && zapamietany < dane.tematy.length) sel.value = String(zapamietany);
+    const zapamietany = dane.tematy.findIndex(t => t.nazwa === pamiec.czytaj(KLUCZ_TEMAT));   // po nazwie, bo kolejność tematów może się zmienić
+    if (zapamietany >= 0) sel.value = String(zapamietany);
     if (dane.tematy.length === 1) {
       $('temat-jeden').hidden = false;
       $('temat-jeden').textContent = dane.tematy[0].nazwa;
@@ -1019,12 +1019,13 @@
       b.className = 'kafelek';
       b.setAttribute('role', 'radio');
       b.dataset.i = i;
-      b.innerHTML = '<span class="ikona">' + (IKONY_TEMATOW[stylTematu(t)] || '❓') + '</span>' +
+      const ikona = /film|kino/i.test(t.nazwa) ? '🎬' : (IKONY_TEMATOW[stylTematu(t)] || '❓');
+      b.innerHTML = '<span class="ikona">' + ikona + '</span>' +
         '<span class="opis"><span class="nazwa">' + esc(t.nazwa) + '</span><span class="ile">' + t.pytania.length + ' pytań</span></span>' +
         '<span class="znacznik"></span>';
       b.addEventListener('click', () => {
         sel.value = String(i);
-        pamiec.zapisz(KLUCZ_TEMAT, String(i));
+        pamiec.zapisz(KLUCZ_TEMAT, t.nazwa);
         aktualizujInfo();
       });
       box.appendChild(b);
