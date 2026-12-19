@@ -94,6 +94,7 @@ DROGA DO MILIONA – INSTRUKCJA
                     kosmos      – przestrzenna, spokojna,
                     swieta      – świąteczna, z dzwoneczkami sań,
                     szkola      – wesoła, szkolna, z ksylofonem,
+                    retro       – syntezatory i perkusja w stylu lat 80.,
                     brak        – bez muzyki.
                 Bez tej linii gra sama dobierze muzykę po nazwie tematu.
    - POZIOM:    skala trudności od 1 do 3. Dotyczy wszystkich kolejnych pytań

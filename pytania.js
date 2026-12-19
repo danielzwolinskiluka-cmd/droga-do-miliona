@@ -19,6 +19,7 @@
                                  kosmos      = przestrzenna, spokojna
                                  swieta      = świąteczna, z dzwoneczkami sań
                                  szkola      = wesoła, szkolna, z ksylofonem
+                                 retro       = syntezatory i perkusja w stylu lat 80.
                                  brak        = bez muzyki
                                Bez tej linii gra dobierze muzykę po nazwie tematu.
      POZIOM: 1               – poziom trudności kolejnych pytań (1–3):
@@ -5962,5 +5963,1420 @@ C: 12 lat
 D: 14 lat
 POPRAWNA: B
 W: Kartę rowerową można zdobyć od 10 roku życia. Wtedy dziecko może samo jeździć rowerem po drodze.
+
+TEMAT: Polska muzyka lat 80. i 90.
+MUZYKA: retro
+
+# Polski rock, pop, disco polo i hip-hop z lat 80. i 90.: zespoły, wokaliści, przeboje,
+# festiwale (Jarocin, Opole, Sopot, Przystanek Woodstock), radio i Eurowizja.
+
+# ================================== POZIOM 1 – pytania 1–5 (do 1 000 zł)
+POZIOM: 1
+
+P: Kto był wokalistą zespołu Lady Pank?
+A: Robert Gawliński
+B: Grzegorz Markowski
+C: Krzysztof Cugowski
+D: Janusz Panasewicz
+POPRAWNA: D
+W: Janusz Panasewicz śpiewa w Lady Pank od początku lat 80. Zespół założył gitarzysta Jan Borysewicz.
+
+P: Kto śpiewał w zespole Perfect?
+A: Janusz Panasewicz
+B: Kazik Staszewski
+C: Grzegorz Markowski
+D: Ryszard Riedel
+POPRAWNA: C
+W: Grzegorz Markowski to głos Perfectu, a muzykę i teksty pisał często gitarzysta Zbigniew Hołdys.
+
+P: Jak miała na pseudonim charyzmatyczna wokalistka zespołu Maanam?
+A: Kayah
+B: Kora
+C: Urszula
+D: Shazza
+POPRAWNA: B
+W: Kora, czyli Olga Jackowska, śpiewała w krakowskim Maanamie. Była jedną z największych gwiazd polskiego rocka.
+
+P: Kto jest liderem i wokalistą zespołu Kult?
+A: Kazik Staszewski
+B: Muniek Staszczyk
+C: Artur Rojek
+D: Lech Janerka
+POPRAWNA: A
+W: Kazik Staszewski prowadzi Kult od lat 80. Nagrywał też płyty solowe, np. „Spalam się”.
+
+P: Kto jest wokalistą zespołu T.Love?
+A: Krzysztof Skiba
+B: Kazik Staszewski
+C: Muniek Staszczyk
+D: Robert Gawliński
+POPRAWNA: C
+W: Muniek Staszczyk śpiewa w T.Love i pisze teksty. Zespół zaczynał w Częstochowie na początku lat 80.
+
+P: Kto był wokalistą bluesowego zespołu Dżem?
+A: Grzegorz Ciechowski
+B: Ryszard Riedel
+C: Marek Piekarczyk
+D: Janusz Panasewicz
+POPRAWNA: B
+W: Ryszard Riedel to legenda Dżemu i polskiego bluesa. Zmarł w 1994 roku, a jego głos zna każdy fan rocka.
+
+P: Kto jest wokalistką zespołu Bajm?
+A: Małgorzata Ostrowska
+B: Edyta Bartosiewicz
+C: Kora
+D: Beata Kozidrak
+POPRAWNA: D
+W: Beata Kozidrak śpiewa w Bajmie od lat 70. Zespół pochodzi z Lublina.
+
+P: Kto był liderem zespołu Republika?
+A: Grzegorz Ciechowski
+B: Zbigniew Hołdys
+C: Jan Borysewicz
+D: Kazik Staszewski
+POPRAWNA: A
+W: Grzegorz Ciechowski pisał teksty, śpiewał i grał w Republice. Nagrywał też solo jako Obywatel G.C.
+
+P: Kto jest wokalistką zespołu Hey?
+A: Kasia Kowalska
+B: Katarzyna Nosowska
+C: Anita Lipnicka
+D: Justyna Steczkowska
+POPRAWNA: B
+W: Katarzyna Nosowska śpiewa w Hey od jego debiutu w 1993 roku. Pisze też teksty, za które dostała wiele nagród.
+
+P: Kto był wokalistą zespołu Myslovitz w latach 90.?
+A: Krzysztof Skiba
+B: Muniek Staszczyk
+C: Robert Gawliński
+D: Artur Rojek
+POPRAWNA: D
+W: Artur Rojek śpiewał w Myslovitz do 2011 roku. Później założył OFF Festival w Katowicach.
+
+P: Kto jest wokalistą i liderem zespołu Wilki?
+A: Janusz Panasewicz
+B: Artur Rojek
+C: Robert Gawliński
+D: Grzegorz Markowski
+POPRAWNA: C
+W: Robert Gawliński założył Wilki na początku lat 90. Zespół szybko zdobył popularność balladami i rockowymi przebojami.
+
+P: Kto przez lata był głównym wokalistą Budki Suflera?
+A: Krzysztof Cugowski
+B: Grzegorz Markowski
+C: Ryszard Rynkowski
+D: Krzysztof Krawczyk
+POPRAWNA: A
+W: Krzysztof Cugowski śpiewał w lubelskiej Budce Suflera przez większą część jej historii. Muzykę pisał głównie Romuald Lipko.
+
+P: Kto była wokalistką zespołu Lombard w latach 80.?
+A: Małgorzata Ostrowska
+B: Beata Kozidrak
+C: Urszula
+D: Wanda Kwietniewska
+POPRAWNA: A
+W: Małgorzata Ostrowska śpiewała w poznańskim Lombardzie największe przeboje zespołu. Ma mocny, rockowy głos.
+
+P: Który zespół nagrał przebój „Mniej niż zero”?
+A: Perfect
+B: Lady Pank
+C: Republika
+D: Kombi
+POPRAWNA: B
+W: „Mniej niż zero” to jeden z pierwszych wielkich przebojów Lady Pank z początku lat 80. Do dziś śpiewają go całe stadiony.
+
+P: Który zespół nagrał piosenkę „Autobiografia”?
+A: Dżem
+B: Budka Suflera
+C: Lady Pank
+D: Perfect
+POPRAWNA: D
+W: „Autobiografia” Perfectu opowiada o pokoleniu dorastającym w powojennej Polsce. Śpiewa ją Grzegorz Markowski.
+
+P: Który zespół nagrał piosenkę „Biała flaga”?
+A: Maanam
+B: Kult
+C: Republika
+D: T.Love
+POPRAWNA: C
+W: „Biała flaga” to jeden z pierwszych przebojów toruńskiej Republiki, z charakterystycznym głosem Grzegorza Ciechowskiego.
+
+P: Kto śpiewał przebój „Kocham cię, kochanie moje”?
+A: Lombard
+B: Bajm
+C: Maanam
+D: Hey
+POPRAWNA: C
+W: Ten przebój Maanamu śpiewała Kora. To jedna z najbardziej znanych polskich piosenek o miłości.
+
+P: Który zespół nagrał piosenkę „Arahja”?
+A: T.Love
+B: Kult
+C: Dżem
+D: Wilki
+POPRAWNA: B
+W: „Arahja” to jeden z najsłynniejszych utworów Kultu, z głosem Kazika Staszewskiego.
+
+P: Który zespół nagrał piosenkę „Warszawa”?
+A: Kult
+B: Elektryczne Gitary
+C: Perfect
+D: T.Love
+POPRAWNA: D
+W: „Warszawa” to przebój T.Love o stolicy. Muniek Staszczyk przyjechał do niej z Częstochowy.
+
+P: Który zespół nagrał bluesowy przebój „Whisky”?
+A: Dżem
+B: TSA
+C: Budka Suflera
+D: Turbo
+POPRAWNA: A
+W: „Whisky” to jedna z najbardziej znanych piosenek Dżemu. Na koncertach śpiewała ją cała publiczność.
+
+P: Który zespół nagrał przebój „Co mi Panie dasz”?
+A: Lombard
+B: Varius Manx
+C: Maanam
+D: Bajm
+POPRAWNA: D
+W: „Co mi Panie dasz” to przebój Bajmu z lat 90., śpiewany przez Beatę Kozidrak.
+
+P: Który zespół nagrał piosenkę „Teksański”?
+A: Myslovitz
+B: Hey
+C: Wilki
+D: Kult
+POPRAWNA: B
+W: „Teksański” znalazł się na debiutanckiej płycie Hey z 1993 roku. Dzięki niemu zespół stał się sławny.
+
+P: Który zespół nagrał piosenkę „Długość dźwięku samotności”?
+A: Myslovitz
+B: Hey
+C: T.Love
+D: Wilki
+POPRAWNA: A
+W: „Długość dźwięku samotności” to jeden z największych przebojów Myslovitz z końca lat 90.
+
+P: Który zespół nagrał piosenkę „Baśka”?
+A: Big Cyc
+B: Lady Pank
+C: Wilki
+D: Kombi
+POPRAWNA: C
+W: „Baśka” to rockowy przebój Wilków z początku lat 90. Śpiewa go Robert Gawliński.
+
+P: Który zespół nagrał piosenkę „Bal wszystkich świętych”?
+A: Perfect
+B: Budka Suflera
+C: Lady Pank
+D: Republika
+POPRAWNA: B
+W: „Bal wszystkich świętych” to ballada Budki Suflera z lat 90., śpiewana przez Krzysztofa Cugowskiego.
+
+P: Który zespół nagrał piosenkę „Przeżyj to sam”?
+A: Lombard
+B: Bajm
+C: Maanam
+D: Perfect
+POPRAWNA: A
+W: „Przeżyj to sam” to przebój Lombardu z lat 80. Ludzie traktowali go wtedy jak hymn pokolenia.
+
+P: Który zespół nagrał przebój „Słodkiego miłego życia”?
+A: Lady Pank
+B: Papa Dance
+C: Kombi
+D: Bajm
+POPRAWNA: C
+W: „Słodkiego miłego życia” to przebój Kombi, zespołu znanego z brzmienia syntezatorów. Grał w nim klawiszowiec Sławomir Łosowski.
+
+P: Który zespół nagrał piosenkę „Pocztówka z wakacji”?
+A: Boys
+B: Kombi
+C: Bajm
+D: Papa Dance
+POPRAWNA: D
+W: „Pocztówka z wakacji” to przebój Papa Dance, jednego z najpopularniejszych zespołów popowych lat 80.
+
+P: Która piosenkarka śpiewa przebój „Dmuchawce, latawce, wiatr”?
+A: Kayah
+B: Urszula
+C: Edyta Górniak
+D: Kasia Kowalska
+POPRAWNA: B
+W: „Dmuchawce, latawce, wiatr” to jeden z największych przebojów Urszuli. Jej śpiewanie znamy od lat 80.
+
+P: Który zespół nagrał piosenkę „Orła cień”?
+A: Wilki
+B: Hey
+C: Varius Manx
+D: Myslovitz
+POPRAWNA: C
+W: „Orła cień” to przebój Varius Manx z lat 90., śpiewany przez Kasię Stankiewicz.
+
+P: Który zespół nagrał piosenkę „Kiler” do komedii o tym samym tytule?
+A: Kult
+B: Big Cyc
+C: T.Love
+D: Elektryczne Gitary
+POPRAWNA: D
+W: Elektryczne Gitary nagrały „Kilera” do filmu Juliusza Machulskiego z 1997 roku z Cezarym Pazurą.
+
+P: Który zespół nagrał żartobliwy przebój „Makumba”?
+A: Big Cyc
+B: Elektryczne Gitary
+C: Kult
+D: Kombi
+POPRAWNA: A
+W: „Makumba” to jeden z najbardziej znanych przebojów Big Cyca, zespołu słynącego z żartobliwych tekstów.
+
+P: Który raper nagrał przebój „Scyzoryk”?
+A: Magik
+B: Peja
+C: Liroy
+D: O.S.T.R.
+POPRAWNA: C
+W: „Scyzoryk” Liroya z 1995 roku był jednym z pierwszych wielkich przebojów polskiego hip-hopu.
+
+P: Kto śpiewa przebój „Niech żyje bal”?
+A: Majka Jeżowska
+B: Urszula
+C: Beata Kozidrak
+D: Maryla Rodowicz
+POPRAWNA: D
+W: „Niech żyje bal” to przebój Maryli Rodowicz z lat 80. Słowa napisała Agnieszka Osiecka.
+
+P: Kto śpiewa piosenkę „Jedzie pociąg z daleka”?
+A: Krzysztof Krawczyk
+B: Ryszard Rynkowski
+C: Andrzej Zaucha
+D: Krzysztof Cugowski
+POPRAWNA: B
+W: „Jedzie pociąg z daleka” to przebój Ryszarda Rynkowskiego. Wcześniej śpiewał on w zespole Vox.
+
+P: Kto śpiewa piosenkę „Wszystkie dzieci nasze są”?
+A: Majka Jeżowska
+B: Natalia Kukulska
+C: Urszula
+D: Maryla Rodowicz
+POPRAWNA: A
+W: Majka Jeżowska śpiewała wiele piosenek dla dzieci. „Wszystkie dzieci nasze są” mówi o tym, że wszystkie dzieci są ważne.
+
+P: Kto śpiewa piosenkę dla dzieci „A ja wolę moją mamę”?
+A: Edyta Górniak
+B: Natalia Kukulska
+C: Kasia Kowalska
+D: Majka Jeżowska
+POPRAWNA: D
+W: To kolejny przebój Majki Jeżowskiej dla dzieci. Do dziś śpiewa się go w przedszkolach.
+
+P: Który zespół disco polo nagrał „Majteczki w kropeczki”?
+A: Akcent
+B: Boys
+C: Bayer Full
+D: Top One
+POPRAWNA: C
+W: „Majteczki w kropeczki” to przebój Bayer Full, zespołu Sławomira Świerzyńskiego. Był bardzo popularny w latach 90.
+
+P: Który zespół disco polo nagrał przebój „Jesteś szalona”?
+A: Bayer Full
+B: Boys
+C: Akcent
+D: Shazza
+POPRAWNA: B
+W: „Jesteś szalona” to przebój zespołu Boys z Marcinem Millerem. To jedna z najbardziej znanych piosenek disco polo.
+
+P: Jak nazywa się taneczny gatunek muzyki z prostymi melodiami, bardzo popularny w Polsce w latach 90.?
+A: Disco polo
+B: Hip-hop
+C: Punk
+D: Jazz
+POPRAWNA: A
+W: Disco polo grano na weselach i festynach, a w telewizji leciało w programach takich jak „Disco Relax”. Najwięcej zespołów pochodziło z Podlasia.
+
+P: Który zespół nagrał piosenkę „Kryzysowa narzeczona”?
+A: Perfect
+B: Lady Pank
+C: Kombi
+D: Lombard
+POPRAWNA: B
+W: „Kryzysowa narzeczona” to przebój Lady Pank z lat 80. Zespół miał wtedy mnóstwo hitów na listach przebojów.
+
+P: Który zespół nagrał piosenkę „Nie płacz Ewka”?
+A: Perfect
+B: Lady Pank
+C: Budka Suflera
+D: Dżem
+POPRAWNA: A
+W: „Nie płacz Ewka” to przebój Perfectu z lat 80., śpiewany przez Grzegorza Markowskiego.
+
+P: Który zespół nagrał piosenkę „Cykady na Cykladach”?
+A: Republika
+B: Bajm
+C: Lombard
+D: Maanam
+POPRAWNA: D
+W: „Cykady na Cykladach” to wakacyjny przebój Maanamu z Korą. Cyklady to greckie wyspy.
+
+P: Który zespół nagrał piosenkę „Telefony”?
+A: Perfect
+B: Kult
+C: Republika
+D: Kombi
+POPRAWNA: C
+W: „Telefony” to jeden z przebojów Republiki z lat 80. Zespół Grzegorza Ciechowskiego wyróżniał się nowoczesnym brzmieniem.
+
+P: Który zespół nagrał piosenkę zatytułowaną po prostu „Polska”?
+A: Perfect
+B: Kult
+C: T.Love
+D: Lady Pank
+POPRAWNA: B
+W: „Polska” Kultu to krytyczny i ironiczny obraz kraju lat 80. To jeden z najsłynniejszych utworów zespołu.
+
+P: Który zespół nagrał piosenkę „Wehikuł czasu”?
+A: TSA
+B: Budka Suflera
+C: Dżem
+D: Republika
+POPRAWNA: C
+W: „Wehikuł czasu” to jedna z najpiękniejszych piosenek Dżemu, śpiewana przez Ryszarda Riedla.
+
+P: Który zespół nagrał piosenkę „Józek, nie daruję ci tej nocy”?
+A: Bajm
+B: Lombard
+C: Maanam
+D: Papa Dance
+POPRAWNA: A
+W: To przebój Bajmu z lat 80., śpiewany przez Beatę Kozidrak.
+
+P: Który zespół nagrał piosenkę „Szklana pogoda”?
+A: Republika
+B: Perfect
+C: Bajm
+D: Lombard
+POPRAWNA: D
+W: „Szklana pogoda” to przebój Lombardu z Małgorzatą Ostrowską. Lombard był jednym z najpopularniejszych zespołów lat 80.
+
+P: Który zespół nagrał anglojęzyczny przebój „Son of the Blue Sky”?
+A: Wilki
+B: Myslovitz
+C: Hey
+D: Lady Pank
+POPRAWNA: A
+W: „Son of the Blue Sky” to przebój Wilków z początku lat 90. Wilki śpiewały po polsku i po angielsku.
+
+P: Który zespół nagrał piosenkę „Zanim zrozumiesz”?
+A: Wilki
+B: Hey
+C: Bajm
+D: Varius Manx
+POPRAWNA: D
+W: „Zanim zrozumiesz” to przebój Varius Manx z lat 90., śpiewany przez Anitę Lipnicką.
+
+P: Kto reprezentował Polskę w pierwszym występie na Eurowizji w 1994 roku?
+A: Justyna Steczkowska
+B: Kasia Kowalska
+C: Edyta Górniak
+D: Kayah
+POPRAWNA: C
+W: Edyta Górniak zaśpiewała w Dublinie piosenkę „To nie ja!”. Polska debiutowała wtedy na Eurowizji.
+
+P: Które miejsce zajęła Edyta Górniak na Eurowizji w 1994 roku?
+A: Pierwsze
+B: Drugie
+C: Piąte
+D: Dziesiąte
+POPRAWNA: B
+W: Edyta Górniak zajęła 2. miejsce. To najlepszy wynik Polski w historii konkursu.
+
+P: Jaką piosenkę zaśpiewała Edyta Górniak na Eurowizji w 1994 roku?
+A: „Sama”
+B: „To nie ja!”
+C: „Ale jestem”
+D: „To takie proste”
+POPRAWNA: B
+W: „To nie ja!” to piosenka, z którą Górniak zajęła 2. miejsce. Pozostałe tytuły zaśpiewali reprezentanci Polski w kolejnych latach.
+
+P: Kto nagrał z Goranem Bregoviciem przebojową płytę w 1999 roku?
+A: Kayah
+B: Edyta Górniak
+C: Urszula
+D: Kasia Kowalska
+POPRAWNA: A
+W: Płyta „Kayah i Bregović” sprzedała się w setkach tysięcy egzemplarzy. Znalazły się na niej przeboje „Prawy do lewego” i „Śpij kochanie, śpij”.
+
+P: Który zespół nagrał piosenkę „Zawsze tam, gdzie ty”?
+A: Kombi
+B: Perfect
+C: Lady Pank
+D: Republika
+POPRAWNA: C
+W: „Zawsze tam, gdzie ty” to romantyczna ballada Lady Pank. Należy do największych przebojów zespołu.
+
+P: Który zespół nagrał piosenkę „Chcemy być sobą”?
+A: Republika
+B: Lady Pank
+C: Kult
+D: Perfect
+POPRAWNA: D
+W: „Chcemy być sobą” to jeden z pierwszych przebojów Perfectu z 1981 roku. Młodzi ludzie słyszeli w nim pragnienie wolności.
+
+P: Który zespół nagrał piosenkę „Boskie Buenos”?
+A: Lombard
+B: Bajm
+C: Maanam
+D: Republika
+POPRAWNA: C
+W: „Boskie Buenos” to wczesny przebój Maanamu. Kora śpiewa w nim o Buenos Aires.
+
+P: Który zespół nagrał piosenkę „King”?
+A: T.Love
+B: Kult
+C: Big Cyc
+D: Wilki
+POPRAWNA: A
+W: „King” to przebój T.Love z lat 90., śpiewany przez Muńka Staszczyka.
+
+P: Która piosenkarka śpiewa piosenkę „Konik na biegunach”?
+A: Majka Jeżowska
+B: Urszula
+C: Maryla Rodowicz
+D: Beata Kozidrak
+POPRAWNA: B
+W: „Konik na biegunach” to jeden z pierwszych dużych przebojów Urszuli z lat 80.
+
+P: W jakim mieście w Wielkopolsce odbywał się słynny festiwal rockowy lat 80.?
+A: W Kołobrzegu
+B: W Opolu
+C: W Sopocie
+D: W Jarocinie
+POPRAWNA: D
+W: Festiwal w Jarocinie był najważniejszym miejscem polskiego rocka i punka w latach 80. Zaczynało tam wiele słynnych zespołów.
+
+P: W jakim mieście od 1963 roku odbywa się Krajowy Festiwal Piosenki Polskiej?
+A: W Krakowie
+B: W Sopocie
+C: W Opolu
+D: W Jarocinie
+POPRAWNA: C
+W: Festiwal w Opolu odbywa się w amfiteatrze od 1963 roku. Na jego scenie występowały prawie wszystkie gwiazdy polskiej muzyki.
+
+P: W którym nadmorskim mieście odbywają się festiwale w Operze Leśnej?
+A: W Gdyni
+B: W Sopocie
+C: W Kołobrzegu
+D: W Międzyzdrojach
+POPRAWNA: B
+W: Opera Leśna w Sopocie to amfiteatr w lesie, w którym od lat odbywa się festiwal piosenki.
+
+P: Kto zorganizował festiwal Przystanek Woodstock?
+A: Jurek Owsiak
+B: Kazik Staszewski
+C: Marek Niedźwiecki
+D: Wojciech Mann
+POPRAWNA: A
+W: Jurek Owsiak, twórca Wielkiej Orkiestry Świątecznej Pomocy, zorganizował Przystanek Woodstock w 1995 roku. Był to podziękowanie dla wolontariuszy.
+
+P: Na czym najczęściej słuchano muzyki z własnych nagrań w Polsce lat 80.?
+A: W serwisach streamingowych
+B: Na płytach CD
+C: Na pendrive'ach
+D: Na kasetach magnetofonowych
+POPRAWNA: D
+W: Kasety magnetofonowe były tanie i można było na nie nagrywać piosenki z radia. Płyty CD rozpowszechniły się dopiero w latach 90.
+
+P: Kto jest liderem zespołu Ich Troje, znanym z kolorowych włosów?
+A: Michał Wiśniewski
+B: Krzysztof Skiba
+C: Muniek Staszczyk
+D: Robert Gawliński
+POPRAWNA: A
+W: Michał Wiśniewski założył Ich Troje w Łodzi w połowie lat 90. Wyróżniał się kolorowymi fryzurami.
+
+P: Od nazwy jakiego miasta pochodzi nazwa zespołu Myslovitz?
+A: Mielec
+B: Myślenice
+C: Mszana
+D: Mysłowice
+POPRAWNA: D
+W: Myslovitz to dawna, niemiecka nazwa Mysłowic na Śląsku, miasta, z którego pochodzi zespół.
+
+P: Który zespół nagrał piosenkę „Baranek”?
+A: T.Love
+B: Kult
+C: Big Cyc
+D: Dżem
+POPRAWNA: B
+W: „Baranek” to przebój Kultu. Słowa napisał Stanisław Staszewski, ojciec Kazika.
+
+P: Który zespół nagrał piosenkę „Krakowski spleen”?
+A: Bajm
+B: Lombard
+C: Maanam
+D: Myslovitz
+POPRAWNA: C
+W: „Krakowski spleen” to przebój krakowskiego Maanamu. „Spleen” oznacza melancholię i smutek.
+
+P: Który zespół nagrał piosenkę „List do M.”?
+A: Wilki
+B: Budka Suflera
+C: Dżem
+D: Hey
+POPRAWNA: C
+W: „List do M.” to przejmująca ballada Dżemu, śpiewana przez Ryszarda Riedla.
+
+P: Jak nazywał się najpopularniejszy program telewizyjny Polsatu z teledyskami disco polo w latach 90.?
+A: Teleranek
+B: Szansa na sukces
+C: Muzyczna Jedynka
+D: Disco Relax
+POPRAWNA: D
+W: W „Disco Relax” na Polsacie można było co tydzień oglądać teledyski zespołów disco polo. Program był ogromnie popularny.
+
+P: Jak nazywał się program TVP, w którym amatorzy śpiewali piosenki wybranej gwiazdy?
+A: Idol
+B: Szansa na sukces
+C: Mam talent
+D: Disco Relax
+POPRAWNA: B
+W: „Szansa na sukces” zadebiutowała w 1993 roku. Amatorzy śpiewali piosenki zaproszonej gwiazdy, a program prowadził Wojciech Mann.
+
+P: Co oznaczał skrót „Trójka” dla fanów muzyki w Polsce?
+A: Program Trzeci Polskiego Radia
+B: Trzeci kanał telewizji
+C: Trzecią listę przebojów Opola
+D: Trzeci festiwal w Jarocinie
+POPRAWNA: A
+W: Program Trzeci Polskiego Radia, czyli Trójka, słynął z ambitnej muzyki i Listy Przebojów. Wiele osób nagrywało z niego piosenki na kasety.
+
+P: Jaki instrument słychać w charakterystycznych melodiach zespołu Kombi?
+A: Skrzypce
+B: Akordeon
+C: Syntezator
+D: Harfę
+POPRAWNA: C
+W: Kombi słynęło z brzmienia syntezatorów, na których grał Sławomir Łosowski. Było to bardzo modne w latach 80.
+
+P: Jaki gatunek muzyki grał zespół Dżem?
+A: Disco polo
+B: Blues i rock
+C: Hip-hop
+D: Muzykę klasyczną
+POPRAWNA: B
+W: Dżem gra bluesa i rocka. To jeden z najważniejszych zespołów bluesowych w historii polskiej muzyki.
+
+P: Kto śpiewa piosenkę „Byłaś serca biciem”?
+A: Zbigniew Wodecki
+B: Ryszard Rynkowski
+C: Krzysztof Krawczyk
+D: Andrzej Zaucha
+POPRAWNA: D
+W: „Byłaś serca biciem” to romantyczny przebój Andrzeja Zauchy. Zaucha śpiewał z ogromnym wyczuciem jazzu i soulu.
+
+P: Który zespół nagrał piosenkę „Statki na niebie”?
+A: De Mono
+B: Kombi
+C: Papa Dance
+D: Lady Pank
+POPRAWNA: A
+W: „Statki na niebie” to przebój De Mono z lat 80., śpiewany przez Andrzeja Krzywego.
+
+P: Który zespół nagrał piosenkę „Kocham wolność”?
+A: Kult
+B: Lady Pank
+C: Chłopcy z Placu Broni
+D: Perfect
+POPRAWNA: C
+W: „Kocham wolność” to przebój Chłopców z Placu Broni, zespołu Bogdana Łyszkiewicza. Nazwa nawiązuje do powieści Ferenca Molnára.
+
+P: Który zespół nagrał piosenkę „Kocham cię jak Irlandię”?
+A: Republika
+B: Kobranocka
+C: Elektryczne Gitary
+D: Big Cyc
+POPRAWNA: B
+W: „Kocham cię jak Irlandię” to przebój Kobranocki, zespołu z Torunia.
+
+P: Który zespół nagrał piosenkę „Jedwab”?
+A: Papa Dance
+B: Republika
+C: Kombi
+D: Róże Europy
+POPRAWNA: D
+W: „Jedwab” to przebój Róż Europy z Piotrem Klattem. Utwór często grały radia.
+
+P: Kto śpiewa piosenkę „Skłamałam”?
+A: Edyta Bartosiewicz
+B: Kasia Kowalska
+C: Kayah
+D: Urszula
+POPRAWNA: A
+W: Edyta Bartosiewicz to rockowa wokalistka i autorka tekstów. „Skłamałam” to jeden z jej największych przebojów lat 90.
+
+P: Który zespół nagrał piosenkę „Hi-Fi”?
+A: Bajm
+B: Lombard
+C: Wanda i Banda
+D: Maanam
+POPRAWNA: C
+W: „Hi-Fi” to przebój Wandy i Bandy z lat 80. Zespołem dowodziła rockowa wokalistka Wanda Kwietniewska.
+
+P: Który zespół nagrał piosenkę „Obudź się”?
+A: Perfect
+B: Oddział Zamknięty
+C: Lady Pank
+D: Turbo
+POPRAWNA: B
+W: „Obudź się” to rockowy przebój Oddziału Zamkniętego z lat 80., śpiewany przez Krzysztofa Jaryczewskiego.
+
+P: Który heavymetalowy zespół nagrał piosenkę „Dorosłe dzieci”?
+A: Dżem
+B: TSA
+C: Kat
+D: Turbo
+POPRAWNA: D
+W: „Dorosłe dzieci” to przebój Turbo z 1983 roku. To jedna z najbardziej znanych ballad polskiego metalu.
+
+P: Który zespół nagrał piosenkę „Wieża radości, wieża samotności”?
+A: Sztywny Pal Azji
+B: Kult
+C: Republika
+D: Lady Pank
+POPRAWNA: A
+W: To największy przebój Sztywnego Pala Azji z lat 80. Zespół ma jedną z najbardziej zaskakujących nazw w polskim rocku.
+
+P: Pod jakim pseudonimem Grzegorz Ciechowski nagrywał płyty solowe?
+A: Kapitan Toruń
+B: Pan Republika
+C: G.C. Band
+D: Obywatel G.C.
+POPRAWNA: D
+W: Jako Obywatel G.C. Ciechowski nagrał m.in. przebój „Nie pytaj o Polskę”. Skrót G.C. to jego inicjały.
+
+P: Kto śpiewa piosenkę „Nie pytaj o Polskę”?
+A: Obywatel G.C.
+B: Kult
+C: Perfect
+D: T.Love
+POPRAWNA: A
+W: „Nie pytaj o Polskę” Obywatela G.C., czyli Grzegorza Ciechowskiego, ukazała się w 1988 roku. To jedna z najważniejszych polskich piosenek tamtych lat.
+
+P: Jak nazywa się zespół z Lublina, w którym śpiewa Beata Kozidrak?
+A: Lombard
+B: Bajm
+C: Budka Suflera
+D: Maanam
+POPRAWNA: B
+W: Bajm i Budka Suflera to dwa wielkie zespoły z Lublina. W Bajmie śpiewa Beata Kozidrak.
+
+P: Która piosenkarka nazywana jest „królową disco polo”?
+A: Urszula
+B: Kayah
+C: Shazza
+D: Edyta Górniak
+POPRAWNA: C
+W: Shazza, czyli Magdalena Pańkowska, była największą gwiazdą disco polo lat 90. Dlatego nazywano ją królową tego gatunku.
+
+P: Która piosenkarka jest córką Anny Jantar i od dziecka śpiewa na scenie?
+A: Natalia Kukulska
+B: Kasia Kowalska
+C: Anita Lipnicka
+D: Justyna Steczkowska
+POPRAWNA: A
+W: Natalia Kukulska jest córką Anny Jantar i kompozytora Jarosława Kukulskiego. Śpiewała już jako mała dziewczynka.
+
+P: Która piosenkarka zaśpiewała na Eurowizji w 1995 roku piosenkę „Sama”?
+A: Edyta Górniak
+B: Justyna Steczkowska
+C: Kasia Kowalska
+D: Anna Maria Jopek
+POPRAWNA: B
+W: Justyna Steczkowska pojechała na Eurowizję rok po Edycie Górniak. Słynie z bardzo szerokiej skali głosu.
+
+P: Jak nazywał się słynny utwór Jacka Kaczmarskiego, który stał się hymnem „Solidarności”?
+A: „Chcemy być sobą”
+B: „Polska”
+C: „Autobiografia”
+D: „Mury”
+POPRAWNA: D
+W: „Mury” Jacka Kaczmarskiego śpiewano na strajkach i manifestacjach w latach 80. Stały się symbolem walki o wolność.
+
+P: Który zespół nagrał piosenkę „Tańcz głupia, tańcz”?
+A: Kombi
+B: Perfect
+C: Lady Pank
+D: Papa Dance
+POPRAWNA: C
+W: „Tańcz głupia, tańcz” to jeden z przebojów Lady Pank z lat 80. Muzykę do większości piosenek zespołu pisał Jan Borysewicz.
+
+P: Który zespół nagrał piosenkę „Kołysanka dla nieznajomej”?
+A: Dżem
+B: Perfect
+C: Republika
+D: Budka Suflera
+POPRAWNA: B
+W: „Kołysanka dla nieznajomej” to spokojna ballada Perfectu, śpiewana przez Grzegorza Markowskiego.
+
+P: Który zespół nagrał piosenkę „Śmierć w bikini”?
+A: Lady Pank
+B: Maanam
+C: Republika
+D: Kult
+POPRAWNA: C
+W: „Śmierć w bikini” to przebój Republiki z lat 80. Republika grała nowoczesnego rocka inspirowanego nową falą.
+
+P: Który zespół nagrał piosenkę „Jestem z miasta”?
+A: Kult
+B: T.Love
+C: Big Cyc
+D: Elektryczne Gitary
+POPRAWNA: D
+W: „Jestem z miasta” to przebój Elektrycznych Gitar. Zespół zasłynął dowcipnymi tekstami o codziennym życiu.
+
+P: Który zespół nagrał piosenkę „Sen o Victorii”?
+A: Dżem
+B: Budka Suflera
+C: TSA
+D: Perfect
+POPRAWNA: A
+W: „Sen o Victorii” to jedna z najbardziej znanych ballad Dżemu. Ryszard Riedel śpiewał ją z ogromnymi emocjami.
+
+P: Który zespół nagrał piosenkę „Scenariusz dla moich sąsiadów”?
+A: Myslovitz
+B: Hey
+C: Wilki
+D: Kult
+POPRAWNA: A
+W: „Scenariusz dla moich sąsiadów” to przebój Myslovitz z końca lat 90. Znalazł się na tej samej płycie co „Długość dźwięku samotności”.
+
+P: Który zespół nagrał piosenkę „Eli lama sabachtani”?
+A: Hey
+B: Kult
+C: Armia
+D: Wilki
+POPRAWNA: D
+W: To przebój Wilków z początku lat 90. Tytuł to słowa Jezusa na krzyżu w języku aramejskim.
+
+P: Który artysta nagrał piosenkę „12 groszy”?
+A: Muniek
+B: Liroy
+C: Kazik
+D: Skiba
+POPRAWNA: C
+W: „12 groszy” to jeden z najbardziej znanych solowych utworów Kazika Staszewskiego, lidera Kultu.
+
+P: Który zespół nagrał przebój „Black and White”?
+A: Papa Dance
+B: Kombi
+C: Republika
+D: Lady Pank
+POPRAWNA: B
+W: „Black and White” to jeden z przebojów Kombi z lat 80. Zespół miał nowoczesne, syntezatorowe brzmienie.
+
+# ================================== POZIOM 2 – pytania 6–10 (do 32 000 zł)
+POZIOM: 2
+
+P: Który gitarzysta założył zespół Lady Pank i skomponował większość jego przebojów?
+A: Marek Jackowski
+B: Zbigniew Hołdys
+C: Jan Borysewicz
+D: Wojciech Hoffmann
+POPRAWNA: C
+W: Jan Borysewicz założył Lady Pank na początku lat 80. Pisał muzykę, a teksty często tworzył Andrzej Mogielnicki.
+
+P: Który muzyk był liderem i gitarzystą Perfectu, autorem wielu jego piosenek?
+A: Romuald Lipko
+B: Jan Borysewicz
+C: Grzegorz Ciechowski
+D: Zbigniew Hołdys
+POPRAWNA: D
+W: Zbigniew Hołdys założył Perfect i napisał wiele jego przebojów. Śpiewał w nim Grzegorz Markowski.
+
+P: Jak naprawdę nazywała się Kora z zespołu Maanam?
+A: Olga Jackowska
+B: Katarzyna Nosowska
+C: Beata Kozidrak
+D: Urszula Kasprzak
+POPRAWNA: A
+W: Kora to Olga Jackowska. Nazwisko miała po mężu, Marku Jackowskim, gitarzyście Maanamu.
+
+P: Który gitarzysta współtworzył Maanam razem z Korą?
+A: Jan Borysewicz
+B: Marek Jackowski
+C: Zbigniew Hołdys
+D: Wojciech Waglewski
+POPRAWNA: B
+W: Marek Jackowski założył Maanam i grał w nim na gitarze. Był też autorem muzyki do wielu piosenek zespołu.
+
+P: Z jakim wyglądem kojarzyli się muzycy Republiki w latach 80.?
+A: Z kolorowymi irokezami
+B: Z czarno-białymi strojami
+C: Z kowbojskimi kapeluszami
+D: Ze strojami ludowymi
+POPRAWNA: B
+W: Republika występowała w czarno-białych strojach, z czarno-białymi okładkami płyt. Pasowało to do jej chłodnego, nowofalowego brzmienia.
+
+P: Który zespół z Opola uważa się za pierwszy polski zespół heavymetalowy?
+A: Turbo
+B: Kat
+C: TSA
+D: Dżem
+POPRAWNA: C
+W: TSA powstało w Opolu pod koniec lat 70. Wokalistą był Marek Piekarczyk o charakterystycznym, wysokim głosie.
+
+P: Z jakiego miasta pochodzi zespół Dżem?
+A: Z Tychów
+B: Z Krakowa
+C: Z Gdańska
+D: Z Lublina
+POPRAWNA: A
+W: Dżem powstał w Tychach na Śląsku. Do dziś jest jednym z najbardziej lubianych zespołów w Polsce.
+
+P: Z jakiego miasta pochodzi zespół Maanam?
+A: Z Torunia
+B: Z Warszawy
+C: Z Poznania
+D: Z Krakowa
+POPRAWNA: D
+W: Maanam to zespół z Krakowa. Miasto pojawia się nawet w tytule przeboju „Krakowski spleen”.
+
+P: Z jakiego miasta pochodzi zespół Republika?
+A: Z Lublina
+B: Z Gdańska
+C: Z Torunia
+D: Z Opola
+POPRAWNA: C
+W: Republika powstała w Toruniu. Z tego miasta pochodzą też Kobranocka i wielu innych muzyków rockowych.
+
+P: Z jakiego miasta pochodzi zespół Hey?
+A: Z Wrocławia
+B: Ze Szczecina
+C: Z Gdańska
+D: Z Łodzi
+POPRAWNA: B
+W: Hey powstał w Szczecinie na początku lat 90. Z tego miasta pochodzi też Katarzyna Nosowska.
+
+P: Z jakiego miasta pochodzi zespół Lombard?
+A: Z Katowic
+B: Z Lublina
+C: Z Krakowa
+D: Z Poznania
+POPRAWNA: D
+W: Lombard powstał w Poznaniu pod koniec lat 70. W latach 80. należał do czołówki polskiego rocka.
+
+P: Jak naprawdę ma na imię Muniek Staszczyk z T.Love?
+A: Zygmunt
+B: Michał
+C: Marian
+D: Mieczysław
+POPRAWNA: A
+W: Muniek to zdrobnienie od imienia Zygmunt. Pod tym przydomkiem zna go cała Polska.
+
+P: Jak brzmi pełne imię Kazika Staszewskiego?
+A: Kajetan
+B: Karol
+C: Kazimierz
+D: Krzysztof
+POPRAWNA: C
+W: Kazik to zdrobnienie od imienia Kazimierz. Wszyscy fani zwracają się do niego właśnie tak.
+
+P: Jaki zawód poza muzyką wykonuje Kuba Sienkiewicz z Elektrycznych Gitar?
+A: Jest pilotem
+B: Jest lekarzem neurologiem
+C: Jest nauczycielem
+D: Jest prawnikiem
+POPRAWNA: B
+W: Kuba Sienkiewicz to lekarz neurolog, który przez lata łączył pracę w szpitalu z graniem w zespole.
+
+P: Kto jest wokalistą zespołu Big Cyc?
+A: Muniek Staszczyk
+B: Kazik Staszewski
+C: Kuba Sienkiewicz
+D: Krzysztof Skiba
+POPRAWNA: D
+W: Krzysztof Skiba to wokalista Big Cyca, a także satyryk i showman. Zespół słynie z ironicznych tekstów.
+
+P: Z jakiego miasta pochodzi raper Liroy, autor „Scyzoryka”?
+A: Z Kielc
+B: Z Katowic
+C: Z Poznania
+D: Z Łodzi
+POPRAWNA: A
+W: Liroy pochodzi z Kielc, a mieszkańców tego miasta żartobliwie nazywa się „scyzorykami”. Stąd tytuł jego przeboju.
+
+P: Z jakiego miasta pochodzi hip-hopowy zespół Kaliber 44?
+A: Z Katowic
+B: Z Warszawy
+C: Z Gdańska
+D: Z Wrocławia
+POPRAWNA: A
+W: Kaliber 44 powstał w Katowicach. W 1996 roku wydał płytę „Księga Tajemnicza. Prolog”, która zmieniła polski hip-hop.
+
+P: Która piosenkarka reprezentowała Polskę na Eurowizji w 1996 roku z piosenką „Chcę znać swój grzech”?
+A: Justyna Steczkowska
+B: Edyta Górniak
+C: Kasia Kowalska
+D: Anna Maria Jopek
+POPRAWNA: C
+W: Kasia Kowalska była jedną z największych rockowych gwiazd lat 90. Na Eurowizji zaśpiewała po polsku.
+
+P: Która wokalistka zaśpiewała na Eurowizji w 1997 roku piosenkę „Ale jestem”?
+A: Natalia Kukulska
+B: Kasia Kowalska
+C: Kayah
+D: Anna Maria Jopek
+POPRAWNA: D
+W: Anna Maria Jopek śpiewa jazz i muzykę popową. Na Eurowizji wystąpiła w Dublinie.
+
+P: Kto prowadził Listę Przebojów Programu Trzeciego Polskiego Radia?
+A: Wojciech Mann
+B: Marek Niedźwiecki
+C: Jurek Owsiak
+D: Kuba Wojewódzki
+POPRAWNA: B
+W: Marek Niedźwiecki prowadził Listę Przebojów Trójki od jej początku. Słuchacze co tydzień głosowali na swoje ulubione piosenki.
+
+P: W którym roku zagrał pierwszy Finał Wielkiej Orkiestry Świątecznej Pomocy?
+A: W 1999
+B: W 1985
+C: W 1993
+D: W 2001
+POPRAWNA: C
+W: Pierwszy Finał WOŚP odbył się w styczniu 1993 roku. Jurek Owsiak zbierał wtedy pieniądze na sprzęt dla oddziałów kardiochirurgii dziecięcej.
+
+P: Która stacja ruszyła w Krakowie w 1990 roku jako jedna z pierwszych prywatnych rozgłośni w Polsce?
+A: Radio Eska
+B: Radio Zet
+C: Radio Maryja
+D: RMF FM
+POPRAWNA: D
+W: RMF FM zaczęło nadawać w 1990 roku z Krakowa. Wcześniej w Polsce działało tylko radio państwowe.
+
+P: W jakim musicalu zasłynęła na początku lat 90. Edyta Górniak?
+A: „Metro”
+B: „Koty”
+C: „Upiór w operze”
+D: „Skrzypek na dachu”
+POPRAWNA: A
+W: „Metro” Janusza Józefowicza i Janusza Stokłosy wystawiano w Teatrze Dramatycznym w Warszawie. Grało w nim wielu młodych artystów, którzy później zostali gwiazdami.
+
+P: Który zespół nagrał w latach 80. przebój „Bananowy song”?
+A: Kombi
+B: Vox
+C: Papa Dance
+D: Lady Pank
+POPRAWNA: B
+W: „Bananowy song” śpiewał zespół Vox, w którym występował wtedy Ryszard Rynkowski.
+
+P: Jaki gatunek muzyki grał warszawski zespół Dezerter?
+A: Punk rock
+B: Disco polo
+C: Jazz
+D: Bluesa
+POPRAWNA: A
+W: Dezerter to jeden z najważniejszych polskich zespołów punkowych lat 80. Jego teksty krytykowały władzę i cenzura często je zatrzymywała.
+
+P: Kto śpiewa piosenkę „W domach z betonu nie ma wolnej miłości”?
+A: Wanda Kwietniewska
+B: Urszula
+C: Kora
+D: Martyna Jakubowicz
+POPRAWNA: D
+W: To przebój Martyny Jakubowicz z początku lat 80. Piosenka opowiada o życiu w szarych blokach z wielkiej płyty.
+
+P: Kto jest liderem zespołu Voo Voo?
+A: Lech Janerka
+B: Wojciech Waglewski
+C: Tomasz Budzyński
+D: Robert Brylewski
+POPRAWNA: B
+W: Wojciech Waglewski założył Voo Voo w 1985 roku. Zespół łączy rocka, jazz i muzykę świata.
+
+P: Od tytułu jakiej piosenki wzięła się nazwa zespołu Lady Pank?
+A: „Panki z Warszawy”
+B: „Lady in Red”
+C: „Mała Lady Punk”
+D: „Lady Madonna”
+POPRAWNA: C
+W: Nazwa pochodzi od piosenki „Mała Lady Punk”. Angielskie słowo „Punk” zapisano w nazwie po polsku jako „Pank”.
+
+P: Który zespół nagrał piosenkę „Nieustanne tango”?
+A: Lady Pank
+B: Maanam
+C: Republika
+D: Kombi
+POPRAWNA: C
+W: „Nieustanne tango” to jeden z najbardziej znanych utworów Republiki z lat 80.
+
+P: Który zespół nagrał piosenkę „Lucciola”?
+A: Maanam
+B: Bajm
+C: Lombard
+D: Varius Manx
+POPRAWNA: A
+W: „Lucciola” to przebój Maanamu z lat 80. Po włosku słowo to oznacza świetlika.
+
+P: Który zespół nagrał piosenkę „Vademecum skauta”?
+A: T.Love
+B: Perfect
+C: Kult
+D: Lady Pank
+POPRAWNA: D
+W: „Vademecum skauta” to jeden z przebojów Lady Pank z lat 80. Słowo „vademecum” oznacza poradnik.
+
+P: Który zespół nagrał piosenkę „Ale wkoło jest wesoło”?
+A: Lady Pank
+B: Perfect
+C: Kult
+D: Big Cyc
+POPRAWNA: B
+W: „Ale wkoło jest wesoło” to przebój Perfectu z ironicznym tekstem o szarej rzeczywistości lat 80.
+
+P: Który zespół nagrał piosenkę „Biała armia”?
+A: Maanam
+B: Lombard
+C: Bajm
+D: Wilki
+POPRAWNA: C
+W: „Biała armia” to przebój Bajmu z początku lat 90., śpiewany przez Beatę Kozidrak.
+
+P: Który zespół nagrał piosenkę „Adriatyk, ocean gorący”?
+A: Maanam
+B: Lombard
+C: Papa Dance
+D: Kombi
+POPRAWNA: B
+W: „Adriatyk, ocean gorący” to wakacyjny przebój Lombardu. Adriatyk był wtedy wymarzonym kierunkiem podróży dla Polaków.
+
+P: Który zespół nagrał piosenkę „Celina”?
+A: Kult
+B: T.Love
+C: Elektryczne Gitary
+D: Dżem
+POPRAWNA: A
+W: „Celina” to piosenka Kultu ze słowami Stanisława Staszewskiego. Kult nagrał jego utwory na płycie „Tata Kazika”.
+
+P: Który zespół nagrał piosenkę „IV LO”?
+A: Big Cyc
+B: Kult
+C: Hey
+D: T.Love
+POPRAWNA: D
+W: „IV LO” to przebój T.Love o czasach liceum. Muniek Staszczyk chodził do szkoły w Częstochowie.
+
+P: Który zespół nagrał piosenkę „Moja i twoja nadzieja”?
+A: Myslovitz
+B: Hey
+C: Wilki
+D: Varius Manx
+POPRAWNA: B
+W: „Moja i twoja nadzieja” to jedna z najbardziej znanych piosenek Hey, śpiewana przez Katarzynę Nosowską.
+
+P: Który zespół nagrał piosenkę „Piosenka księżycowa”?
+A: Bajm
+B: Hey
+C: Varius Manx
+D: Republika
+POPRAWNA: C
+W: „Piosenka księżycowa” to przebój Varius Manx z Kasią Stankiewicz. Zespół był jednym z najpopularniejszych w latach 90.
+
+P: Która piosenkarka nagrała przebój „Jestem kobietą”?
+A: Edyta Górniak
+B: Kayah
+C: Urszula
+D: Kasia Kowalska
+POPRAWNA: A
+W: „Jestem kobietą” to przebój Edyty Górniak z lat 90. Górniak słynie z wyjątkowo mocnego głosu.
+
+P: Która piosenkarka nagrała przebój „Supermenka”?
+A: Kasia Kowalska
+B: Edyta Górniak
+C: Natalia Kukulska
+D: Kayah
+POPRAWNA: D
+W: „Supermenka” to przebój Kayah z drugiej połowy lat 90. Kayah pisze dużą część swoich tekstów.
+
+P: Która piosenkarka nagrała przebój „Im więcej ciebie, tym mniej”?
+A: Anita Lipnicka
+B: Kasia Kowalska
+C: Natalia Kukulska
+D: Justyna Steczkowska
+POPRAWNA: C
+W: „Im więcej ciebie, tym mniej” to przebój Natalii Kukulskiej z lat 90. Jako dorosła artystka nagrywała pop i soul.
+
+P: Który piosenkarz i skrzypek nagrał wakacyjny przebój „Chałupy welcome to”?
+A: Krzysztof Krawczyk
+B: Andrzej Zaucha
+C: Ryszard Rynkowski
+D: Zbigniew Wodecki
+POPRAWNA: D
+W: Zbigniew Wodecki był skrzypkiem, trębaczem i wokalistą. „Chałupy welcome to” to żartobliwa piosenka o miejscowości na Helu.
+
+P: Który zespół nagrał piosenkę „Gdy nie ma dzieci”?
+A: Kult
+B: Big Cyc
+C: T.Love
+D: Elektryczne Gitary
+POPRAWNA: A
+W: „Gdy nie ma dzieci” to jeden z przebojów Kultu. Kazik śpiewa w nim z humorem o życiu rodziców.
+
+P: Która wokalistka zastąpiła Anitę Lipnicką w zespole Varius Manx?
+A: Kasia Kowalska
+B: Kasia Stankiewicz
+C: Edyta Bartosiewicz
+D: Katarzyna Nosowska
+POPRAWNA: B
+W: Gdy Anita Lipnicka odeszła, by śpiewać solo, w Varius Manx zaczęła śpiewać Kasia Stankiewicz. Z nią zespół nagrał „Orła cień”.
+
+P: Jak brzmiało hasło festiwalu Przystanek Woodstock?
+A: Graj, Śpiewaj, Pomagaj
+B: Pokój, Wolność, Rock
+C: Miłość, Przyjaźń, Muzyka
+D: Głośniej, Szybciej, Mocniej
+POPRAWNA: C
+W: Hasło „Miłość, Przyjaźń, Muzyka” dobrze oddawało pokojowy klimat festiwalu. Bilety na niego były darmowe.
+
+P: Z jakiego miasta pochodzi zespół Kombi?
+A: Z Łodzi
+B: Z Opola
+C: Z Lublina
+D: Z Gdańska
+POPRAWNA: D
+W: Kombi powstało w Gdańsku w latach 70. Sławomir Łosowski prowadził zespół i grał na syntezatorach.
+
+P: Który zespół nagrał przebój „Peggy Brown”?
+A: Myslovitz
+B: Wilki
+C: Hey
+D: T.Love
+POPRAWNA: A
+W: „Peggy Brown” to przebój Myslovitz z lat 90. Zespół z Mysłowic stał się wtedy gwiazdą polskiego rocka.
+
+P: Który zespół nagrał piosenkę „Nie będę Julią”?
+A: Lombard
+B: Wanda i Banda
+C: Maanam
+D: Bajm
+POPRAWNA: B
+W: „Nie będę Julią” to przebój Wandy i Bandy z lat 80. Tytuł nawiązuje do Szekspirowskiej Julii.
+
+P: Który zespół nagrał przebój „Ta sama chwila”?
+A: Lombard
+B: Bajm
+C: Hey
+D: Maanam
+POPRAWNA: B
+W: „Ta sama chwila” to przebój Bajmu z Beatą Kozidrak. Bajm ma na koncie dziesiątki hitów od lat 80.
+
+P: Który zespół nagrał przebój „Dwa serca, dwa smutki”?
+A: Perfect
+B: Budka Suflera
+C: Lombard
+D: Bajm
+POPRAWNA: D
+W: „Dwa serca, dwa smutki” to jeden z najpopularniejszych przebojów Bajmu z lat 90.
+
+# ================================== POZIOM 3 – pytania 11–15 (do 1 000 000 zł)
+POZIOM: 3
+
+P: Kto zaśpiewał przebój Budki Suflera „Jolka, Jolka pamiętasz”?
+A: Krzysztof Cugowski
+B: Ryszard Rynkowski
+C: Felicjan Andrzejczak
+D: Romuald Lipko
+POPRAWNA: C
+W: Gdy Krzysztof Cugowski na jakiś czas odszedł z Budki Suflera, piosenkę zaśpiewał Felicjan Andrzejczak. Dla wielu jest to jego najważniejszy utwór.
+
+P: W którym zespole grał Jan Borysewicz, zanim założył Lady Pank?
+A: W Budce Suflerze
+B: W Perfekcie
+C: W Kombi
+D: W Republice
+POPRAWNA: A
+W: Jan Borysewicz krótko grał w Budce Suflera. Potem założył Lady Pank z Andrzejem Mogielnickim jako autorem tekstów.
+
+P: Na jakim instrumencie oprócz klawiszy grał Grzegorz Ciechowski w Republice?
+A: Na skrzypcach
+B: Na saksofonie
+C: Na flecie poprzecznym
+D: Na harmonijce ustnej
+POPRAWNA: C
+W: Ciechowski grał na flecie poprzecznym. Flet nadawał piosenkom Republiki wyjątkowy charakter.
+
+P: Do melodii jakiego artysty Jacek Kaczmarski napisał „Mury”?
+A: Leonarda Cohena
+B: Boba Dylana
+C: Włodzimierza Wysockiego
+D: Lluísa Llacha
+POPRAWNA: D
+W: „Mury” to polski tekst do melodii katalońskiego pieśniarza Lluísa Llacha, z jego utworu „L'estaca”. Obie pieśni mówią o walce o wolność.
+
+P: Który zespół reprezentował Polskę na Eurowizji w 1998 roku z piosenką „To takie proste”?
+A: Sixteen
+B: Ich Troje
+C: Varius Manx
+D: Wilki
+POPRAWNA: A
+W: Zespół Sixteen zaśpiewał na Eurowizji w Birmingham. Polska była wtedy w konkursie po raz piąty.
+
+P: Kto reprezentował Polskę na Eurowizji w 1999 roku z piosenką „Przytul mnie mocno”?
+A: Ryszard Rynkowski
+B: Mietek Szcześniak
+C: Michał Wiśniewski
+D: Krzysztof Kiljański
+POPRAWNA: B
+W: Mietek Szcześniak to wokalista o soulowym głosie. Zaśpiewał na Eurowizji w Jerozolimie.
+
+P: W którym roku ukazała się debiutancka płyta Lady Pank?
+A: W 1991
+B: W 1979
+C: W 1988
+D: W 1983
+POPRAWNA: D
+W: Płyta „Lady Pank” z 1983 roku zawierała m.in. „Mniej niż zero” i „Kryzysową narzeczoną”. Szybko stała się bestsellerem.
+
+P: W którym roku wystartowała Lista Przebojów Programu Trzeciego?
+A: W 1989
+B: W 1975
+C: W 1982
+D: W 1995
+POPRAWNA: C
+W: Pierwsze notowanie odbyło się w kwietniu 1982 roku, w czasie stanu wojennego. Przez kolejne dziesięciolecia była najważniejszą listą przebojów w Polsce.
+
+P: Jak oficjalnie nazywał się festiwal w Jarocinie w latach 80.?
+A: Festiwal Muzyki Młodej Generacji
+B: Festiwal Polskiego Rocka
+C: Festiwal Muzyki Niezależnej
+D: Festiwal Piosenki Studenckiej
+POPRAWNA: A
+W: Oficjalna nazwa brzmiała Festiwal Muzyki Młodej Generacji. Dla młodzieży lat 80. był to symbol wolności w czasach PRL.
+
+P: Jak naprawdę nazywa się raper Liroy?
+A: Piotr Łuszcz
+B: Piotr Marzec
+C: Paweł Kukiz
+D: Piotr Rogucki
+POPRAWNA: B
+W: Liroy to Piotr Marzec z Kielc. Piotr Łuszcz to prawdziwe imię i nazwisko Magika z Paktofoniki.
+
+P: Jak brzmi nazwisko piosenkarki Urszuli?
+A: Kasprzak
+B: Kozidrak
+C: Kowalska
+D: Kukulska
+POPRAWNA: A
+W: Urszula to Urszula Kasprzak. Na scenie używa tylko imienia.
+
+P: Kto był wokalistą zespołu Kombi w latach 80.?
+A: Paweł Stasiak
+B: Grzegorz Skawiński
+C: Janusz Panasewicz
+D: Krzysztof Jaryczewski
+POPRAWNA: B
+W: Grzegorz Skawiński śpiewał i grał na gitarze w Kombi. Później współtworzył zespół Kombii.
+
+P: Kto był wokalistą zespołu Papa Dance?
+A: Andrzej Krzywy
+B: Grzegorz Skawiński
+C: Paweł Stasiak
+D: Piotr Klatt
+POPRAWNA: C
+W: Paweł Stasiak śpiewał w Papa Dance, gdy zespół święcił największe triumfy w latach 80.
+
+P: Kto założył zespół Varius Manx?
+A: Jan Borysewicz
+B: Robert Gawliński
+C: Wojciech Waglewski
+D: Robert Janson
+POPRAWNA: D
+W: Robert Janson to kompozytor i multiinstrumentalista. Varius Manx za jego sprawą stał się gwiazdą lat 90.
+
+P: Kto był liderem zespołu Brygada Kryzys?
+A: Lech Janerka
+B: Tomasz Budzyński
+C: Robert Brylewski
+D: Kazik Staszewski
+POPRAWNA: C
+W: Robert Brylewski, czyli „Malaria”, prowadził Brygadę Kryzys i później Armię. To jedna z najważniejszych postaci polskiego punka.
+
+P: Kto jest wokalistą zespołu Armia?
+A: Marek Piekarczyk
+B: Robert Brylewski
+C: Krzysztof Grabowski
+D: Tomasz Budzyński
+POPRAWNA: D
+W: Tomasz Budzyński śpiewa w Armii od lat 80. Zespół łączy punk z ciężkim rockiem i duchowymi tekstami.
+
+P: Wiersze którego poety śpiewa zespół Stare Dobre Małżeństwo?
+A: Edwarda Stachury
+B: Czesława Miłosza
+C: Wisławy Szymborskiej
+D: Juliana Tuwima
+POPRAWNA: A
+W: Stare Dobre Małżeństwo Krzysztofa Myszkowskiego śpiewa wiersze Edwarda Stachury i Jana Rybowicza. To czołowy zespół krainy łagodności.
+
+P: Z jakiego miasta pochodzi metalowy zespół Kat?
+A: Z Opola
+B: Z Katowic
+C: Z Poznania
+D: Z Gdańska
+POPRAWNA: B
+W: Kat powstał w Katowicach. Jego wokalistą był Roman Kostrzewski, a zespół uważa się za pioniera polskiego thrash metalu.
+
+P: Który gitarzysta założył i prowadzi zespół Turbo?
+A: Jan Borysewicz
+B: Wojciech Hoffmann
+C: Andrzej Nowak
+D: Zbigniew Hołdys
+POPRAWNA: B
+W: Wojciech Hoffmann założył Turbo w Poznaniu. Zespół grał heavy metal, a jego wokalistą był Grzegorz Kupczyk.
+
+P: Jak brzmiała pierwotna nazwa zespołu T.Love?
+A: Tylko Love
+B: Teatr Love
+C: Total Love
+D: T.Love Alik
+POPRAWNA: D
+W: Zespół zaczynał jako T.Love Alik w Częstochowie. Później nazwę skrócono do T.Love.
+
+P: Z jakiego miasta pochodzi zespół Slums Attack, którego liderem jest Peja?
+A: Z Warszawy
+B: Z Katowic
+C: Z Poznania
+D: Z Łodzi
+POPRAWNA: C
+W: Peja i Slums Attack wywodzą się z poznańskiego osiedla Rataje. Zespół działa od pierwszej połowy lat 90.
+
+P: W którym zespole Magik rapował, zanim założył Paktofonikę?
+A: W Kalibrze 44
+B: W Slums Attack
+C: W Molesta Ewenement
+D: W Grammatiku
+POPRAWNA: A
+W: Magik, czyli Piotr Łuszcz, rapował w Kalibrze 44. Pod koniec lat 90. założył Paktofonikę z Fokusem i Rahimem.
+
+P: Jak nazywa się debiutancka płyta zespołu Hey z 1993 roku?
+A: „Sic!”
+B: „Ho!”
+C: „Karma”
+D: „Fire”
+POPRAWNA: D
+W: „Fire” z 1993 roku sprzedała się bardzo dobrze i zrobiła z Hey gwiazdę. Była na niej piosenka „Teksański”.
+
+P: Jaki zespół założył Sebastian Riedel, syn Ryszarda Riedla z Dżemu?
+A: Wilki
+B: Hey
+C: Cree
+D: Myslovitz
+POPRAWNA: C
+W: Sebastian Riedel założył zespół Cree, który gra bluesa i rocka. Kontynuuje w ten sposób rodzinną tradycję.
+
+P: W jakiej miejscowości odbył się pierwszy Przystanek Woodstock w 1995 roku?
+A: W Czymanowie
+B: W Kostrzynie nad Odrą
+C: W Żarach
+D: W Jarocinie
+POPRAWNA: A
+W: Pierwszy Przystanek Woodstock odbył się w Czymanowie nad morzem. Potem festiwal przeniesiono do Żar, a od 2004 roku do Kostrzyna nad Odrą.
 
 `;

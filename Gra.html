@@ -484,7 +484,7 @@
   const LIMIT = Math.max(0, parseInt(ust.czasNaOdpowiedz, 10) || 0);   // 0 = bez limitu czasu
   const OBWOD = 175.93;                                                 // obwód okręgu zegara (2·π·28)
   const KLUCZ_WYNIKI = 'drogaDoMiliona.wyniki', KLUCZ_IMIE = 'drogaDoMiliona.imie', KLUCZ_MUZYKA = 'drogaDoMiliona.muzyka', KLUCZ_TEMAT = 'drogaDoMiliona.temat';
-  const MUZYKA_NAZWY = { teleturniej: 'teleturniejowa', magia: 'magiczna', polska: 'mazurek', kosmos: 'kosmiczna', swieta: 'świąteczna', szkola: 'szkolna', brak: 'bez muzyki' };
+  const MUZYKA_NAZWY = { teleturniej: 'teleturniejowa', magia: 'magiczna', polska: 'mazurek', kosmos: 'kosmiczna', swieta: 'świąteczna', szkola: 'szkolna', retro: 'retro lat 80.', brak: 'bez muzyki' };
 
   /* ------------------------------------------- pamięć przeglądarki (TOP 10) */
   const pamiec = (() => {
@@ -749,7 +749,25 @@
         osc('triangle', mf(m) * 2, t, t + 0.1, obwiednia(t, 0.001, 0.05, g * 0.15));
       },
       // klaśnięcie: trzy szybkie, przefiltrowane impulsy szumu
-      klask(t, g) { [0, 0.011, 0.023].forEach(d => szumek(t + d, d === 0.023 ? 0.1 : 0.012, 'bandpass', 1250, g)); }
+      klask(t, g) { [0, 0.011, 0.023].forEach(d => szumek(t + d, d === 0.023 ? 0.1 : 0.012, 'bandpass', 1250, g)); },
+      // syntezator w stylu lat 80.: dwa rozstrojone prostokąty, filtr otwierający się na początku nuty
+      syntLead(t, m, dl, g) {
+        const v = obwiednia(t, 0.01, dl, g);
+        const lp = cx.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = 4;
+        lp.frequency.setValueAtTime(3400, t);
+        lp.frequency.exponentialRampToValueAtTime(1100, t + Math.min(0.4, dl));
+        lp.connect(v); v.connect(echo);
+        osc('square', mf(m), t, t + dl + 0.1, lp, -8);
+        osc('square', mf(m), t, t + dl + 0.1, lp, 8);
+      },
+      // syntezatorowy bas: piła przez ciemny filtr, krótki i sprężysty
+      basSynt(t, m, dl, g) {
+        const lp = cx.createBiquadFilter(); lp.type = 'lowpass'; lp.Q.value = 6;
+        lp.frequency.setValueAtTime(1400, t);
+        lp.frequency.exponentialRampToValueAtTime(260, t + 0.18);
+        lp.connect(obwiednia(t, 0.005, dl, g));
+        osc('sawtooth', mf(m), t, t + dl + 0.1, lp);
+      }
     };
 
     /* --- style muzyczne --- */
@@ -832,6 +850,21 @@
           if (k === 4 || k === 12) I.klask(t, 0.06);
           if (lvl >= 2 && k % 2 === 0) I.talerzyk(t, 0.018);
           if (lvl >= 3 && k % 4 === 3) I.ksylofon(t, tony[(k >> 2) % 3] + 24, 0.025);
+        }
+      },
+      // retro lat 80.: a-moll (Am–F–C–G), syntezator z echem, oktawowy bas, automat perkusyjny z mocnym werblem
+      retro: {
+        tempo: 118, takt: 16, tonika: 45, skala: [0, 2, 3, 5, 7, 8, 10], akordy: [0, 5, 2, 6],
+        oktawa: 24, zakres: [0, 9], start: 4, mocne: [0, 8],
+        rytmy: [[[0, 4], [4, 2], [6, 2], [8, 8]], [[0, 2], [2, 2], [4, 4], [8, 4], [12, 4]], [[0, 6], [6, 2], [8, 6], [14, 2]], [[0, 8], [8, 4], [12, 4]]],
+        melodia: (t, m, dl) => I.syntLead(t, m, Math.max(0.25, dl * 0.9), 0.04),
+        graj(t, k, tony, lvl, dl) {
+          if (k === 0) I.plama(t, tony.map(x => x + 12), dl * 16, 0.022);
+          if (k % 2 === 0) I.basSynt(t, tony[0] - 12 + (k % 4 === 2 ? 12 : 0), dl * 1.7, 0.07);
+          if (k === 0 || k === 8 || (lvl >= 2 && k === 10) || (lvl >= 3 && k === 6)) I.stopa(t, 0.17);
+          if (k === 4 || k === 12) { I.werbel(t, 0.07); I.klask(t, 0.03); }
+          if (k % 2 === 0 || lvl >= 2) I.talerzyk(t, k % 4 === 2 ? 0.03 : 0.015);
+          if (lvl >= 3 && k % 2 === 1) I.syntLead(t, tony[(k >> 1) % 3] + 24, dl * 0.8, 0.012);
         }
       },
       // przestrzeń: C-lidyjska, długie plamy, dzwonki z echem, bicie serca
@@ -958,6 +991,7 @@
     if (/święt|swiet|boże narodz|bożego narodz|wigili|kolęd|gwiazdk|mikołaj/.test(n)) return 'swieta';
     if (/szkoł|szkol|przedszkol|edukacj|klas[ay]?\s*\d/.test(n)) return 'szkola';
     if (/harry|potter|magi|czar|fantasy|baśń|baśni|wiedź|smok/.test(n)) return 'magia';
+    if (/muzyk|przebo|rock|disco|lat 80|lat 90|lata 80|lata 90|lat 80\.|piosen/.test(n)) return 'retro';
     if (/polsk|histor|ludow|folk|tradycj/.test(n)) return 'polska';
     if (/kosmos|kosmicz|astronom|planet|gwiazd|wszechświat/.test(n)) return 'kosmos';
     return 'teleturniej';
@@ -1009,7 +1043,7 @@
 
   function aktualnyTemat() { return dane.tematy[parseInt($('wybor-tematu').value, 10) || 0]; }
 
-  const IKONY_TEMATOW = { teleturniej: '❓', magia: '⚡', polska: '🏰', kosmos: '🚀', swieta: '🎄', szkola: '✏️', brak: '❓' };
+  const IKONY_TEMATOW = { teleturniej: '❓', magia: '⚡', polska: '🏰', kosmos: '🚀', swieta: '🎄', szkola: '✏️', retro: '🎸', brak: '❓' };
   function rysujKafelki() {
     const box = $('kafelki-tematow'), sel = $('wybor-tematu');
     box.innerHTML = '';
