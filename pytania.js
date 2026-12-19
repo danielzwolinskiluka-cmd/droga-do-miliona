@@ -7379,4 +7379,1419 @@ D: W Jarocinie
 POPRAWNA: A
 W: Pierwszy Przystanek Woodstock odbył się w Czymanowie nad morzem. Potem festiwal przeniesiono do Żar, a od 2004 roku do Kostrzyna nad Odrą.
 
+TEMAT: Polskie filmy lat 80. i 90.
+MUZYKA: retro
+
+# Pytania o fabułę polskich filmów z lat 80. i 90.: bohaterowie, wydarzenia i miejsca akcji.
+# Bez pytań o reżyserów i aktorów.
+
+# ================================== POZIOM 1 – pytania 1–5 (do 1 000 zł)
+POZIOM: 1
+
+P: Jaką funkcję pełni Ryszard Ochódzki w filmie „Miś”?
+A: Jest kapitanem statku
+B: Jest dyrektorem fabryki
+C: Jest prezesem klubu sportowego
+D: Jest burmistrzem miasta
+POPRAWNA: C
+W: Ochódzki to prezes klubu sportowego i sprytny kombinator. Zna wszystkie sposoby na załatwianie spraw w PRL.
+
+P: Dokąd chce jak najszybciej wyjechać Ochódzki w filmie „Miś”?
+A: Do Londynu
+B: Do Paryża
+C: Do Nowego Jorku
+D: Do Rzymu
+POPRAWNA: A
+W: W londyńskim banku czekają pieniądze. Ochódzki musi się tam dostać przed kimś, kto ma do nich takie samo prawo.
+
+P: Kogo chce uprzedzić Ochódzki, wypłacając pieniądze z londyńskiego konta w filmie „Miś”?
+A: Sąsiada z bloku
+B: Swojego brata
+C: Kierownika banku
+D: Swoją byłą żonę
+POPRAWNA: D
+W: Oboje mają dostęp do wspólnego konta. Kto pierwszy dotrze do banku, ten zabierze pieniądze.
+
+P: Co była żona Ochódzkiego robi z jego paszportem w filmie „Miś”?
+A: Pali go w piecu
+B: Wyrywa z niego kartki
+C: Wysyła go pocztą do Londynu
+D: Zakopuje go w ogrodzie
+POPRAWNA: B
+W: Ze zniszczonym paszportem Ochódzki nie może wyjechać, więc szuka innego sposobu na wyjazd.
+
+P: Kogo szuka Ochódzki, żeby mimo wszystko wyjechać za granicę?
+A: Swojego sobowtóra
+B: Pilota samolotu
+C: Ambasadora
+D: Prywatnego detektywa
+POPRAWNA: A
+W: Ochódzki szuka mężczyzny łudząco do siebie podobnego i wciąga go w swoją intrygę.
+
+P: Jaką ogromną figurę budują bohaterowie filmu „Miś”?
+A: Smoka z papieru
+B: Niedźwiedzia ze słomy
+C: Konia z drewna
+D: Rakietę z blachy
+POPRAWNA: B
+W: Wielki słomiany miś stał się symbolem absurdów PRL, w którym liczyło się efektowne pokazanie się, a nie sens.
+
+P: Jak w barze z filmu „Miś” zabezpieczono sztućce przed kradzieżą?
+A: Zrobiono je z czekolady
+B: Wydawano je za kaucją
+C: Przymocowano je łańcuchami do stołów
+D: Pilnował ich milicjant
+POPRAWNA: C
+W: Ta scena wyśmiewa codzienność PRL, gdy brakowało wszystkiego, a lokale bały się kradzieży.
+
+P: W jakich czasach dzieje się akcja filmu „Miś”?
+A: W dalekiej przyszłości
+B: W średniowieczu
+C: W czasie II wojny światowej
+D: W PRL
+POPRAWNA: D
+W: „Miś” to satyra na PRL: kolejki, kombinatorstwo i absurdy urzędów.
+
+P: Który bohater „Misia” wraca w komedii „Rozmowy kontrolowane”?
+A: Franz Maurer
+B: Henryk Kwinto
+C: Jurek Kiler
+D: Ryszard Ochódzki
+POPRAWNA: D
+W: W „Rozmowach kontrolowanych” Ochódzki trafia w sam środek wydarzeń z początku lat 80.
+
+P: W jakim okresie dzieje się akcja filmu „Rozmowy kontrolowane”?
+A: W czasie powstania listopadowego
+B: W czasie stanu wojennego
+C: Pod koniec lat 90.
+D: W XIX wieku
+POPRAWNA: B
+W: Tytuł nawiązuje do komunikatu z czasów stanu wojennego, gdy rozmowy telefoniczne były podsłuchiwane.
+
+P: Za kogo biorą Ochódzkiego w filmie „Rozmowy kontrolowane”?
+A: Za ważnego działacza opozycji
+B: Za cudzoziemca
+C: Za księdza
+D: Za pilota
+POPRAWNA: A
+W: Przez zbieg okoliczności Ochódzki uchodzi za jednego z przywódców podziemia, choć wcale nim nie jest.
+
+P: W jakim eksperymencie biorą udział bohaterowie „Seksmisji”?
+A: W podróży łodzią podwodną
+B: W locie na Księżyc
+C: W hibernacji
+D: W teleportacji
+POPRAWNA: C
+W: Maks i Albert zgodzili się na hibernację, ale obudzili się dopiero po kilkudziesięciu latach.
+
+P: Kto żyje w podziemnym świecie, w którym budzą się bohaterowie „Seksmisji”?
+A: Marsjanie
+B: Same dzieci
+C: Roboty
+D: Same kobiety
+POPRAWNA: D
+W: W świecie przyszłości mężczyźni wyginęli, a kobiety radzą sobie bez nich.
+
+P: W którym roku budzą się Maks i Albert w „Seksmisji”?
+A: W 2000
+B: W 2044
+C: W 2100
+D: W 3000
+POPRAWNA: B
+W: Mieli spać tylko kilka lat, a obudzili się w 2044 roku w podziemnym mieście.
+
+P: Jak mają na imię dwaj bohaterowie „Seksmisji”?
+A: Bolek i Lolek
+B: Jacek i Placek
+C: Maks i Albert
+D: Kwinto i Duńczyk
+POPRAWNA: C
+W: Maks to wesoły, bezpośredni facet, a Albert jest jego poważnym i spokojnym przeciwieństwem.
+
+P: Kim okazuje się Jej Ekscelencja, władczyni podziemnego świata w „Seksmisji”?
+A: Mężczyzną
+B: Robotem
+C: Babcią Maksa
+D: Kosmitką
+POPRAWNA: A
+W: Jedynym mężczyzną, który przetrwał, była właśnie Jej Ekscelencja. Ukrywał to przed wszystkimi kobietami.
+
+P: Czego kobiety z „Seksmisji” uczą o Koperniku?
+A: Że mieszkał na Księżycu
+B: Że był piekarzem
+C: Że nigdy nie istniał
+D: Że był kobietą
+POPRAWNA: D
+W: W świecie bez mężczyzn przepisano historię tak, by wszyscy wielcy ludzie byli kobietami.
+
+P: Co według kobiet z „Seksmisji” jest na powierzchni Ziemi?
+A: Wieczna zima
+B: Skażenie, przy którym nie da się żyć
+C: Wielki ocean
+D: Pustynia bez wody
+POPRAWNA: B
+W: Gdy bohaterowie wydostali się na powierzchnię, okazało się, że da się tam normalnie żyć.
+
+P: Jaki zawód ma Jurek Kiler, bohater komedii „Kiler”?
+A: Jest taksówkarzem
+B: Jest policjantem
+C: Jest kucharzem
+D: Jest listonoszem
+POPRAWNA: A
+W: Zwykły warszawski taksówkarz przez zbieg okoliczności zostaje wzięty za groźnego płatnego zabójcę.
+
+P: Za kogo policja bierze Jurka w komedii „Kiler”?
+A: Za księcia
+B: Za szpiega
+C: Za płatnego zabójcę
+D: Za złodzieja samochodów
+POPRAWNA: C
+W: Nazwisko Kiler brzmi jak angielskie „killer”, czyli zabójca. Stąd całe nieporozumienie.
+
+P: Jaki przydomek nosi gangster Ferdynand Lipski z komedii „Kiler”?
+A: Wąski
+B: Szakal
+C: Siara
+D: Bohun
+POPRAWNA: C
+W: Siara to szef gangu, który chce wykorzystać sławnego Kilera do swoich celów.
+
+P: Co dzieje się z Jurkiem, gdy wszyscy biorą go za Kilera?
+A: Staje się sławny, a gangsterzy chcą go wynająć
+B: Wyjeżdża na Hawaje
+C: Zostaje prezydentem
+D: Leci w kosmos
+POPRAWNA: A
+W: Media i gangsterzy uwierzyli, że taksówkarz to groźny zabójca. Jurek musi grać tę rolę, żeby przeżyć.
+
+P: Jak nazywa się kontynuacja komedii „Kiler”?
+A: „Kiler wraca”
+B: „Kiler-ów 2-óch”
+C: „Kiler i syn”
+D: „Kiler w kosmosie”
+POPRAWNA: B
+W: W drugiej części Jurek znów wpada w tarapaty z gangsterami i policją.
+
+P: Jaką profesję ma Henryk Kwinto w filmie „Vabank”?
+A: Jest nauczycielem
+B: Jest pilotem
+C: Jest lekarzem
+D: Jest kasiarzem, czyli włamywaczem do sejfów
+POPRAWNA: D
+W: Kwinto to legendarny włamywacz do kas pancernych. Na początku filmu wychodzi z więzienia.
+
+P: Na kim mści się Kwinto w filmie „Vabank”?
+A: Na swoim bracie
+B: Na komisarzu policji
+C: Na bankierze Kramerze
+D: Na sąsiedzie
+POPRAWNA: C
+W: Bankier Kramer zdradził dawnych wspólników. Kwinto przygotowuje sprytny plan, by go ukarać.
+
+P: W jakich czasach dzieje się akcja filmu „Vabank”?
+A: W latach 30. XX wieku
+B: W średniowieczu
+C: W latach 90.
+D: W przyszłości
+POPRAWNA: A
+W: Film pokazuje przedwojenną Warszawę, eleganckie lokale, jazz i bank Kramera.
+
+P: Jak kończy się plan Kwinty w filmie „Vabank”?
+A: Kwinto wraca do więzienia
+B: Kwinto zostaje bankierem
+C: Wszyscy wyjeżdżają do Ameryki
+D: Kramer trafia do więzienia
+POPRAWNA: D
+W: Kwinto urządził skok na bank tak, że podejrzenie padło na samego Kramera.
+
+P: Jak nazywa się druga część filmu „Vabank”?
+A: „Vabank wraca”
+B: „Vabank II, czyli riposta”
+C: „Kwinto i syn”
+D: „Ostatni skok”
+POPRAWNA: B
+W: W drugiej części Kramer ucieka z więzienia i chce odegrać się na Kwincie.
+
+P: Dlaczego Kasia ucieka z rodzinnej wsi w filmie „Kogel-mogel”?
+A: Nie chce wyjść za mąż wbrew sobie i marzy o nauce
+B: Chce zostać aktorką
+C: Zgubiła się na jarmarku
+D: Wygrała wycieczkę
+POPRAWNA: A
+W: Rodzice planowali jej ślub, a Kasia chciała się uczyć. Wyjechała więc do miasta.
+
+P: Dokąd wyjeżdża Kasia w filmie „Kogel-mogel”?
+A: Do Gdańska
+B: Do Krakowa
+C: Do Warszawy
+D: Do Paryża
+POPRAWNA: C
+W: W stolicy Kasia zaczyna nowe życie i poznaje zupełnie inny świat niż na wsi.
+
+P: Do jakiej pracy zatrudnia się Kasia w Warszawie w filmie „Kogel-mogel”?
+A: Sekretarki
+B: Opiekunki do dziecka i pomocy domowej
+C: Kucharki w restauracji
+D: Kierowcy autobusu
+POPRAWNA: B
+W: Kasia zamieszkała u pewnej warszawskiej rodziny i opiekowała się jej synkiem.
+
+P: Jak nazywa się druga część filmu „Kogel-mogel”?
+A: „Wakacje na wsi”
+B: „Kogel-mogel wraca”
+C: „Ślub Kasi”
+D: „Galimatias, czyli kogel-mogel II”
+POPRAWNA: D
+W: Kontynuacja powstała rok po pierwszej części i opowiada dalsze losy Kasi.
+
+P: Co oznacza słowo „kogel-mogel” z tytułu filmu?
+A: Taniec ludowy
+B: Deser z utartych żółtek z cukrem, a także zamieszanie
+C: Imię krowy
+D: Wiejskie wesele
+POPRAWNA: B
+W: Kogel-mogel to słodki deser z żółtek. Potocznie tak mówi się też o bałaganie i zamęcie.
+
+P: Na jaką literę muszą zaczynać się imiona uczniów Akademii Pana Kleksa?
+A: Na Z
+B: Na K
+C: Na A
+D: Na M
+POPRAWNA: C
+W: Pan Kleks przyjmował tylko chłopców o imionach na literę A, takich jak Adaś czy Alfred.
+
+P: Kim jest Mateusz w „Akademii Pana Kleksa”?
+A: Robotem
+B: Kotem
+C: Woźnym
+D: Gadającym szpakiem
+POPRAWNA: D
+W: Szpak Mateusz pomaga Panu Kleksowi. Okazuje się zaczarowanym królewiczem.
+
+P: Jak ma na imię chłopiec, który opowiada o Akademii Pana Kleksa?
+A: Adaś Niezgódka
+B: Adam Nowak
+C: Antek Kowalski
+D: Alek Mądry
+POPRAWNA: A
+W: Adaś Niezgódka trafia do Akademii i przeżywa w niej niezwykłe przygody.
+
+P: Dokąd prowadzą furtki w murze Akademii Pana Kleksa?
+A: Do piwnicy
+B: Do Warszawy
+C: Do krain z bajek
+D: Do kosmosu
+POPRAWNA: C
+W: Za furtkami mieszkają bohaterowie baśni, a uczniowie mogą ich odwiedzać.
+
+P: Kto zamienił Mateusza w ptaka w „Akademii Pana Kleksa”?
+A: Smok wawelski
+B: Pan Kleks
+C: Królowa Śniegu
+D: Wilkołak
+POPRAWNA: D
+W: Wilkołak zaczarował królewicza w szpaka. Mateusz marzy o powrocie do ludzkiej postaci.
+
+P: Jak nazywa się film, w którym Pan Kleks wyrusza poza Ziemię?
+A: „Pan Kleks na Marsie”
+B: „Pan Kleks w kosmosie”
+C: „Gwiezdny Kleks”
+D: „Kleks i rakieta”
+POPRAWNA: B
+W: W tym filmie z końca lat 80. bohaterowie przeżywają kosmiczną przygodę w świecie przyszłości.
+
+P: Kim był profesor Rafał Wilczur, zanim stracił pamięć, w filmie „Znachor”?
+A: Słynnym chirurgiem
+B: Młynarzem
+C: Hrabią
+D: Nauczycielem
+POPRAWNA: A
+W: Wilczur był wybitnym chirurgiem. Po osobistym dramacie został napadnięty i stracił pamięć.
+
+P: Co robi żona profesora Wilczura na początku filmu „Znachor”?
+A: Odchodzi od niego, zabierając córkę
+B: Wyjeżdża na wakacje
+C: Zostaje lekarką
+D: Kupuje młyn
+POPRAWNA: A
+W: Zrozpaczony Wilczur błąkał się po mieście i wpadł w ręce rabusiów. Tak zaczęło się jego nowe życie.
+
+P: Pod jakim nazwiskiem żyje Wilczur jako wędrowny znachor?
+A: Józef Prokop
+B: Jan Kowalski
+C: Antoni Kosiba
+D: Leszek Czyński
+POPRAWNA: C
+W: Antoni Kosiba nie pamięta przeszłości, ale jego ręce wciąż potrafią leczyć.
+
+P: U kogo zamieszkuje Kosiba w filmie „Znachor”?
+A: U hrabiego Czyńskiego
+B: U młynarza Prokopa
+C: W szpitalu
+D: U księdza
+POPRAWNA: B
+W: Kosiba wyleczył syna młynarza, więc ten przyjął go pod swój dach.
+
+P: Kogo Kosiba leczy w młynie, zyskując wdzięczność młynarza?
+A: Proboszcza
+B: Konia
+C: Córkę hrabiego
+D: Syna Prokopa, Wasylka
+POPRAWNA: D
+W: Wasylko miał chore nogi. Kosiba wyleczył go, czym zasłużył na wdzięczność całej rodziny.
+
+P: Kim okazuje się Marysia dla znachora Kosiby?
+A: Jego córką
+B: Jego siostrą
+C: Jego wnuczką
+D: Jego siostrzenicą
+POPRAWNA: A
+W: Kosiba nie wiedział, że poznana dziewczyna to jego córka. Prawda wychodzi na jaw pod koniec filmu.
+
+P: Za co Kosiba trafia przed sąd w filmie „Znachor”?
+A: Za podpalenie młyna
+B: Za kradzież konia
+C: Za leczenie bez dyplomu lekarza
+D: Za zdradę
+POPRAWNA: C
+W: Kosiba zoperował ciężko ranną Marysię. Choć uratował jej życie, oskarżono go o nielegalne leczenie.
+
+P: Kto zakochuje się w Marysi w filmie „Znachor”?
+A: Kosiba
+B: Młynarz Prokop
+C: Wasylko
+D: Młody hrabia Leszek Czyński
+POPRAWNA: D
+W: Rodzice Leszka nie chcieli, by ożenił się z dziewczyną z prostej rodziny.
+
+P: Jak nazywa się dwór, w którym dzieje się akcja filmu „Pan Tadeusz”?
+A: Nawłoć
+B: Soplicowo
+C: Rozłogi
+D: Wiśniowiec
+POPRAWNA: B
+W: Soplicowo to szlachecki dwór rodziny Sopliców na Litwie.
+
+P: Kto przyjeżdża do Soplicowa na samym początku filmu „Pan Tadeusz”?
+A: Tadeusz, który skończył szkołę
+B: Napoleon
+C: Car
+D: Generał z Paryża
+POPRAWNA: A
+W: Tadeusz wraca do rodzinnego dworu po latach nauki. Wkrótce poznaje tam Zosię.
+
+P: W kim zakochuje się Tadeusz w filmie „Pan Tadeusz”?
+A: W Oleńce
+B: W Helenie
+C: W Marysi
+D: W Zosi
+POPRAWNA: D
+W: Choć po drodze Tadeusz ma inne zauroczenie, ostatecznie wybiera młodziutką Zosię.
+
+P: Kim naprawdę jest ksiądz Robak z „Pana Tadeusza”?
+A: Hrabią
+B: Jackiem Soplicą, ojcem Tadeusza
+C: Gerwazym
+D: Rosyjskim szpiegiem
+POPRAWNA: B
+W: Jacek Soplica przed laty popełnił straszną zbrodnię. Został zakonnikiem, by odkupić winy.
+
+P: O co spierają się Soplicowie i Hrabia w „Panu Tadeuszu”?
+A: O rękę Zosi
+B: O konia
+C: O stary zamek
+D: O wynik polowania
+POPRAWNA: C
+W: Spór o zamek Horeszków doprowadził do zajazdu na Soplicowo.
+
+P: Jak nazywa się ogromny miecz klucznika Gerwazego w „Panu Tadeuszu”?
+A: Ekskalibur
+B: Zerwikaptur
+C: Szczerbiec
+D: Scyzoryk
+POPRAWNA: D
+W: Gerwazy żartobliwie nazywał swój wielki rapier Scyzorykiem.
+
+P: Jakim tańcem kończy się film „Pan Tadeusz”?
+A: Polonezem
+B: Walcem
+C: Tangiem
+D: Krakowiakiem
+POPRAWNA: A
+W: Na koniec szlachta uroczyście tańczy poloneza w Soplicowie.
+
+P: Na jakim instrumencie gra Jankiel w „Panu Tadeuszu”?
+A: Na skrzypcach
+B: Na cymbałach
+C: Na fortepianie
+D: Na trąbce
+POPRAWNA: B
+W: Koncert Jankiela na cymbałach opowiada muzyką historię Polski.
+
+P: Kto ratuje Tadeusza i Hrabiego przed niedźwiedziem na polowaniu?
+A: Gerwazy
+B: Wojski
+C: Ksiądz Robak
+D: Jankiel
+POPRAWNA: C
+W: Ksiądz Robak strzelił w ostatniej chwili i uratował obu młodych mężczyzn.
+
+P: Na co szlachta wybiera się do lasu w jednej ze scen „Pana Tadeusza”?
+A: Na bal
+B: Na wycinkę drzew
+C: Na grzybobranie
+D: Na pielgrzymkę
+POPRAWNA: C
+W: Grzybobranie to czas rozmów, flirtów i sporów między mieszkańcami Soplicowa.
+
+P: Z kim szlachta walczy po zajeździe na Soplicowo?
+A: Ze Szwedami
+B: Z rosyjskimi żołnierzami
+C: Z Krzyżakami
+D: Z Tatarami
+POPRAWNA: B
+W: Rosyjskie wojsko chciało ukarać szlachtę za zajazd. Dawni wrogowie stanęli wtedy razem do walki.
+
+P: Na kogo z nadzieją czekają bohaterowie „Pana Tadeusza”?
+A: Na Napoleona i jego armię
+B: Na cara
+C: Na króla Szwecji
+D: Na papieża
+POPRAWNA: A
+W: Akcja dzieje się w latach 1811–1812, gdy wielu Polaków liczyło, że Napoleon pomoże odzyskać niepodległość.
+
+P: W kim zakochuje się Jan Skrzetuski w filmie „Ogniem i mieczem”?
+A: W Basi
+B: W Oleńce Billewiczównie
+C: W Zosi
+D: W Helenie Kurcewiczównie
+POPRAWNA: D
+W: Skrzetuski i Helena pokochali się od pierwszego spotkania, ale o dziewczynę walczył też groźny rywal.
+
+P: Kto jest rywalem Skrzetuskiego w walce o Helenę?
+A: Zagłoba
+B: Kozacki ataman Bohun
+C: Wołodyjowski
+D: Podbipięta
+POPRAWNA: B
+W: Bohun pragnął Heleny tak bardzo, że porwał ją i ukrywał przed światem.
+
+P: Przeciwko komu walczą polscy rycerze w filmie „Ogniem i mieczem”?
+A: Przeciw Szwedom
+B: Przeciw Krzyżakom
+C: Przeciw powstaniu kozackiemu Chmielnickiego
+D: Przeciw Napoleonowi
+POPRAWNA: C
+W: Film opowiada o powstaniu Kozaków pod wodzą Bohdana Chmielnickiego, wspieranym przez Tatarów.
+
+P: Co ślubował Longinus Podbipięta w filmie „Ogniem i mieczem”?
+A: Że pokona Bohuna
+B: Że nigdy nie zje mięsa
+C: Że zostanie mnichem
+D: Że zetnie jednym ciosem trzy głowy
+POPRAWNA: D
+W: Podbipięta przysiągł, że nie ożeni się, dopóki nie zetnie jednym cięciem trzech głów.
+
+P: Który wesoły szlachcic-gaduła ucieka z Heleną przed Bohunem?
+A: Onufry Zagłoba
+B: Longinus Podbipięta
+C: Jan Skrzetuski
+D: Jeremi Wiśniowiecki
+POPRAWNA: A
+W: Zagłoba słynie z przechwałek, ale też ze sprytu. Wywiózł Helenę, zanim Bohun zdążył ją porwać.
+
+P: Jaką twierdzę bronią polscy rycerze w finale filmu „Ogniem i mieczem”?
+A: Zbaraż
+B: Częstochowę
+C: Malbork
+D: Kamieniec Podolski
+POPRAWNA: A
+W: Oblężony Zbaraż bronił się przed ogromną armią kozacką i tatarską.
+
+P: Z jaką misją Skrzetuski przedostaje się z oblężonego Zbaraża?
+A: Ma przynieść beczkę wina
+B: Ma porwać Chmielnickiego
+C: Ma zawiadomić króla i sprowadzić pomoc
+D: Ma uwolnić Helenę
+POPRAWNA: C
+W: Skrzetuski przekradł się nocą przez obóz wroga. Wcześniej tę samą drogę próbował pokonać jeden z jego przyjaciół.
+
+P: Kim jest Michał Wołodyjowski w filmie „Ogniem i mieczem”?
+A: Księdzem
+B: Kozackim atamanem
+C: Tatarskim chanem
+D: Niewysokim rycerzem, mistrzem szabli
+POPRAWNA: D
+W: Wołodyjowski jest drobny, ale to najlepszy szermierz Rzeczypospolitej i wierny przyjaciel Skrzetuskiego.
+
+P: Kim był Franz Maurer na początku filmu „Psy”?
+A: Strażakiem
+B: Oficerem Służby Bezpieczeństwa
+C: Taksówkarzem
+D: Księdzem
+POPRAWNA: B
+W: Po 1989 roku dawni funkcjonariusze SB starali się o pracę w nowej policji. Franz jest jednym z nich.
+
+P: Co robią funkcjonariusze w pierwszych scenach filmu „Psy”?
+A: Malują komisariat
+B: Palą tajne akta
+C: Grają w piłkę
+D: Świętują wesele
+POPRAWNA: B
+W: Niszczenie dokumentów SB po upadku komunizmu to jedna z najbardziej znanych scen filmu.
+
+P: Przez co Tomek podgląda sąsiadkę Magdę w „Krótkim filmie o miłości”?
+A: Przez peryskop
+B: Przez dziurkę od klucza
+C: Przez kamerę
+D: Przez lunetę
+POPRAWNA: D
+W: Tomek patrzył przez lunetę do okna Magdy w bloku naprzeciwko.
+
+P: Gdzie pracuje Tomek z „Krótkiego filmu o miłości”?
+A: W szpitalu
+B: W szkole
+C: Na poczcie
+D: W kinie
+POPRAWNA: C
+W: Dzięki pracy na poczcie Tomek znajduje sposób, by spotkać Magdę twarzą w twarz.
+
+P: Kogo zabija młody Jacek w „Krótkim filmie o zabijaniu”?
+A: Taksówkarza
+B: Policjanta
+C: Nauczyciela
+D: Sąsiada
+POPRAWNA: A
+W: Film pokazuje bezsensowne zabójstwo, a potem wykonanie kary śmierci na sprawcy. To mocny głos przeciw karze śmierci.
+
+P: Od czego zależą trzy różne wersje losu Witka w filmie „Przypadek”?
+A: Od pogody
+B: Od rzutu monetą
+C: Od wyniku egzaminu
+D: Od tego, czy zdąży na pociąg
+POPRAWNA: D
+W: Witek biegnie na pociąg. Film pokazuje, jak inaczej może potoczyć się jego życie w zależności od jednej chwili.
+
+P: Kim opiekuje się bohater filmu „Korczak”?
+A: Zwierzętami w zoo
+B: Rannymi żołnierzami
+C: Dziećmi z sierocińca
+D: Starszymi ludźmi
+POPRAWNA: C
+W: Janusz Korczak prowadził w Warszawie dom dla sierot. W czasie wojny trafił z dziećmi do getta.
+
+P: Co robi Korczak, gdy Niemcy wywożą jego wychowanków z getta?
+A: Idzie razem z nimi
+B: Ucieka za granicę
+C: Ukrywa się w piwnicy
+D: Wstępuje do wojska
+POPRAWNA: A
+W: Korczak mógł się uratować, ale nie opuścił dzieci. Zginął razem z nimi w obozie zagłady.
+
+P: Jakie wydarzenie pokazuje film „Człowiek z żelaza”?
+A: Powstanie warszawskie
+B: Strajk w Stoczni Gdańskiej w 1980 roku
+C: Bitwę pod Grunwaldem
+D: Lądowanie na Księżycu
+POPRAWNA: B
+W: Film powstał na gorąco, w czasie narodzin „Solidarności”.
+
+P: Po co dziennikarz Winkel przyjeżdża do Gdańska w filmie „Człowiek z żelaza”?
+A: By odwiedzić babcię
+B: By zrobić zdjęcia morza
+C: By kupić statek
+D: By zebrać materiały przeciw przywódcy strajku
+POPRAWNA: D
+W: Władze chciały skompromitować jednego ze strajkujących. Z czasem dziennikarz zaczyna rozumieć robotników.
+
+P: Co spotyka dwóch młodych przedsiębiorców w filmie „Dług”?
+A: Gangster wymusza od nich pieniądze
+B: Wygrywają na loterii
+C: Lecą w kosmos
+D: Zostają posłami
+POPRAWNA: A
+W: Bandzior twierdzi, że mają wobec niego dług, i zamienia ich życie w koszmar. Film oparto na prawdziwej historii.
+
+P: W jakiej armii służą bohaterowie filmu „C.K. Dezerterzy”?
+A: W armii pruskiej
+B: W armii austro-węgierskiej
+C: W armii carskiej
+D: W armii napoleońskiej
+POPRAWNA: B
+W: C.K. to skrót od „cesarsko-królewski”. Żołnierze płatają figle oficerom pod koniec I wojny światowej.
+
+P: Gdzie mieszkają krasnoludki w filmie „Kingsajz”?
+A: Na Księżycu
+B: Pod grzybem w lesie
+C: W Szuflandii, czyli w szufladzie
+D: W zamku na Wawelu
+POPRAWNA: C
+W: Szuflandia to maleńki świat ukryty w szufladzie. Krasnoludki marzą o wyjściu do świata ludzi.
+
+P: Co oznacza słowo „kingsajz” w filmie o krasnoludkach?
+A: Królewską koronę
+B: Duży, ludzki rozmiar
+C: Ogromną ucztę
+D: Pałac króla
+POPRAWNA: B
+W: Słowo pochodzi od angielskiego „king size”, czyli „rozmiar królewski”. Tak krasnoludki nazywają rozmiar człowieka.
+
+P: Gdzie toczy się akcja filmu „O-bi, o-ba. Koniec cywilizacji”?
+A: W dżungli
+B: Na statku piratów
+C: W średniowiecznym zamku
+D: W podziemnym schronie po wojnie atomowej
+POPRAWNA: D
+W: Ludzie w schronie żyją nadzieją na ratunek, choć nikt nie wie, czy ten kiedykolwiek nadejdzie.
+
+P: Co dzieje się w kinie w filmie „Ucieczka z kina »Wolność«”?
+A: Widzowie zasypiają na sto lat
+B: Kino zamienia się w statek
+C: Postacie z wyświetlanego filmu buntują się przeciw scenariuszowi
+D: Ekran pokazuje przyszłość
+POPRAWNA: C
+W: Bohaterowie na ekranie przestają grać swoje role i zaczynają mówić, co chcą. Urzędnicy nie wiedzą, co z tym zrobić.
+
+P: Co muszą oddawać ludzie przybyszom z Marsa w filmie „Wojna światów – następne stulecie”?
+A: Krew
+B: Złoto
+C: Książki
+D: Wodę
+POPRAWNA: A
+W: Marsjanie przejmują władzę, a telewizja przekonuje ludzi, że oddawanie krwi to zaszczytny obowiązek.
+
+P: W jakiej wsi na Podlasiu toczy się akcja filmu „U Pana Boga za piecem”?
+A: W Sielsku
+B: W Wąchocku
+C: W Zalipiu
+D: W Królowym Moście
+POPRAWNA: D
+W: Mieszkańcy Królowego Mostu goszczą dziewczynę, którą okradziono w drodze. Jej obecność wywraca życie wsi.
+
+P: Kogo ma chronić ochroniarz Leon w filmie „Sara”?
+A: Prezydenta
+B: Nastoletnią córkę gangstera
+C: Króla
+D: Swojego psa
+POPRAWNA: B
+W: Były żołnierz Leon zostaje ochroniarzem Sary, córki szefa mafii.
+
+P: Po co polscy wywiadowcy jadą do Iraku w filmie „Operacja Samum”?
+A: By wywieźć z kraju amerykańskich agentów
+B: By kupić ropę
+C: By szukać skarbów
+D: By zagrać mecz
+POPRAWNA: A
+W: Film nawiązuje do prawdziwej, tajnej akcji polskiego wywiadu.
+
+P: Co wydarzyło się w kopalni, o której opowiada film „Śmierć jak kromka chleba”?
+A: Wizyta króla
+B: Odkrycie złota
+C: Pacyfikacja strajku po wprowadzeniu stanu wojennego
+D: Wielka powódź
+POPRAWNA: C
+W: W grudniu 1981 roku górnicy strajkowali przeciw stanowi wojennemu. Podczas pacyfikacji kopalni Wujek zginęli ludzie.
+
+P: Kogo ukrywa Salomea w filmie „Wierna rzeka”?
+A: Złodzieja
+B: Zbiegłego króla
+C: Rosyjskiego oficera
+D: Rannego powstańca styczniowego
+POPRAWNA: D
+W: Salomea opiekuje się rannym powstańcem w swoim dworku, choć grozi jej za to kara.
+
+P: Kim staje się trzydziestoletni Józio w filmie „Ferdydurke”?
+A: Psem
+B: Królem
+C: Uczniem w szkole
+D: Dyrektorem banku
+POPRAWNA: C
+W: Dorosły Józio zostaje siłą zabrany z powrotem do szkoły. To satyra na udawanie i role, które narzucają nam inni.
+
+P: O czym marzy Marylka z filmu „Pociąg do Hollywood”?
+A: O karierze w Hollywood
+B: O podróży na Księżyc
+C: O własnym sklepie
+D: O zostaniu pilotką
+POPRAWNA: A
+W: Marylka pracuje w kolejowym barze i marzy, że zostanie wielką gwiazdą amerykańskiego kina.
+
+P: Czym zajmuje się bohater filmu „Wielki Szu”?
+A: Malowaniem obrazów
+B: Oszukiwaniem w karty
+C: Hodowlą róż
+D: Grą na skrzypcach
+POPRAWNA: B
+W: Szu to zawodowy szuler, czyli karciany oszust, który rozgrywa partie o duże pieniądze.
+
+P: Z jakim kłopotem zmaga się bohater komedii „Och, Karol”?
+A: Zgubił psa
+B: Nie umie pływać
+C: Spotyka się z kilkoma kobietami naraz
+D: Boi się latać
+POPRAWNA: C
+W: Karol próbuje utrzymać w tajemnicy wiele romansów jednocześnie, co prowadzi do zabawnych sytuacji.
+
+P: Muzyką jakiego zespołu fascynują się licealiści w filmie „Yesterday”?
+A: The Beatles
+B: Queen
+C: ABBA
+D: Perfect
+POPRAWNA: A
+W: Tytuł to nazwa piosenki Beatlesów. Chłopcy zakładają szkolny zespół na wzór słynnej czwórki z Liverpoolu.
+
+P: Od jakiego wydarzenia z 1944 roku zaczyna się film „Pierścionek z orłem w koronie”?
+A: Od lądowania na Księżycu
+B: Od bitwy pod Grunwaldem
+C: Od potopu szwedzkiego
+D: Od powstania warszawskiego
+POPRAWNA: D
+W: Film pokazuje walki powstańcze, a potem los powstańców w powojennej Polsce.
+
+P: Na podstawie którego dramatu Mickiewicza powstał film „Lawa”?
+A: „Pana Tadeusza”
+B: „Dziadów”
+C: „Grażyny”
+D: „Konrada Wallenroda”
+POPRAWNA: B
+W: „Lawa” to filmowa opowieść o „Dziadach”, z obrzędem wywoływania duchów i Wielką Improwizacją.
+
+P: Gdzie szukają lepszego życia bohaterowie filmu „Szczęśliwego Nowego Jorku”?
+A: W Afryce, jako podróżnicy
+B: W Ameryce, jako emigranci
+C: Na Antarktydzie, jako naukowcy
+D: W Chinach, jako kupcy
+POPRAWNA: B
+W: Film pokazuje Polaków, którzy w latach 90. wyjechali do pracy do Nowego Jorku i próbują tam przetrwać.
+
+P: O czyich losach opowiada film „Matka Królów”?
+A: Rodziny królewskiej
+B: Królowej Bony
+C: Matki, która samotnie wychowuje czterech synów
+D: Króla Maciusia
+POPRAWNA: C
+W: Łucja Król wychowuje synów w trudnych czasach, od lat 30. aż po lata 50. XX wieku.
+
+P: Kim jest Antonina, bohaterka filmu „Przesłuchanie”?
+A: Pilotką
+B: Lekarką
+C: Nauczycielką
+D: Piosenkarką aresztowaną bez winy
+POPRAWNA: D
+W: Akcja dzieje się w czasach stalinowskich. Antonina trafia do więzienia i jest brutalnie przesłuchiwana.
+
+P: Gdzie rozbijają się kosmonauci w filmie „Na srebrnym globie”?
+A: Na obcej planecie
+B: Na dnie oceanu
+C: Na Antarktydzie
+D: Na dachu Pałacu Kultury
+POPRAWNA: A
+W: Rozbitkowie zakładają na obcej planecie nową społeczność, a ich potomkowie tworzą o nich legendy.
+
+# ================================== POZIOM 2 – pytania 6–10 (do 32 000 zł)
+POZIOM: 2
+
+P: Jak nazywa się sobowtór Ochódzkiego w filmie „Miś”?
+A: Ferdynand Lipski
+B: Henryk Kwinto
+C: Antoni Kosiba
+D: Stanisław Paluch
+POPRAWNA: D
+W: Paluch był łudząco podobny do prezesa, co Ochódzki sprytnie wykorzystał w swoim planie wyjazdu.
+
+P: Jak ma na imię była żona Ochódzkiego w filmie „Miś”?
+A: Irena
+B: Basia
+C: Helena
+D: Marysia
+POPRAWNA: A
+W: Irena również chce wypłacić pieniądze z londyńskiego konta, dlatego Ochódzki musi być szybszy.
+
+P: Jak nazywa się klub sportowy, którego prezesem jest Ochódzki w filmie „Miś”?
+A: „Słońce”
+B: „Tęcza”
+C: „Orzeł”
+D: „Błyskawica”
+POPRAWNA: B
+W: Klub „Tęcza” służy Ochódzkiemu głównie do załatwiania własnych spraw.
+
+P: Jak brzmi nazwisko Maksa, bohatera „Seksmisji”?
+A: Kwinto
+B: Starski
+C: Paradys
+D: Kosiba
+POPRAWNA: C
+W: Maksymilian Paradys i Albert Starski to jedyni mężczyźni w podziemnym świecie kobiet.
+
+P: Kim z zawodu jest Albert Starski z „Seksmisji”?
+A: Kucharzem
+B: Naukowcem
+C: Strażakiem
+D: Piosenkarzem
+POPRAWNA: B
+W: Albert to naukowiec, poważny i ostrożny. Maks to jego wesołe, bezpośrednie przeciwieństwo.
+
+P: W którym roku zaczyna się eksperyment z hibernacją w „Seksmisji”?
+A: W 2001
+B: W 1981
+C: W 1975
+D: W 1991
+POPRAWNA: D
+W: Hibernacja zaczęła się w 1991 roku, a bohaterowie obudzili się ponad pół wieku później.
+
+P: Jak rodzą się dzieci w podziemnym świecie z „Seksmisji”?
+A: Przynoszą je roboty
+B: Klonuje się je z włosów
+C: Przez dzieworództwo, bez udziału mężczyzn
+D: Rodzą się z jajek
+POPRAWNA: C
+W: Dzieworództwo pozwalało kobietom przetrwać bez mężczyzn. Rodziły się wyłącznie dziewczynki.
+
+P: Co władze podziemnego świata planują zrobić z Maksem i Albertem w „Seksmisji”?
+A: Przerobić ich na kobiety
+B: Wysłać ich na Marsa
+C: Zamrozić ich na zawsze
+D: Uczynić ich królami
+POPRAWNA: A
+W: Mężczyzn uznano za groźnych. Miała ich „naprawić” operacja, po której staliby się kobietami.
+
+P: Który z tych bohaterów należy do ekipy Kwinty w filmie „Vabank”?
+A: Paluch
+B: Siara
+C: Duńczyk
+D: Bohun
+POPRAWNA: C
+W: W ekipie Kwinty są m.in. Duńczyk, Nuta i młody Moks. Każdy z nich ma w planie swoją rolę.
+
+P: Jak nazywa się rodzina, u której pracuje Kasia w filmie „Kogel-mogel”?
+A: Wolańscy
+B: Kowalscy
+C: Solscy
+D: Kiepscy
+POPRAWNA: A
+W: Solscy to rodzina Kasi ze wsi. W Warszawie dziewczyna zamieszkała u Wolańskich.
+
+P: Kto jest wrogiem Pana Kleksa w „Akademii Pana Kleksa”?
+A: Szpak Mateusz
+B: Golibroda Filip
+C: Adaś Niezgódka
+D: Królewna Śnieżka
+POPRAWNA: B
+W: Filip to złośliwy golibroda, który knuje przeciw Panu Kleksowi i jego Akademii.
+
+P: Kto rozpoznaje w znachorze profesora Wilczura podczas procesu?
+A: Marysia
+B: Młynarz Prokop
+C: Hrabia Czyński
+D: Jego dawny asystent, doktor Dobraniecki
+POPRAWNA: D
+W: Dobraniecki przejął kiedyś klinikę Wilczura. W sądzie zrozumiał, że oskarżony to jego dawny szef.
+
+P: Gdzie pracuje Marysia, gdy poznaje Kosibę w filmie „Znachor”?
+A: W szpitalu
+B: W małym sklepiku
+C: W młynie
+D: W szkole
+POPRAWNA: B
+W: Marysia była sprzedawczynią w sklepiku w miasteczku. Tam poznali ją Kosiba i młody hrabia Leszek.
+
+P: Jak dochodzi do ciężkiego wypadku Marysi w filmie „Znachor”?
+A: Spada z motocykla
+B: Wpada do studni
+C: Tonie w rzece
+D: Spada z drzewa
+POPRAWNA: A
+W: Marysia jechała motocyklem z Leszkiem. Po wypadku jej życie mógł uratować tylko Kosiba.
+
+P: W jakich warunkach Kosiba operuje Marysię po wypadku?
+A: W samolocie
+B: W najlepszej klinice w Warszawie
+C: Bez szpitala, prostymi narzędziami
+D: Wcale jej nie operuje
+POPRAWNA: C
+W: Nie było czasu, by wieźć ciężko ranną do szpitala. Kosiba przeprowadził operację w trudnych warunkach i uratował dziewczynę.
+
+P: Kogo przed laty zabił Jacek Soplica w „Panu Tadeuszu”?
+A: Wojskiego
+B: Hrabiego
+C: Gerwazego
+D: Stolnika Horeszkę
+POPRAWNA: D
+W: Jacek zastrzelił Stolnika, gdy ten bronił zamku przed Rosjanami. Dlatego Gerwazy nienawidził Sopliców.
+
+P: Kto w „Panu Tadeuszu” gra na rogu podczas polowania?
+A: Jankiel
+B: Wojski
+C: Sędzia
+D: Hrabia
+POPRAWNA: B
+W: Koncert Wojskiego na rogu niesie się echem po całej puszczy.
+
+P: Kto był klucznikiem Horeszków i strażnikiem zamku w „Panu Tadeuszu”?
+A: Gerwazy
+B: Protazy
+C: Maciek
+D: Jankiel
+POPRAWNA: A
+W: Gerwazy był wierny rodowi Horeszków. Protazy to woźny Sędziego i jego odwieczny przeciwnik.
+
+P: Z kim flirtuje Tadeusz, zanim zakocha się w Zosi?
+A: Z Oleńką
+B: Z Heleną
+C: Z Kasią
+D: Z Telimeną
+POPRAWNA: D
+W: Telimena była starsza od Tadeusza i szybko go oczarowała. Ostatecznie Tadeusz wybrał Zosię.
+
+P: Kim jest Zosia dla Stolnika Horeszki w „Panu Tadeuszu”?
+A: Jego siostrą
+B: Jego córką
+C: Jego wnuczką
+D: Jego żoną
+POPRAWNA: C
+W: Zosia jest wnuczką Stolnika. Dlatego jej ślub z Tadeuszem kończy dawny spór rodów.
+
+P: Kim jest Sędzia dla Tadeusza w „Panu Tadeuszu”?
+A: Stryjem
+B: Ojcem
+C: Dziadkiem
+D: Bratem
+POPRAWNA: A
+W: Sędzia jest bratem Jacka Soplicy, czyli stryjem Tadeusza. To on wychowywał chłopca.
+
+P: Gdzie uczył się Tadeusz, zanim wrócił do Soplicowa?
+A: W Krakowie
+B: W Wilnie
+C: W Paryżu
+D: W Warszawie
+POPRAWNA: B
+W: Tadeusz skończył szkoły w Wilnie i wrócił w rodzinne strony jako młody mężczyzna.
+
+P: Jak kończy się spór Sopliców z Horeszkami w „Panu Tadeuszu”?
+A: Wyjazdem obu rodzin
+B: Pojedynkiem na szable
+C: Sprzedażą zamku
+D: Zaręczynami Tadeusza i Zosi
+POPRAWNA: D
+W: Połączenie dwóch rodów przez zaręczyny młodych zakończyło dawną wojnę o zamek.
+
+P: Kto umiera w Soplicowie po wyznaniu swojej dawnej winy?
+A: Hrabia
+B: Gerwazy
+C: Ksiądz Robak, czyli Jacek Soplica
+D: Wojski
+POPRAWNA: C
+W: Ranny w walce Robak opowiedział całą swoją historię. Zmarł pojednany z dawnym wrogiem.
+
+P: Kto prowadzi poloneza na zakończenie „Pana Tadeusza”?
+A: Podkomorzy
+B: Tadeusz
+C: Hrabia
+D: Jankiel
+POPRAWNA: A
+W: Podkomorzy był najbardziej szanowanym gościem w Soplicowie, dlatego to on poprowadził pierwszą parę.
+
+P: Jak nazywa się miecz Longinusa Podbipięty z filmu „Ogniem i mieczem”?
+A: Szczerbiec
+B: Scyzoryk
+C: Zerwikaptur
+D: Durendal
+POPRAWNA: C
+W: Zerwikaptur to ogromny miecz, którym Podbipięta chciał spełnić swój śmiały ślub.
+
+P: Jak nazywa się wiedźma, u której Bohun ukrywa Helenę?
+A: Baba Jaga
+B: Horpyna
+C: Telimena
+D: Jędza
+POPRAWNA: B
+W: Horpyna była olbrzymią czarownicą, która pilnowała Heleny w ukrytym jarze.
+
+P: Kto jest wiernym sługą Skrzetuskiego w filmie „Ogniem i mieczem”?
+A: Wasylko
+B: Gerwazy
+C: Protazy
+D: Rzędzian
+POPRAWNA: D
+W: Rzędzian to sprytny i wierny sługa, który pomaga odnaleźć Helenę.
+
+P: Który książę dowodzi obroną Zbaraża w filmie „Ogniem i mieczem”?
+A: Bogusław Radziwiłł
+B: Jeremi Wiśniowiecki
+C: Janusz Radziwiłł
+D: Józef Poniatowski
+POPRAWNA: B
+W: Książę Jeremi był potężnym magnatem i surowym wodzem. Skrzetuski służył w jego wojsku.
+
+P: Jak ginie Longinus Podbipięta w filmie „Ogniem i mieczem”?
+A: Od strzał, gdy próbuje przedrzeć się ze Zbaraża
+B: W pojedynku z Bohunem
+C: Tonie w rzece
+D: Od kuli armatniej na murach
+POPRAWNA: A
+W: Podbipięta jako pierwszy ruszył przez obóz wroga po pomoc. Zginął przeszyty strzałami.
+
+P: Jaki tatarski wódz sprzymierza się z Chmielnickim w filmie „Ogniem i mieczem”?
+A: Czyngis-chan
+B: Kara Mustafa
+C: Tuhaj-bej
+D: Batu-chan
+POPRAWNA: C
+W: Tuhaj-bej był groźnym wodzem tatarskim i sojusznikiem Chmielnickiego.
+
+P: W jakim majątku mieszka Helena na początku filmu „Ogniem i mieczem”?
+A: W Zbarażu
+B: W Soplicowie
+C: W Wodoktach
+D: W Rozłogach
+POPRAWNA: D
+W: W Rozłogach Helena mieszkała u krewnych. Tam poznał ją Skrzetuski.
+
+P: W którym roku wybucha powstanie, o którym opowiada „Ogniem i mieczem”?
+A: W 1794
+B: W 1410
+C: W 1863
+D: W 1648
+POPRAWNA: D
+W: Powstanie Chmielnickiego wybuchło w 1648 roku i wstrząsnęło całą Rzecząpospolitą.
+
+P: Na czym polegała weryfikacja, którą przechodzi Franz Maurer w filmie „Psy”?
+A: Był to egzamin na prawo jazdy
+B: Sprawdzano, czy dawny funkcjonariusz SB może pracować w policji
+C: Było to badanie wzroku
+D: Był to konkurs strzelecki
+POPRAWNA: B
+W: Po 1989 roku komisje decydowały, którzy dawni funkcjonariusze mogą służyć w nowej policji.
+
+P: Jak Tomek z „Krótkiego filmu o miłości” sprawia, że Magda przychodzi na pocztę?
+A: Pisze list miłosny
+B: Dzwoni do niej z pogróżkami
+C: Wysyła jej fałszywe awiza
+D: Wygrywa dla niej nagrodę
+POPRAWNA: C
+W: Fałszywe awiza sprawiały, że Magda przychodziła na pocztę, gdzie pracował Tomek.
+
+P: Kto broni Jacka w sądzie w „Krótkim filmie o zabijaniu”?
+A: Młody adwokat, dla którego to pierwsza sprawa
+B: Ojciec Jacka
+C: Taksówkarz
+D: Nikt go nie broni
+POPRAWNA: A
+W: Młody adwokat Piotr bardzo przeżył tę sprawę. Nie zdołał uratować Jacka przed karą śmierci.
+
+P: Jakie studia przerywa Witek w filmie „Przypadek”?
+A: Architekturę
+B: Prawo
+C: Medycynę
+D: Historię
+POPRAWNA: C
+W: Po śmierci ojca Witek rzuca studia medyczne i wyrusza w drogę. Wtedy biegnie na pociąg.
+
+P: Do jakiego obozu zagłady wywieziono Korczaka z dziećmi?
+A: Do Stutthofu
+B: Do Treblinki
+C: Do Majdanka
+D: Do Gross-Rosen
+POPRAWNA: B
+W: W sierpniu 1942 roku Korczak poszedł z dziećmi na Umschlagplatz, skąd pociąg zabrał ich do Treblinki.
+
+P: Jak nazywa się dom, który prowadził Janusz Korczak?
+A: Dom Pod Orłem
+B: Dom Słońca
+C: Dom Kleksa
+D: Dom Sierot
+POPRAWNA: D
+W: Dom Sierot był wyjątkowy: dzieci miały tam własny sąd, gazetę i prawo do głosu.
+
+P: Jak nazywa się przywódca strajku w filmie „Człowiek z żelaza”?
+A: Maciej Tomczyk
+B: Mateusz Birkut
+C: Franz Maurer
+D: Jan Skrzetuski
+POPRAWNA: A
+W: Maciej Tomczyk to robotnik stoczni, który walczy o prawa pracowników.
+
+P: Kim był ojciec Macieja Tomczyka w filmie „Człowiek z żelaza”?
+A: Henrykiem Kwintą
+B: Profesorem Wilczurem
+C: Ryszardem Ochódzkim
+D: Mateuszem Birkutem, dawnym przodownikiem pracy
+POPRAWNA: D
+W: Birkut był bohaterem filmu „Człowiek z marmuru”. Jego syn kontynuuje walkę o sprawiedliwość.
+
+P: Jak nazywa się gangster, który nęka bohaterów filmu „Dług”?
+A: Siara
+B: Gerard
+C: Kramer
+D: Bohun
+POPRAWNA: B
+W: Gerard twierdzi, że młodzi przedsiębiorcy są mu winni pieniądze, i coraz brutalniej ich zastrasza.
+
+P: Jak kończy się konflikt bohaterów z gangsterem w filmie „Dług”?
+A: Uciekają za granicę
+B: Spłacają cały dług
+C: Zabijają go
+D: Zostają jego wspólnikami
+POPRAWNA: C
+W: Doprowadzeni do ostateczności zabijają prześladowcę. Film pyta, gdzie kończy się obrona, a zaczyna zbrodnia.
+
+P: Kto zabiera dorosłego Józia z powrotem do szkoły w filmie „Ferdydurke”?
+A: Profesor Pimko
+B: Pan Kleks
+C: Profesor Wilczur
+D: Ksiądz Robak
+POPRAWNA: A
+W: Profesor Pimko traktuje Józia jak małego chłopca i zapisuje go do szkoły.
+
+P: Skąd pochodzi Marusia, bohaterka filmu „U Pana Boga za piecem”?
+A: Z Rosji
+B: Z Francji
+C: Z Ameryki
+D: Z Japonii
+POPRAWNA: A
+W: Rosyjska dziewczyna zostaje okradziona w drodze i trafia do podlaskiej wsi, gdzie życzliwi ludzie się nią opiekują.
+
+P: Co pozwala krasnoludkom z „Kingsajz” urosnąć do rozmiaru człowieka?
+A: Zaklęcie z księgi
+B: Specjalny napój
+C: Promienie słońca
+D: Taniec przy księżycu
+POPRAWNA: B
+W: Napój dawał krasnoludkom ludzki wzrost, ale władca Szuflandii pilnie strzegł tego sekretu.
+
+P: Na co czekają ludzie w podziemnym schronie w filmie „O-bi, o-ba. Koniec cywilizacji”?
+A: Na wybory
+B: Na powrót słońca
+C: Na wielki bal
+D: Na Arkę, która ma ich uratować
+POPRAWNA: D
+W: Wiarę w nadchodzącą Arkę podtrzymywano, by ludzie nie stracili nadziei. Niewielu wiedziało, jak jest naprawdę.
+
+P: Jaki zawód ma główny bohater filmu „Ucieczka z kina »Wolność«”?
+A: Jest bileterem
+B: Jest kinooperatorem
+C: Jest cenzorem
+D: Jest aktorem
+POPRAWNA: C
+W: Cenzor miał pilnować, by filmy nie mówiły za dużo. Gdy postacie na ekranie się buntują, sam zaczyna się zmieniać.
+
+P: Kogo naśladuje i podziwia Marylka z filmu „Pociąg do Hollywood”?
+A: Edith Piaf
+B: Królową Elżbietę
+C: Marię Skłodowską-Curie
+D: Marilyn Monroe
+POPRAWNA: D
+W: Marylka chce być jak Marilyn Monroe i wierzy, że kiedyś zagra w amerykańskim filmie.
+
+P: Jak nazywa się komisarz policji, który ściga rzekomego zabójcę w komedii „Kiler”?
+A: Borewicz
+B: Ryba
+C: Siara
+D: Kramer
+POPRAWNA: B
+W: Komisarz Ryba z uporem prowadzi śledztwo, ale ciągle daje się nabrać na pomyłkę z nazwiskiem Jurka.
+
+# ================================== POZIOM 3 – pytania 11–15 (do 1 000 000 zł)
+POZIOM: 3
+
+P: Jak kończy się jedna z wersji losu Witka w filmie „Przypadek”?
+A: Witek wygrywa na loterii
+B: Witek zostaje królem
+C: Witek ginie w wybuchu samolotu
+D: Witek zostaje astronautą
+POPRAWNA: C
+W: W ostatniej wersji Witek żyje z dala od polityki, ale ginie w katastrofie samolotu. Film pokazuje, jak wielką rolę gra przypadek.
+
+P: W jakim dniu żona odchodzi od profesora Wilczura w filmie „Znachor”?
+A: W rocznicę ich ślubu
+B: W Wigilię
+C: W dniu jego urodzin
+D: W Nowy Rok
+POPRAWNA: A
+W: Wilczur przygotował prezent na rocznicę ślubu, a zastał tylko list od żony. To był początek jego dramatu.
+
+P: Jak ma na imię żona profesora Wilczura w filmie „Znachor”?
+A: Helena
+B: Irena
+C: Beata
+D: Telimena
+POPRAWNA: C
+W: Beata odeszła od męża z córeczką Marysią. Wilczur szukał ich bezskutecznie.
+
+P: Jak nazywa się miejsce, w którym Bohun ukrywa Helenę u wiedźmy?
+A: Kamienna Góra
+B: Dzikie Pola
+C: Wilczy Dół
+D: Czarci Jar
+POPRAWNA: D
+W: Czarci Jar to ponure, trudno dostępne miejsce. Tam Helena czekała na ratunek.
+
+P: Kto zabija wiedźmę Horpynę w filmie „Ogniem i mieczem”?
+A: Bohun
+B: Rzędzian
+C: Skrzetuski
+D: Zagłoba
+POPRAWNA: B
+W: Sługa Skrzetuskiego okazał się dzielny w decydującej chwili. Dzięki niemu Helenę udało się uwolnić.
+
+P: Jaką funkcję pełni Jan Skrzetuski w wojsku księcia Wiśniowieckiego?
+A: Jest namiestnikiem chorągwi husarskiej
+B: Jest kucharzem obozowym
+C: Jest kapelanem
+D: Jest hetmanem wielkim koronnym
+POPRAWNA: A
+W: Namiestnik dowodził chorągwią pod nieobecność rotmistrza. Skrzetuski był jednym z najdzielniejszych żołnierzy księcia.
+
+P: Kto ostatecznie przebacza Jackowi Soplicy przed jego śmiercią?
+A: Telimena
+B: Hrabia
+C: Gerwazy
+D: Car
+POPRAWNA: C
+W: Gerwazy usłyszał, że umierający Stolnik przebaczył Jackowi. Wtedy i on zrezygnował z zemsty.
+
+P: Kogo kochał w młodości Jacek Soplica?
+A: Ewę, córkę Stolnika
+B: Telimenę
+C: Zosię
+D: Helenę
+POPRAWNA: A
+W: Stolnik nie zgodził się na ślub córki z ubogim Jackiem. Upokorzony Jacek w gniewie popełnił zbrodnię.
+
+P: Jak nazywa się rosyjski major, który dowodzi wojskiem w Soplicowie?
+A: Pugaczow
+B: Kutuzow
+C: Suworow
+D: Płut
+POPRAWNA: D
+W: Major Płut chciał ukarać szlachtę po zajeździe. Bitwa skończyła się jednak jego klęską.
+
+P: Który polski generał przybywa do Soplicowa wiosną 1812 roku?
+A: Józef Bem
+B: Jan Henryk Dąbrowski
+C: Tadeusz Kościuszko
+D: Józef Haller
+POPRAWNA: B
+W: Polskie wojsko przyszło razem z armią Napoleona. Generał Dąbrowski był gościem na wielkiej uczcie w Soplicowie.
+
+P: Co Tadeusz i Zosia postanawiają zrobić z chłopami pod koniec „Pana Tadeusza”?
+A: Dać im wolność i ziemię
+B: Sprzedać ich sąsiadom
+C: Wysłać ich do wojska
+D: Zabrać ich do Paryża
+POPRAWNA: A
+W: Młodzi chcieli, by chłopi stali się wolni i mieli własną ziemię. W tamtych czasach był to bardzo odważny pomysł.
+
+P: Jak nazywa się zaścianek szlachecki, którego mieszkańcy biorą udział w zajeździe na Soplicowo?
+A: Nawłoć
+B: Dobrzyn
+C: Wodokty
+D: Rozłogi
+POPRAWNA: B
+W: Szlachta z Dobrzyna, z Maćkiem Dobrzyńskim na czele, była uboga, ale bardzo dumna.
+
+P: Kim jest Hrabia dla rodu Horeszków w „Panu Tadeuszu”?
+A: Rosyjskim urzędnikiem
+B: Synem Stolnika
+C: Dalekim krewnym i spadkobiercą
+D: Bratem Sędziego
+POPRAWNA: C
+W: Hrabia jako daleki krewny Horeszków rościł sobie prawo do zamku. To właśnie Gerwazy namówił go do zajazdu.
+
+P: Jak nazywa się prezenter telewizyjny w filmie „Wojna światów – następne stulecie”?
+A: Jan Serce
+B: Iron Man
+C: Max Paradys
+D: Iron Idem
+POPRAWNA: D
+W: Iron Idem prowadzi program informacyjny i musi przekonywać widzów do współpracy z Marsjanami.
+
+P: W którym roku zginął Mateusz Birkut, ojciec bohatera „Człowieka z żelaza”?
+A: W 1981
+B: W 1956
+C: W 1970
+D: W 1945
+POPRAWNA: C
+W: Birkut zginął w grudniu 1970 roku podczas robotniczych protestów na Wybrzeżu.
+
+P: Ilu górników zginęło podczas pacyfikacji kopalni Wujek pokazanej w filmie „Śmierć jak kromka chleba”?
+A: Dwóch
+B: Dziewięciu
+C: Dwudziestu
+D: Stu
+POPRAWNA: B
+W: 16 grudnia 1981 roku podczas pacyfikacji zginęło dziewięciu górników. To jedno z najtragiczniejszych wydarzeń stanu wojennego.
+
+P: W którym roku odbyła się akcja wywiadu, o której opowiada „Operacja Samum”?
+A: W 1990
+B: W 1970
+C: W 1980
+D: W 2003
+POPRAWNA: A
+W: W 1990 roku, po napaści Iraku na Kuwejt, polscy oficerowie wywieźli z Iraku amerykańskich agentów.
+
+P: Jak nazywa się główny bohater filmu „C.K. Dezerterzy”, który kpi z oficerów?
+A: Kosiba
+B: Szwejk
+C: Kwinto
+D: Kania
+POPRAWNA: D
+W: Szeregowy Kania razem z kolegami ośmiesza austriackich oficerów i wojskowy dryl. Szwejk to bohater czeskiej powieści.
+
+P: Ile lat ma Tomek, bohater „Krótkiego filmu o miłości”?
+A: 19
+B: 15
+C: 25
+D: 30
+POPRAWNA: A
+W: Dziewiętnastoletni Tomek zakochuje się w starszej od siebie sąsiadce i nie wie, jak wyrazić uczucie.
+
+P: Jak nazywa się władca Szuflandii w filmie „Kingsajz”?
+A: Kwinto
+B: Pan Kleks
+C: Kilkujadek
+D: Gargamel
+POPRAWNA: C
+W: Kilkujadek rządzi Szuflandią twardą ręką i strzeże sekretu, który pozwala urosnąć do ludzkich rozmiarów.
+
+P: Jak ma na imię główny bohater filmu „Lawa”, który wygłasza Wielką Improwizację?
+A: Gustaw
+B: Konrad
+C: Jacek
+D: Tadeusz
+POPRAWNA: B
+W: W „Dziadach” Gustaw przemienia się w Konrada. W Wielkiej Improwizacji Konrad buntuje się przeciw Bogu.
+
+P: Jak nazywa się ranny powstaniec, którego ukrywa Salomea w filmie „Wierna rzeka”?
+A: Michał Wołodyjowski
+B: Jan Skrzetuski
+C: Tadeusz Soplica
+D: Józef Odrowąż
+POPRAWNA: D
+W: Książę Józef Odrowąż walczył w powstaniu styczniowym. Salomea pokochała go i ukrywała przed Rosjanami.
+
+P: Jak naprawdę nazywał się Janusz Korczak, bohater filmu „Korczak”?
+A: Jan Kowalski
+B: Henryk Goldszmit
+C: Józef Piłsudski
+D: Henryk Sienkiewicz
+POPRAWNA: B
+W: Janusz Korczak to pseudonim lekarza i pisarza Henryka Goldszmita. Pisał też książki dla dzieci, np. „Króla Maciusia Pierwszego”.
+
+P: Którego dnia wprowadzono stan wojenny, w czasie którego toczy się akcja „Rozmów kontrolowanych”?
+A: 31 sierpnia 1980 roku
+B: 1 września 1939 roku
+C: 4 czerwca 1989 roku
+D: 13 grudnia 1981 roku
+POPRAWNA: D
+W: Stan wojenny wprowadzono w nocy z 12 na 13 grudnia 1981 roku. Ochódzki próbuje odnaleźć się w nowej rzeczywistości.
+
+P: Dokąd jedzie pociąg, na który biegnie Witek w filmie „Przypadek”?
+A: Do Warszawy
+B: Do Gdańska
+C: Do Krakowa
+D: Do Berlina
+POPRAWNA: A
+W: Witek biegnie na pociąg z Łodzi do Warszawy. Od tego, czy do niego wsiądzie, zależy cała jego przyszłość.
+
 `;
